@@ -137,7 +137,7 @@ header{position:relative}
 .memorial-tribute{width:min(680px,calc(100% - 28px));max-width:none;max-height:calc(100vh - 28px);margin:auto;padding:0;border:1px solid var(--line);border-top:3px solid var(--brand-orange,#f58220);border-radius:20px;background:var(--panel);color:var(--ink);overflow:auto;box-shadow:0 20px 70px #0005;text-align:center}
 .memorial-tribute::backdrop{background:rgba(0,0,0,.72)}
 .memorial-tribute-content{padding:26px 40px 22px}
-.memorial-tribute-close{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:1.5rem;line-height:1}
+.memorial-tribute-close{flex-shrink:0;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:1.5rem;line-height:1}
 .memorial-tribute-portrait{display:block;width:144px;height:135px;max-width:100%;object-fit:contain;border-radius:16px;margin:0 auto 15px;border:1px solid var(--line)}
 .memorial-tribute-kicker{font-size:.69rem;text-transform:uppercase;letter-spacing:.14em;font-weight:750;color:var(--accent);margin:0 0 7px}
 .memorial-tribute h2{margin:0 0 5px;font-size:clamp(1.65rem,5vw,2.05rem);line-height:1.15;letter-spacing:-.035em}
@@ -186,7 +186,11 @@ header{position:relative}
 @media(max-width:520px){.memorial-cv-dialog{width:calc(100% - 20px)}}
 
 /* Only the explicit opt-out suppresses future memorial popups. */
-.memorial-tribute-dismiss-row{display:flex;justify-content:flex-end;margin-top:9px}
+.memorial-tribute-top-actions{display:flex;align-items:center;justify-content:flex-end;gap:12px;padding:10px 10px 0}
 .memorial-tribute-dismiss{appearance:none;background:transparent;border:0;padding:6px 0;color:var(--muted);font-size:.72rem;font-weight:500;text-decoration:underline;text-underline-offset:3px;cursor:pointer;line-height:1.4}
 .memorial-tribute-dismiss:hover{color:var(--accent)}
 .memorial-tribute-dismiss:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+
+/* Keep both memorial controls above the portrait, including on narrow screens. */
+.memorial-tribute .memorial-tribute-content{padding-top:4px}
+.memorial-tribute-top-actions .memorial-tribute-dismiss{white-space:nowrap}
