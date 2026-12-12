@@ -419,6 +419,45 @@ window.CATALOG = {
         "discount": 100,
         "terms": "https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/get-tech-certified-faqs/"
       }
+    ],
+    [
+      "Boomi",
+      "Boomi Training & Certification",
+      "Data & databases",
+      "Credential catalog",
+      "Free Boomi certification paths, including Associate and Professional Integration Developer. Register with a Boomi Community or Platform account; select certification paths rather than training-only courses.",
+      "https://boomi.com/services/training/"
+    ],
+    [
+      "SCRUMstudy",
+      "Scrum Fundamentals Certified (SFC™)",
+      "Software development",
+      "Free exam",
+      "Free online, unproctored 40-question exam (60 minutes); free retakes and electronic certificate for successful candidates. No prerequisites; lifetime validity.",
+      "https://www.scrumstudy.com/certification/scrum-fundamentals-certified"
+    ],
+    [
+      "Plesk",
+      "Plesk Obsidian Professional Certification",
+      "AI & cloud",
+      "Free exam",
+      "Professional hosting administration certification. Complete the relevant training and pass the online exam. Plesk publishes a free certification policy; confirm current enrollment terms in the portal.",
+      "https://university.plesk.com/courses/"
+    ],
+    [
+      "CertiProf",
+      "AI Foundation Microcredential (AIFM™)",
+      "AI & cloud",
+      "Occasional free exam",
+      "Limited-time professional microcredential: free training, exam, certificate and digital badge for up to 200,000 candidates through December 31, 2026, subject to availability. 20 questions, 30 minutes, 80% passing score, unlimited retakes; English, Spanish and Brazilian Portuguese. Credential valid one year.",
+      "https://certiprof.com/pages/ai-foundation-microcredential",
+      null,
+      {
+        "claimBy": "2026-12-31",
+        "examBy": "2026-12-31",
+        "discount": 100,
+        "terms": "https://certiprof.com/pages/ai-foundation-microcredential"
+      }
     ]
   ],
   "archive": [
@@ -540,8 +579,12 @@ window.CATALOG = {
       "2026"
     ]
   ],
-  "updatedAt": "2026-12-12T14:31:16Z",
+  "updatedAt": "2026-12-12T22:43:52.592Z",
   "addedOn": {
-    "UK Government Digital Service|Get Tech Certified 2026": "2026-12-12"
+    "UK Government Digital Service|Get Tech Certified 2026": "2026-12-12",
+    "Boomi|Boomi Training & Certification": "2026-12-13",
+    "SCRUMstudy|Scrum Fundamentals Certified (SFC™)": "2026-12-13",
+    "Plesk|Plesk Obsidian Professional Certification": "2026-12-13",
+    "CertiProf|AI Foundation Microcredential (AIFM™)": "2026-12-13"
   }
 };

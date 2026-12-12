@@ -4,7 +4,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 12, 2026, 14:31 UTC**
+**Last updated: December 12, 2026, 22:43 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)**
 
@@ -39,12 +39,15 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | Oracle | [Oracle Multicloud Foundations Associate](https://learn.oracle.com/ols/learning-path/become-an-oracle-multicloud-foundations-associate/163512/166469) | AI & cloud | Foundations-level multicloud certification. |
 | Oracle | [Oracle AI Database Foundations Associate](https://learn.oracle.com/ols/learning-path/become-an-oracle-ai-database-foundations-associate/146553/162213) | Data & databases | Foundations-level AI database certification. |
 | Google Skillshop | [Google Analytics Certification](https://skillshop.docebosaas.com/pages/17/certifications) | Business & marketing | Google Analytics measurement certification; distinct from Google Cloud professional exams. |
+| SCRUMstudy | [Scrum Fundamentals Certified (SFC™)](https://www.scrumstudy.com/certification/scrum-fundamentals-certified) | Software development | Free online, unproctored 40-question exam (60 minutes); free retakes and electronic certificate for successful candidates. No prerequisites; lifetime validity. |
+| Plesk | [Plesk Obsidian Professional Certification](https://university.plesk.com/courses/) | AI & cloud | Professional hosting administration certification. Complete the relevant training and pass the online exam. Plesk publishes a free certification policy; confirm current enrollment terms in the portal. |
 
 ## Current occasional free exams
 
 | Provider | Credential | Category | Details |
 | --- | --- | --- | --- |
 | SAP | [SAP Certified – Joule Studio Developer](https://learning.sap.com/joule-studio-certification) | AI & cloud | One free exam attempt. Claim by December 31, 2026; the campaign page says finish by January 31, 2027, but the FAQ still says December 31, 2026. Plan for the earlier deadline; complete practice tasks and exam within the 24-hour practice-system window. |
+| CertiProf | [AI Foundation Microcredential (AIFM™)](https://certiprof.com/pages/ai-foundation-microcredential) | AI & cloud | Limited-time professional microcredential: free training, exam, certificate and digital badge for up to 200,000 candidates through December 31, 2026, subject to availability. 20 questions, 30 minutes, 80% passing score, unlimited retakes; English, Spanish and Brazilian Portuguese. Credential valid one year. |
 
 ## Free certifications with eligibility requirements
 
@@ -99,6 +102,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | Microsoft | [Applied Skills](https://learn.microsoft.com/en-us/credentials/applied-skills/) | AI & cloud | Interactive lab-based assessments; distinct from role-based certifications. |
 | HubSpot Academy | [Certification catalog](https://academy.hubspot.com/certification-overview) | Business & marketing | Digital marketing and sales. Select only credentials whose exercises do not require paid subscriptions. |
 | Google Skillshop | [Google Ads certifications](https://skillshop.docebosaas.com/pages/17/certifications) | Business & marketing | Foundational product-specific Google Ads assessments; advanced professional certifications are not publicly available. |
+| Boomi | [Boomi Training & Certification](https://boomi.com/services/training/) | Data & databases | Free Boomi certification paths, including Associate and Professional Integration Developer. Register with a Boomi Community or Platform account; select certification paths rather than training-only courses. |
 
 ## Existing vouchers only
 

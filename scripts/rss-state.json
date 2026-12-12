@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "serial": 4,
+  "serial": 8,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -312,6 +312,26 @@
       "fingerprint": "[\"Conditional voucher\",\"2026-10-01\",\"2026-12-31\",\"\",100,\"contractors excluded|register with a work email|uk civil servants and eligible public sector employees only\"]",
       "relevant": true
     },
+    "Boomi|Boomi Training & Certification": {
+      "active": true,
+      "fingerprint": "[\"Credential catalog\",\"\",\"\",\"\",null,\"select certification paths rather than training only courses\"]",
+      "relevant": true
+    },
+    "SCRUMstudy|Scrum Fundamentals Certified (SFC™)": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Plesk|Plesk Obsidian Professional Certification": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "CertiProf|AI Foundation Microcredential (AIFM™)": {
+      "active": true,
+      "fingerprint": "[\"Occasional free exam\",\"\",\"2026-12-31\",\"2026-12-31\",100,\"\"]",
+      "relevant": true
+    },
     "IBM SkillsBuild|Cybersecurity Fundamentals": {
       "active": false,
       "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
@@ -344,6 +364,42 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:8",
+      "title": "New opportunity: AI Foundation Microcredential (AIFM™) (CertiProf)",
+      "link": "https://certiprof.com/pages/ai-foundation-microcredential",
+      "description": "Limited-time professional microcredential: free training, exam, certificate and digital badge for up to 200,000 candidates through December 31, 2026, subject to availability. 20 questions, 30 minutes, 80% passing score, unlimited retakes; English, Spanish and Brazilian Portuguese. Credential valid one year. Credential type: Occasional free exam. Voucher discount: 100%. Claim deadline: 2026-12-31. Exam deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "AI & cloud",
+      "provider": "CertiProf",
+      "date": "2026-12-12T22:43:52.592Z"
+    },
+    {
+      "id": "urn:freedevcertifications:event:7",
+      "title": "New opportunity: Plesk Obsidian Professional Certification (Plesk)",
+      "link": "https://university.plesk.com/courses/",
+      "description": "Professional hosting administration certification. Complete the relevant training and pass the online exam. Plesk publishes a free certification policy; confirm current enrollment terms in the portal. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "AI & cloud",
+      "provider": "Plesk",
+      "date": "2026-12-12T22:43:52.592Z"
+    },
+    {
+      "id": "urn:freedevcertifications:event:6",
+      "title": "New opportunity: Scrum Fundamentals Certified (SFC™) (SCRUMstudy)",
+      "link": "https://www.scrumstudy.com/certification/scrum-fundamentals-certified",
+      "description": "Free online, unproctored 40-question exam (60 minutes); free retakes and electronic certificate for successful candidates. No prerequisites; lifetime validity. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "Software development",
+      "provider": "SCRUMstudy",
+      "date": "2026-12-12T22:43:52.592Z"
+    },
+    {
+      "id": "urn:freedevcertifications:event:5",
+      "title": "New opportunity: Boomi Training & Certification (Boomi)",
+      "link": "https://boomi.com/services/training/",
+      "description": "Free Boomi certification paths, including Associate and Professional Integration Developer. Register with a Boomi Community or Platform account; select certification paths rather than training-only courses. Credential type: Credential catalog. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "Data & databases",
+      "provider": "Boomi",
+      "date": "2026-12-12T22:43:52.592Z"
+    },
     {
       "id": "urn:freedevcertifications:event:1",
       "title": "New opportunity: Get Tech Certified 2026 (UK Government Digital Service)",

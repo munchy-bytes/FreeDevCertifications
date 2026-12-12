@@ -30,7 +30,11 @@ window.LIBRARY_MEDIA = {
     "UK Government Digital Service": "gov.uk",
     "Cisco Networking Academy": "netacad.com",
     "The Linux Foundation": "linuxfoundation.org",
-    "Celonis": "celonis.com"
+    "Celonis": "celonis.com",
+    "Boomi": "boomi.com",
+    "SCRUMstudy": "scrumstudy.com",
+    "Plesk": "plesk.com",
+    "CertiProf": "certiprof.com"
   },
   "credentials": {
     "Neo4j Certified Professional": {
