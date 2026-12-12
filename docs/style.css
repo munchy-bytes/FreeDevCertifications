@@ -125,3 +125,9 @@ header{position:relative}
 .essential-filter p{margin:0;flex:1 1 250px;color:var(--muted);font-size:.76rem;line-height:1.5}
 @media(max-width:1000px){.filter-toolbar .filter-fields{grid-column:1;grid-row:2}.essential-filter{grid-row:3}}
 @media(max-width:520px){.essential-filter-button{width:100%;justify-content:flex-start}.essential-count{margin-left:auto}.essential-filter{gap:7px}}
+
+/* Clear active state for the essentials toggle; filled gold star in both themes. */
+.essential-filter-button[aria-pressed=true]{background:#34241b;color:#fff8f1;border-color:#f58220}
+.essential-filter-button[aria-pressed=true] svg{fill:#f5c542;stroke:#f5c542}
+.essential-filter-button[aria-pressed=false] svg{fill:none;stroke:currentColor}
+.essential-filter-button[aria-pressed=true] .essential-count{border-color:#ffad70;color:#ffad70}
