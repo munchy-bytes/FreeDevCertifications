@@ -4,7 +4,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 12, 2026, 12:37 UTC**
+**Last updated: December 12, 2026, 12:55 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)**
 
@@ -156,3 +156,6 @@ These historical images illustrate credentials, including retired versions. Use 
 Open an issue or pull request with the official credential name, provider URL, evidence of free exam or assessment, eligibility, required costs, expiry date and date checked. Distinguish free exams, conditional vouchers, skills credentials and course completion certificates. Clearly mark historical offers.
 
 The static website lives in `docs/`. For catalog updates, edit `docs/catalog.js` and the README together. Set `updatedAt` to the actual successful update time in ISO 8601 UTC (e.g. `2026-12-12T12:31:48Z`); do not substitute the visitor's page-load time. Advance `reviewed` only when a catalog review is actually performed. Enable GitHub Pages from the `main` branch, `/docs` folder. No build step is required.
+
+
+**Permanent memorial:** The homepage dedication to Ahmad Traboulsi (1991–2024), founder of Munchy Bytes, is intentional and must be preserved during routine or automated catalog maintenance.
