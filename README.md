@@ -9,6 +9,8 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 > [!IMPORTANT]
 > Free training is not necessarily a free certification exam. Verify eligibility, geography, voucher availability, expiry, retake and maintenance fees before enrolling. Skills assessments are listed separately from traditional certification exams.
 
+Credential classifications distinguish exam-based certifications, voucher-dependent exams, lab-based microcredentials, assessed/course-based certificates, and multi-credential catalogs. A listing is not necessarily a single exam. Fee-unverified entries are not confirmed free. Dates below are as reviewed December 12, 2026; the website automatically moves expired dated offers to its archive.
+
 ## Free certification exams
 
 | Provider | Credential | Category | Details |
@@ -26,8 +28,16 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 | Google for Education | [Gemini Certified Faculty](https://edu.google.com/learning-center/certifications/) | Education & AI literacy | AI for teaching and research; higher education faculty. Credential valid for three years. |
 | Google for Education | [Gemini Certified Student (18+)](https://edu.google.com/learning-center/certifications/) | Education & AI literacy | Responsible AI use; adult students. Credential valid for three years. |
 | Google for Education | [Gemini Certified Student (13–17)](https://edu.google.com/learning-center/certifications/) | Education & AI literacy | AI literacy; school students aged 13–17. Credential valid for three years. |
+| Oracle | [Oracle Agentic AI Foundations Associate](https://learn.oracle.com/ols/learning-path/become-an-oracle-agentic-ai-foundations-associate/146553/163239) | AI & cloud | Free certification exam on agentic AI concepts and patterns. |
+| Oracle | [Oracle Multicloud Foundations Associate](https://learn.oracle.com/ols/learning-path/become-an-oracle-multicloud-foundations-associate/163512/166469) | AI & cloud | Foundations-level multicloud certification. |
+| Oracle | [Oracle AI Database Foundations Associate](https://learn.oracle.com/ols/learning-path/become-an-oracle-ai-database-foundations-associate/146553/162213) | Data & databases | Foundations-level AI database certification. |
+| Google Skillshop | [Google Analytics Certification](https://support.google.com/skillshop/answer/14744470?hl=en) | Business & marketing | Google Analytics measurement certification; distinct from Google Cloud professional exams. |
 
-Oracle's [2026 certification update](https://blogs.oracle.com/oracleuniversity/oci-certification-learning-paths-and-exams-2026-updates-now-available) confirms free Foundations certifications and OCI Architect Associate. Google's [official certification portal](https://edu.google.com/learning-center/certifications/) lists all six education exams as free. Education Champions programs are application-based, not standalone exams.
+## Current occasional free exams
+
+| Provider | Credential | Category | Details |
+| --- | --- | --- | --- |
+| SAP | [SAP Certified – Joule Studio Developer](https://learning.sap.com/joule-studio-certification) | AI & cloud | One free exam attempt. Claim by December 31, 2026; the campaign page says finish by January 31, 2027, but the FAQ still says December 31, 2026. Plan for the earlier deadline; complete practice tasks and exam within the 24-hour practice-system window. |
 
 ## Free certifications with eligibility requirements
 
@@ -38,36 +48,64 @@ Oracle's [2026 certification update](https://blogs.oracle.com/oracleuniversity/o
 | MongoDB | [MongoDB certifications for educators](https://www.mongodb.com/academia) | Data & databases | Join MongoDB for Educators and complete the Developer or DBA learning path. |
 | GitHub | [GitHub Foundations](https://education.github.com/experiences/foundations_certificate/) | Software development | Verified students; vouchers subject to availability. |
 
-Microsoft's [student discounts](https://learn.microsoft.com/en-us/credentials/certifications/student-discounts) are not universally free.
+## Free microcredentials
 
-## Free assessed skills credentials
+| Provider | Credential | Category | Details |
+| --- | --- | --- | --- |
+| AWS | [AWS Serverless Demonstrated](https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/) | AI & cloud | Serverless applications and troubleshooting. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
+| AWS | [AWS Agentic AI Demonstrated](https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/) | AI & cloud | Agentic AI workloads and Bedrock. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
+| AWS | [AWS Application Networking Demonstrated](https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/) | AI & cloud | Application networking in AWS. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
+| AWS | [AWS Incident Response Demonstrated](https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/) | Cybersecurity | Respond to incidents in AWS. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
+| AWS | [AWS MLOps Demonstrated](https://aws.amazon.com/blogs/training-and-certification/may-2026-new-offerings/) | AI & cloud | Machine learning operations. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
+| AWS | [AWS Data Streaming Demonstrated](https://aws.amazon.com/blogs/training-and-certification/prove-your-data-analytics-skills-three-new-microcredentials-now-available/) | Data & databases | Real-time data streaming pipelines. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
+| AWS | [AWS Data Lakehouse Demonstrated](https://aws.amazon.com/blogs/training-and-certification/prove-your-data-analytics-skills-three-new-microcredentials-now-available/) | Data & databases | Data lakehouse architecture. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
+| AWS | [AWS Data Visualization Demonstrated](https://aws.amazon.com/blogs/training-and-certification/prove-your-data-analytics-skills-three-new-microcredentials-now-available/) | Data & databases | Analytics dashboards and reporting. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
+| AWS | [AWS Securing Agent Identities Demonstrated](https://aws.amazon.com/blogs/training-and-certification/prove-your-agentic-ai-skills-two-new-microcredentials-now-available/) | Cybersecurity | Identity and access for AI agents. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
+| AWS | [AWS Databases for Agentic AI Demonstrated](https://aws.amazon.com/blogs/training-and-certification/prove-your-agentic-ai-skills-two-new-microcredentials-now-available/) | Data & databases | Agent data and memory using AWS databases. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
+
+## Free assessed certificates and skill assessments
+
+| Provider | Credential | Category | Details |
+| --- | --- | --- | --- |
+| freeCodeCamp | [Python Certification](https://www.freecodecamp.org/news/freecodecamps-new-python-certification-is-now-live) | Software development | Programming and problem solving. |
+| freeCodeCamp | [JavaScript Certification](https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live/) | Software development | JavaScript programming. |
+| freeCodeCamp | [Relational Databases Certification](https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live/) | Data & databases | SQL and relational databases. |
+| freeCodeCamp / Microsoft | [Foundational C# with Microsoft](https://www.freecodecamp.org/) | Software development | C# fundamentals; distinct from Microsoft role-based certifications. |
+| Elsevier | [Elsevier Certified Peer Reviewer](https://researcheracademy.elsevier.com/navigating-peer-review/certified-peer-reviewer-course) | Research & academic publishing | Free Researcher Academy program covering the peer-review process, review reports and ethics; complete the required modules and assessment (3+ hours). Certification does not guarantee selection as a reviewer. |
+| IBM SkillsBuild | [Cybersecurity Fundamentals](https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals) | Cybersecurity | Complete the course and pass its assessment at 80% or higher; free for registered learners. |
+| Wiley | [Peer Reviewer Course](https://www.wileyresearcheracademy.com/p/peer-reviewer-course) | Research & academic publishing | Free peer-review course with assessment and certificate. |
+
+## Free course-based certifications and completion certificates
+
+| Provider | Credential | Category | Details |
+| --- | --- | --- | --- |
+| Fortinet | [Fortinet NSE 1 Certified in Cybersecurity](https://helpdesk.training.fortinet.com/support/solutions/articles/73000665753) | Cybersecurity | Complete the free online Cybersecurity and Cloud Fundamentals course under the July 2026 NSE requirements. |
+| Fortinet | [Fortinet NSE 2 Certified in Cybersecurity](https://helpdesk.training.fortinet.com/support/solutions/articles/73000665753) | Cybersecurity | Complete the free online Introduction to the Next Generation Firewall course. |
+| ACS | [ACS Reviewer Lab](https://institute.acs.org/courses/acs-reviewer-lab.html) | Research & academic publishing | Free peer review training with completion certificate and optional badge request. |
+| HubSpot Academy | [Digital Marketing Certification](https://academy.hubspot.com/courses/digital-marketing) | Business & marketing | Free certification course in digital marketing strategy. |
+| HubSpot Academy | [Content Marketing Certification](https://academy.hubspot.com/courses/content-marketing) | Business & marketing | Free certification course in content marketing. |
+
+## Credential catalogs
 
 | Provider | Credential | Category | Details |
 | --- | --- | --- | --- |
 | HackerRank | [Skills Verification](https://www.hackerrank.com/skills-verification) | Software development | SQL, Python, R, Java, JavaScript and other skills. |
 | Microsoft | [Applied Skills](https://learn.microsoft.com/en-us/credentials/applied-skills/) | AI & cloud | Interactive lab-based assessments; distinct from role-based certifications. |
-| freeCodeCamp | [Python Certification](https://www.freecodecamp.org/news/freecodecamps-new-python-certification-is-now-live) | Software development | Programming and problem solving. |
-| freeCodeCamp | [JavaScript Certification](https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live/) | Software development | JavaScript programming. |
-| freeCodeCamp | [Relational Databases Certification](https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live/) | Data & databases | SQL and relational databases. |
-| freeCodeCamp / Microsoft | [Foundational C# with Microsoft](https://www.freecodecamp.org/) | Software development | C# fundamentals; distinct from Microsoft role-based certifications. |
 | HubSpot Academy | [Certification catalog](https://academy.hubspot.com/certification-overview) | Business & marketing | Digital marketing and sales. Select only credentials whose exercises do not require paid subscriptions. |
+| Google Skillshop | [Google Ads certifications](https://support.google.com/skillshop/answer/14741235?hl=en) | Business & marketing | Foundational product-specific Google Ads assessments; advanced professional certifications are not publicly available. |
 
-## Free research and academic publishing certificate programs
-
-Training-based reviewer credentials are separate from standalone professional certification exams. Elsevier confirms free access; ACM's course is publicly listed, but the registration fee terms could not be independently verified during this update.
-
-| Provider | Credential | Category | Details |
-| --- | --- | --- | --- |
-| ACM | [ACM Certified Reviewer](https://reviewers.acm.org/training-course) | Research & academic publishing | Complete ACM's peer reviewer training and certification course covering review criteria, ethical responsibilities, and constructive evaluation of computing research. Registration and any applicable requirements should be checked with ACM. |
-| Elsevier | [Elsevier Certified Peer Reviewer](https://researcheracademy.elsevier.com/navigating-peer-review/certified-peer-reviewer-course) | Research & academic publishing | Free Researcher Academy program covering the peer-review process, review reports and ethics; complete the required modules and assessment (3+ hours). Certification does not guarantee selection as a reviewer. |
-
-## Limited-time offers
+## Existing vouchers only
 
 | Provider | Credential | Category | Details |
 | --- | --- | --- | --- |
 | ISC2 | [Certified in Cybersecurity (CC) – existing vouchers](https://www.isc2.org/landing/1mcc) | Cybersecurity | Closed to new applicants May 20, 2026. Existing valid exam codes may be used through December 31, 2026; maintenance fees may apply. |
+| Microsoft | [Data Days 2026 – DP-600 / DP-700 / DP-800](https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271) | Data & databases | 100% voucher request deadline passed December 10, 2026. Existing eligible holders must sit their exam by their assigned date, no later than December 31, 2026. Offer required two sessions and an 85% practice assessment score. |
 
-No new time-limited offer open to everyone was verified in this review.
+## Fee not verified
+
+| Provider | Credential | Category | Details |
+| --- | --- | --- | --- |
+| ACM | [ACM Certified Reviewer](https://reviewers.acm.org/training-course) | Research & academic publishing | Complete ACM's peer reviewer training and certification course covering review criteria, ethical responsibilities, and constructive evaluation of computing research. Registration and any applicable requirements should be checked with ACM. Current fee terms not independently confirmed; do not assume free. |
 
 ## Archived entries
 
