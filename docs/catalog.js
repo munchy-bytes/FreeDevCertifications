@@ -428,6 +428,45 @@ window.CATALOG = {
         "discount": 100,
         "terms": "https://aka.ms/dd/cert100/terms"
       }
+    ],
+    [
+      "UK Government Digital Service",
+      "Get Tech Certified 2026",
+      "AI & cloud",
+      "Conditional voucher",
+      "UK civil servants and eligible public-sector employees only; contractors excluded. Register with a work email. Claim available free exam vouchers by December 31, 2026; exam redemption deadlines vary by provider. Not every pathway awards a credential.",
+      "https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/",
+      null,
+      {
+        "opens": "2026-10-01",
+        "claimBy": "2026-12-31",
+        "discount": 100,
+        "terms": "https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/get-tech-certified-faqs/"
+      }
+    ],
+    [
+      "Cisco Networking Academy",
+      "Data Analytics Essentials",
+      "Data & databases",
+      "Assessed certificate",
+      "Free course and digital badge; pass the comprehensive exam with at least 70%. Covers analytics, Excel, SQL and Tableau; not a CCST or other professional Cisco certification.",
+      "https://www.credly.com/org/cisco/badge/data-analytics-essentials"
+    ],
+    [
+      "The Linux Foundation",
+      "LFS148: Getting Started with OpenTelemetry",
+      "Software development",
+      "Assessed certificate",
+      "Free course and digital badge; score at least 70% on the final exam. Covers application instrumentation, telemetry and the OpenTelemetry Collector; not a professional certification exam.",
+      "https://www.credly.com/org/the-linux-foundation/badge/lfs148-getting-started-with-opentelemetry"
+    ],
+    [
+      "Celonis",
+      "Process Intelligence Rising Star - Business",
+      "Business & marketing",
+      "Assessed certificate",
+      "Free for eligible academic users of Celonis Academy; complete required process intelligence, business value and demo training, then pass the Rising Stars Business Assessment. Digital badge; distinct from professional Celonis certification exams.",
+      "https://www.credly.com/org/celonis/badge/process-intelligence-rising-star-business"
     ]
   ],
   "archive": [
@@ -549,5 +588,5 @@ window.CATALOG = {
       "2026"
     ]
   ],
-  "updatedAt": "2026-12-12T12:31:48Z"
+  "updatedAt": "2026-12-12T12:37:36Z"
 };

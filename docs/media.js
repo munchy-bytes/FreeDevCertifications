@@ -26,7 +26,11 @@ window.LIBRARY_MEDIA = {
     "Wiley": "wiley.com",
     "ACS": "acs.org",
     "Google Skillshop": "skillshop.withgoogle.com",
-    "SAP": "sap.com"
+    "SAP": "sap.com",
+    "UK Government Digital Service": "gov.uk",
+    "Cisco Networking Academy": "netacad.com",
+    "The Linux Foundation": "linuxfoundation.org",
+    "Celonis": "celonis.com"
   },
   "credentials": {
     "Neo4j Certified Professional": {
@@ -210,6 +214,36 @@ window.LIBRARY_MEDIA = {
       "source": "https://graphacademy.neo4j.com/certifications/genai-certification",
       "label": "Certification artwork · contributor-supplied image",
       "kind": "artwork"
+    },
+    "Get Tech Certified 2026": {
+      "url": "https://governmentdigitalanddatahub.campaign.gov.uk/wp-content/uploads/sites/226/2026/08/gddh-learn-get-tech-certified-2026-logo1.png",
+      "source": "https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/",
+      "label": "Official campaign artwork",
+      "kind": "artwork"
+    },
+    "Data Analytics Essentials": {
+      "url": "https://images.credly.com/images/1fdfeaeb-e61c-4450-bdfe-a07bd4e715df/image.png",
+      "source": "https://api.credly.com/org/cisco/badge/data-analytics-essentials",
+      "label": "Official digital badge",
+      "kind": "badge"
+    },
+    "LFS148: Getting Started with OpenTelemetry": {
+      "url": "https://images.credly.com/images/a13653a5-3902-4eb9-96ca-790f6b535d4e/blob",
+      "source": "https://www.credly.com/org/the-linux-foundation/badge/lfs148-getting-started-with-opentelemetry",
+      "label": "Official digital badge",
+      "kind": "badge"
+    },
+    "Process Intelligence Rising Star - Business": {
+      "url": "https://images.credly.com/images/c76de7c4-0c98-40ce-ac27-ebb07aca6d73/image.png",
+      "source": "https://www.credly.com/org/celonis/badge/process-intelligence-rising-star-business",
+      "label": "Official digital badge",
+      "kind": "badge"
+    },
+    "AWS Data Lakehouse Demonstrated": {
+      "url": "https://images.credly.com/images/505b2a51-5e9c-4587-a632-cfa238fc0db3/blob",
+      "source": "https://www.credly.com/org/amazon-web-services/badge/aws-data-lakehouse-demonstrated",
+      "label": "Official microcredential badge",
+      "kind": "badge"
     }
   }
 };

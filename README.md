@@ -4,7 +4,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 12, 2026, 12:31 UTC**
+**Last updated: December 12, 2026, 12:37 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)**
 
@@ -52,6 +52,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | MongoDB | [MongoDB Associate Developer](https://www.mongodb.com/students) | Data & databases | Eligible students: verify GitHub Student Developer Pack membership and complete the relevant learning path. |
 | MongoDB | [MongoDB certifications for educators](https://www.mongodb.com/academia) | Data & databases | Join MongoDB for Educators and complete the Developer or DBA learning path. |
 | GitHub | [GitHub Foundations](https://education.github.com/experiences/foundations_certificate/) | Software development | Verified students; vouchers subject to availability. |
+| UK Government Digital Service | [Get Tech Certified 2026](https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/) | AI & cloud | UK civil servants and eligible public-sector employees only; contractors excluded. Register with a work email. Claim available free exam vouchers by December 31, 2026; exam redemption deadlines vary by provider. Not every pathway awards a credential. |
 
 ## Free microcredentials
 
@@ -78,6 +79,9 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | freeCodeCamp / Microsoft | [Foundational C# with Microsoft](https://www.freecodecamp.org/) | Software development | C# fundamentals; distinct from Microsoft role-based certifications. |
 | IBM SkillsBuild | [Cybersecurity Fundamentals](https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals) | Cybersecurity | Complete the course and pass its assessment at 80% or higher; free for registered learners. |
 | Wiley | [Peer Reviewer Course](https://www.wileyresearcheracademy.com/p/peer-reviewer-course) | Research & academic publishing | Free peer-review course with assessment and certificate. |
+| Cisco Networking Academy | [Data Analytics Essentials](https://www.credly.com/org/cisco/badge/data-analytics-essentials) | Data & databases | Free course and digital badge; pass the comprehensive exam with at least 70%. Covers analytics, Excel, SQL and Tableau; not a CCST or other professional Cisco certification. |
+| The Linux Foundation | [LFS148: Getting Started with OpenTelemetry](https://www.credly.com/org/the-linux-foundation/badge/lfs148-getting-started-with-opentelemetry) | Software development | Free course and digital badge; score at least 70% on the final exam. Covers application instrumentation, telemetry and the OpenTelemetry Collector; not a professional certification exam. |
+| Celonis | [Process Intelligence Rising Star - Business](https://www.credly.com/org/celonis/badge/process-intelligence-rising-star-business) | Business & marketing | Free for eligible academic users of Celonis Academy; complete required process intelligence, business value and demo training, then pass the Rising Stars Business Assessment. Digital badge; distinct from professional Celonis certification exams. |
 
 ## Free course-based certifications and completion certificates
 
