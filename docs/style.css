@@ -134,9 +134,9 @@ header{position:relative}
 
 /* Option 3: permanent, quiet first-visit memorial tribute. */
 .memorial-tribute:not([open]),.memorial-tribute-open[hidden]{display:none}
-.memorial-tribute{width:min(510px,calc(100% - 28px));max-width:none;max-height:calc(100vh - 28px);margin:auto;padding:0;border:1px solid var(--line);border-top:3px solid var(--brand-orange,#f58220);border-radius:20px;background:var(--panel);color:var(--ink);overflow:auto;box-shadow:0 20px 70px #0005;text-align:center}
+.memorial-tribute{width:min(680px,calc(100% - 28px));max-width:none;max-height:calc(100vh - 28px);margin:auto;padding:0;border:1px solid var(--line);border-top:3px solid var(--brand-orange,#f58220);border-radius:20px;background:var(--panel);color:var(--ink);overflow:auto;box-shadow:0 20px 70px #0005;text-align:center}
 .memorial-tribute::backdrop{background:rgba(0,0,0,.72)}
-.memorial-tribute-content{padding:26px 28px 22px}
+.memorial-tribute-content{padding:26px 40px 22px}
 .memorial-tribute-close{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font-size:1.5rem;line-height:1}
 .memorial-tribute-portrait{display:block;width:144px;height:135px;max-width:100%;object-fit:contain;border-radius:16px;margin:0 auto 15px;border:1px solid var(--line)}
 .memorial-tribute-kicker{font-size:.69rem;text-transform:uppercase;letter-spacing:.14em;font-weight:750;color:var(--accent);margin:0 0 7px}
@@ -147,7 +147,7 @@ header{position:relative}
 .memorial-tribute-divider{display:flex;align-items:center;justify-content:center;gap:9px;margin:16px auto;width:128px;color:var(--accent)}
 .memorial-tribute-divider span{height:1px;background:currentColor;flex:1;opacity:.6}
 .memorial-tribute-divider i{width:6px;height:6px;background:currentColor;transform:rotate(45deg)}
-#memorial-tribute-copy{font-size:.9rem;line-height:1.65;margin:0 auto 15px;max-width:390px}
+#memorial-tribute-copy{font-size:.9rem;line-height:1.65;margin:0 auto 15px;max-width:520px}
 .memorial-tribute-quote{margin:0;padding:12px 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .memorial-tribute-quote blockquote{font-style:italic;font-size:.9rem;line-height:1.5;margin:0}
 .memorial-tribute-quote figcaption{color:var(--muted);font-size:.71rem;margin-top:5px}
@@ -158,3 +158,16 @@ header{position:relative}
 .memorial-tribute-open{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:6px 10px;border:1px solid var(--line);border-radius:7px;background:var(--soft);color:var(--accent);font-size:.74rem;font-weight:700}
 @media(max-width:520px){.memorial-tribute-content{padding:22px 17px 18px}.memorial-tribute-portrait{width:115px;height:108px}.memorial-tribute-divider{margin:12px auto}#memorial-tribute-copy{font-size:.85rem}.memorial-tribute-continue{width:100%;margin-top:15px}}
 @media(max-height:620px){.memorial-tribute-content{padding-top:18px;padding-bottom:15px}.memorial-tribute-portrait{width:100px;height:94px;margin-bottom:9px}}
+
+/* Faceted collection totals and visible active-filter feedback. */
+.results{flex-wrap:wrap}
+.result-summary{display:flex;align-items:center;flex-wrap:wrap;gap:7px 10px;min-width:0}
+.active-filter-indicator[hidden],.clear-active-filters[hidden],.collection-count-note[hidden]{display:none}
+.active-filter-indicator{display:inline-flex;align-items:center;gap:5px;background:var(--soft);color:var(--accent);border:1px solid var(--accent);border-radius:7px;padding:4px 7px;font-size:.72rem;font-weight:750;line-height:1.35;white-space:nowrap}
+.active-filter-indicator svg{flex-shrink:0}
+.active-filter-count{font-variant-numeric:tabular-nums;font-size:.68rem;min-width:16px;text-align:center}
+.clear-active-filters{padding:3px 0;border:0;background:none;color:var(--accent);font-size:.73rem;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.collection-count-note{font-size:.69rem;color:var(--muted);line-height:1.4;margin:-5px 8px 10px}
+.cat[data-empty=true]:not([aria-pressed=true]) .cat-count{opacity:.55}
+.cat-count{font-variant-numeric:tabular-nums}
+@media(max-width:520px){.result-summary{gap:6px 8px}.active-filter-indicator{font-size:.68rem}.clear-active-filters{font-size:.7rem}}

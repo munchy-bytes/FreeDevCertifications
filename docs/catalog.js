@@ -588,5 +588,5 @@ window.CATALOG = {
       "2026"
     ]
   ],
-  "updatedAt": "2026-12-12T13:58:10Z"
+  "updatedAt": "2026-12-12T14:02:19Z"
 };
