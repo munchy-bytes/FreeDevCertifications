@@ -408,7 +408,7 @@ window.CATALOG = {
       {
         "opens": "2026-10-01",
         "claimBy": "2026-12-31",
-        "examBy": "2026-12-31",
+        "examBy": "2027-01-31",
         "discount": 100,
         "terms": "https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
       }
