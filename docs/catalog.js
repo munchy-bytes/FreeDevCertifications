@@ -200,6 +200,22 @@ window.CATALOG = {
       "Existing vouchers only",
       "Closed to new applicants May 20, 2026. Existing valid exam codes may be used through December 31, 2026; maintenance fees may apply.",
       "https://www.isc2.org/landing/1mcc"
+    ],
+    [
+      "ACM",
+      "ACM Certified Reviewer",
+      "Research & academic publishing",
+      "Certificate program",
+      "Complete ACM's peer reviewer training and certification course covering review criteria, ethical responsibilities, and constructive evaluation of computing research. Registration and any applicable requirements should be checked with ACM.",
+      "https://reviewers.acm.org/training-course"
+    ],
+    [
+      "Elsevier",
+      "Elsevier Certified Peer Reviewer",
+      "Research & academic publishing",
+      "Certificate program",
+      "Free Researcher Academy program covering the peer-review process, review reports and ethics; complete the required modules and assessment (3+ hours). Certification does not guarantee selection as a reviewer.",
+      "https://researcheracademy.elsevier.com/navigating-peer-review/certified-peer-reviewer-course"
     ]
   ],
   "archive": [
