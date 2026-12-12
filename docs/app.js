@@ -48,3 +48,20 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   dialog.addEventListener("click",function(event){if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close()}});
   dialog.addEventListener("close",function(){trigger.focus()});
 })();
+
+// Permanent memorial: one automatic opening per browser; manual opening always available.
+(function(){
+  const dialog=document.getElementById("memorial-tribute"),trigger=document.getElementById("memorial-tribute-open"),close=document.getElementById("memorial-tribute-close"),continueButton=document.getElementById("memorial-tribute-continue");
+  if(!dialog||!close||!continueButton||typeof dialog.showModal!=="function")return;
+  const key="munchy-bytes-memorial-seen-v1";
+  let openedManually=false;
+  function hasSeen(){try{if(localStorage.getItem(key)==="1")return true}catch(e){}try{return sessionStorage.getItem(key)==="1"}catch(e){return false}}
+  function markSeen(){try{localStorage.setItem(key,"1")}catch(e){}try{sessionStorage.setItem(key,"1")}catch(e){}}
+  function open(manual){if(dialog.open)return;openedManually=manual;dialog.showModal();markSeen()}
+  if(trigger){trigger.hidden=false;trigger.addEventListener("click",()=>open(true))}
+  close.addEventListener("click",()=>dialog.close());
+  continueButton.addEventListener("click",()=>dialog.close());
+  dialog.addEventListener("click",event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close()}});
+  dialog.addEventListener("close",()=>{if(openedManually&&trigger)trigger.focus();openedManually=false});
+  if(!hasSeen())open(false);
+})();
