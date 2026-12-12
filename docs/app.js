@@ -106,3 +106,104 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   dialog.addEventListener("close",()=>{if(openedManually&&trigger)trigger.focus();openedManually=false});
   if(!isDismissed())open(false);
 })();
+
+
+
+// Optional first-party consent for GA4 usage measurement. Shared by Discover and Archive.
+// No analytics library or events are sent before opt-in; no public visitor counters.
+(function(){
+  "use strict";
+  const id="G-KPLMJVE136",key="fdc-analytics-consent-v1",page=document.body.dataset.page||"directory";
+  const disableKey="ga-disable-"+id;
+  let choice=null,started=false,searchTimer;
+  try{choice=localStorage.getItem(key)}catch(e){}
+  const footer=document.querySelector(".footer-meta"),header=document.querySelector("header");
+  if(!footer||!header)return;
+  const panel=document.createElement("section");
+  panel.className="wrap";
+  panel.setAttribute("aria-label","Optional analytics");
+  panel.style.marginTop="12px";
+  const notice=document.createElement("div");
+  notice.className="notice";
+  notice.style.display="flex";
+  notice.style.flexWrap="wrap";
+  notice.style.alignItems="center";
+  notice.style.gap="12px";
+  const copy=document.createElement("div");
+  copy.style.flex="1 1 260px";
+  const title=document.createElement("strong");
+  title.textContent="Optional website analytics";
+  const description=document.createElement("p");
+  description.style.margin="4px 0";
+  description.textContent="With your permission, Google Analytics measures visits and directory interactions using cookies to help us improve this website. You can decline and use all features, or change your choice at any time.";
+  const info=document.createElement("a");
+  info.href="https://policies.google.com/technologies/partner-sites";
+  info.target="_blank";info.rel="noopener noreferrer";
+  info.textContent="How Google uses data ↗";
+  copy.append(title,description,info);
+  const controls=document.createElement("div");
+  controls.style.display="flex";controls.style.flexWrap="wrap";controls.style.gap="8px";
+  const button=(label,cls)=>{const b=document.createElement("button");b.type="button";b.className=cls;b.textContent=label;return b};
+  const accept=button("Allow analytics","primary-action"),decline=button("Decline analytics","reset");
+  controls.append(accept,decline);notice.append(copy,controls);panel.append(notice);header.after(panel);
+  const settings=button("Privacy & analytics settings","reset");
+  settings.setAttribute("aria-expanded","false");
+  footer.append(settings);
+  function show(open){panel.hidden=!open;settings.setAttribute("aria-expanded",String(open))}
+  function persist(value){choice=value;try{localStorage.setItem(key,value)}catch(e){}}
+  function start(){
+    if(started||choice!=="granted")return;
+    started=true;window[disableKey]=false;
+    window.dataLayer=window.dataLayer||[];
+    window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};
+    window.gtag("consent","default",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+    window.gtag("js",new Date());
+    window.gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false,cookie_prefix:"fdc",cookie_path:"/FreeDevCertifications/"});
+    const script=document.createElement("script");script.async=true;script.src="https://www.googletagmanager.com/gtag/js?id="+encodeURIComponent(id);document.head.append(script);
+  }
+  function stop(){
+    window[disableKey]=true;
+    clearTimeout(searchTimer);
+    if(started&&window.gtag)window.gtag("consent","update",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+    for(const cookie of document.cookie.split(";")){
+      const name=cookie.trim().split("=")[0];
+      if(/^fdc_ga(?:_|$)/.test(name)){
+        for(const path of ["/","/FreeDevCertifications/"]){
+          document.cookie=name+"=; Max-Age=0; path="+path;
+          document.cookie=name+"=; Max-Age=0; path="+path+"; domain="+location.hostname;
+        }
+      }
+    }
+  }
+  function send(event,params={}){
+    if(choice==="granted"&&started&&window.gtag)window.gtag("event",event,{...params,catalog_page:page,send_to:id});
+  }
+  accept.addEventListener("click",()=>{const reload=started&&choice==="denied";persist("granted");show(false);if(reload){location.reload();return}start()});
+  decline.addEventListener("click",()=>{persist("denied");stop();show(false)});
+  settings.addEventListener("click",()=>{show(panel.hidden);if(!panel.hidden){panel.scrollIntoView({block:"nearest"});accept.focus()}});
+  show(choice!=="granted"&&choice!=="denied");
+  if(choice==="granted")start();else window[disableKey]=true;
+  document.addEventListener("click",event=>{
+    const target=event.target instanceof Element?event.target:null;if(!target)return;
+    const cat=target.closest("#categories .cat");
+    if(cat){send("collection_select",{collection_name:cat.querySelector("strong")?.textContent||"All"});return}
+    const essential=target.closest("#essential-filter");
+    if(essential){send("credential_filter",{credential_status:essential.getAttribute("aria-pressed")==="true"?"Essential free certifications":"All"});return}
+    const link=target.closest(".cardfoot a, a.feature-link");
+    if(link){
+      const card=link.closest(".cert"),feature=link.closest(".feature-copy");
+      const name=(card?.querySelector("h3")||feature?.querySelector("strong"))?.textContent;
+      const provider=(card||feature)?.querySelector(".provider")?.textContent;
+      if(name)send("certification_click",{credential_name:name,credential_provider:provider||"",placement:card?"directory_card":"featured"});
+    }
+  });
+  for(const [selector,event,param] of [["provider","provider_select","credential_provider"],["type","credential_filter","credential_status"]]){
+    document.getElementById(selector)?.addEventListener("change",e=>send(event,{[param]:e.target.value}));
+  }
+  document.getElementById("search")?.addEventListener("input",e=>{
+    clearTimeout(searchTimer);
+    if(choice!=="granted"||!e.target.value.trim())return;
+    // Never transmit user-entered search text.
+    searchTimer=setTimeout(()=>send("catalog_search",{search_used:true}),800);
+  });
+})();
