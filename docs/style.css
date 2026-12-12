@@ -238,3 +238,14 @@ body.analytics-consent-open{padding-bottom:96px}
 .footer-rss-separator{color:var(--muted);font-size:.8rem;line-height:1}
 @media(max-width:900px){.spotlight-rss{font-size:.69rem;margin-right:6px;gap:3px}}
 @media(max-width:700px){.spotlight-new-group{border-right:0;border-bottom:1px solid var(--line)}}
+
+
+/* Optional public GA4 aggregate metrics, separate from the catalog timestamp. */
+.visitor-metrics[hidden]{display:none!important}
+.visitor-metrics{border-top:1px solid var(--line);margin-top:15px;padding-top:13px;text-align:center}
+.visitor-metrics-grid{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px 30px}
+.visitor-metric{display:inline-flex;align-items:center;gap:6px;font-size:.77rem;white-space:nowrap}
+.visitor-metric svg{color:var(--accent);flex-shrink:0}
+.visitor-metric strong{font-size:1rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.visitor-metrics-status{display:block;margin-top:7px;color:var(--muted);font-size:.69rem;line-height:1.4}
+@media(max-width:520px){.visitor-metrics-grid{gap:8px 15px}.visitor-metric{font-size:.73rem}.visitor-metric strong{font-size:.92rem}}
