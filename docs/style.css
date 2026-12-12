@@ -171,3 +171,11 @@ header{position:relative}
 .cat[data-empty=true]:not([aria-pressed=true]) .cat-count{opacity:.55}
 .cat-count{font-variant-numeric:tabular-nums}
 @media(max-width:520px){.result-summary{gap:6px 8px}.active-filter-indicator{font-size:.68rem}.clear-active-filters{font-size:.7rem}}
+
+/* Equal-width featured exam tiles; the archive remains in navigation. */
+.bento-feature{grid-column:span 6;min-width:0}
+.bento-feature[hidden]{display:none}
+.bento-feature.feature-full{grid-column:1/-1}
+.bento-feature .featured-content{min-width:0}
+.bento-feature .feature-copy strong{overflow-wrap:anywhere}
+@media(max-width:640px){.bento-feature{grid-column:1/-1}}

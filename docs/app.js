@@ -30,11 +30,30 @@ function syncEssential(){if(!essentialButton)return;const active=state.type===es
 
 $("hero-count").textContent=String(items.length);
 const breakdown=$("hero-breakdown");(archived?[[n("Expired offer"),"Expired offers"],[n("Unverified"),"Unverified"],[items.length-n("Expired offer")-n("Unverified"),"Other historical"]]:[[n("Free exam")+n("Occasional free exam"),"Free exams"],[n("Conditional voucher")+n("Existing vouchers only"),"Vouchers"],[items.length-n("Free exam")-n("Occasional free exam")-n("Conditional voucher")-n("Existing vouchers only"),"Other listings"]]).forEach(([v,l],i)=>{const bar=el("span","breakdown-segment segment-"+i);bar.style.flexGrow=String(v);bar.title=l+": "+v;breakdown.append(bar)});
-// UTC Monday-based weekly rotation, deterministic for all visitors. Eligible promotions override it.
-function featuredFor(rows,date){const d=date.toISOString().slice(0,10);const promos=rows.filter(r=>r[3]==="Occasional free exam"&&r[7]&&r[7].discount===100&&(!r[7].opens||r[7].opens<=d)&&d<=r[7].claimBy).sort((a,b)=>a[7].claimBy.localeCompare(b[7].claimBy)||a[1].localeCompare(b[1]));if(promos.length)return promos[0];const pool=rows.filter(r=>["Free exam","Assessed certificate","Course-based certification","Microcredential","Completion certificate","Skills assessment"].includes(r[3])).sort((a,b)=>a[1].localeCompare(b[1]));if(!pool.length)return null;// Seeded shuffle creates a stable pseudo-random order; consecutive weeks use different entries.
-let seed=0x4d425954;for(let i=pool.length-1;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const j=seed%(i+1);[pool[i],pool[j]]=[pool[j],pool[i]]}const week=Math.floor((date.getTime()-Date.UTC(1970,0,5))/604800000);return pool[((week%pool.length)+pool.length)%pool.length]}
-const feature=archived?null:featuredFor(items,new Date());
-if(feature&&$("featured-content")){const [provider,name,category,type,details,url]=feature;const holder=$("featured-content"),visual=cover(provider,name,category,type);visual.classList.add("featured-cover");const copy=el("div","feature-copy"),title=el("strong","",name),brand=el("span","provider");brand.append(providerIcon(provider),document.createTextNode(provider));const link=el("a","feature-link",type==="Occasional free exam"?"Claim free exam ↗":"Explore certification ↗");link.href=url;link.target="_blank";link.rel="noopener noreferrer";const promo=type==="Occasional free exam";if(promo){const label=$("feature").querySelector(".eyebrow");label.textContent="Limited-time free exam";const deadline=el("small","feature-deadline","Claim by "+feature[7].claimBy);copy.append(brand,title,deadline,link)}else copy.append(brand,title,link);holder.append(visual,copy)}
+// Two distinct featured exams. Active 100% offers first, then a shared UTC Monday rotation.
+function featuredExamsFor(rows,date){
+  const day=date.toISOString().slice(0,10),key=r=>r[0]+"\u0000"+r[1];
+  const distinct=entries=>{const seen=new Set();return entries.filter(r=>{const k=key(r);if(seen.has(k))return false;seen.add(k);return true})};
+  const promos=distinct(rows.filter(r=>r[3]==="Occasional free exam"&&r[7]?.discount===100&&(!r[7].opens||r[7].opens<=day)&&r[7].claimBy&&day<=r[7].claimBy&&(!r[7].examBy||day<=r[7].examBy)).sort((a,b)=>a[7].claimBy.localeCompare(b[7].claimBy)||a[1].localeCompare(b[1])));
+  const selected=promos.slice(0,2),used=new Set(selected.map(key));
+  const pool=distinct(rows.filter(r=>r[3]==="Free exam"&&!used.has(key(r))&&(!r[7]?.examBy||day<=r[7].examBy)).sort((a,b)=>a[1].localeCompare(b[1])||a[0].localeCompare(b[0])));
+  let seed=0x4d425954;for(let i=pool.length-1;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const j=seed%(i+1);[pool[i],pool[j]]=[pool[j],pool[i]]}
+  const week=Math.floor((date.getTime()-Date.UTC(1970,0,5))/604800000);
+  if(pool.length){const slots=2-selected.length,offset=((week*slots%pool.length)+pool.length)%pool.length;for(let i=0;i<Math.min(slots,pool.length);i++)selected.push(pool[(offset+i)%pool.length])}
+  return selected;
+}
+const featured=archived?[]:featuredExamsFor(items,new Date());
+[["feature","featured-content"],["feature-secondary","featured-content-secondary"]].forEach(([tileId,contentId],i)=>{
+  const tile=$(tileId),holder=$(contentId),feature=featured[i];if(!tile||!holder)return;
+  tile.hidden=!feature;if(!feature)return;
+  tile.classList.toggle("feature-full",featured.length===1);
+  const [provider,name,category,type,details,url]=feature,visual=cover(provider,name,category,type);
+  visual.classList.add("featured-cover");const copy=el("div","feature-copy"),title=el("strong","",name),brand=el("span","provider");
+  brand.append(providerIcon(provider),document.createTextNode(provider));const promo=type==="Occasional free exam";
+  const link=el("a","feature-link",promo?"Claim free exam ↗":"Explore certification ↗");link.href=url;link.target="_blank";link.rel="noopener noreferrer";
+  tile.querySelector(".eyebrow").textContent=promo?"Limited-time free exam":"Featured free exam";
+  copy.append(brand,title);if(promo)copy.append(el("small","feature-deadline","Claim by "+feature[7].claimBy));copy.append(link);holder.append(visual,copy);
+});
 // Faceted collection counts use the same filtering rules as the catalog,
 // except for the selected collection itself, so alternative collections remain browsable.
 function matchingEntries(type=state.type,category=state.category){const words=state.search.toLowerCase().trim().split(/\s+/).filter(Boolean);return items.filter(r=>(category==="All"||r[2]===category)&&(state.provider==="All"||r[0]===state.provider)&&matchesType(r[3],type)&&words.every(w=>r.join(" ").toLowerCase().includes(w)))}
