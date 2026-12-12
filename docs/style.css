@@ -179,3 +179,8 @@ header{position:relative}
 .bento-feature .featured-content{min-width:0}
 .bento-feature .feature-copy strong{overflow-wrap:anywhere}
 @media(max-width:640px){.bento-feature{grid-column:1/-1}}
+
+/* Full-quality CV asset, shared by both memorial entry points. */
+.memorial-cv-dialog{width:min(1400px,calc(100% - 32px));margin:auto}
+.memorial-tribute-quote .memorial-cv-link{font-size:inherit}
+@media(max-width:520px){.memorial-cv-dialog{width:calc(100% - 20px)}}
