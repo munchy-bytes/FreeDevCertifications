@@ -141,7 +141,7 @@ window.CATALOG = {
       "HackerRank",
       "Skills Verification",
       "Software development",
-      "Skills assessment",
+      "Credential catalog",
       "SQL, Python, R, Java, JavaScript and other skills.",
       "https://www.hackerrank.com/skills-verification"
     ],
@@ -149,7 +149,7 @@ window.CATALOG = {
       "Microsoft",
       "Applied Skills",
       "AI & cloud",
-      "Skills assessment",
+      "Credential catalog",
       "Interactive lab-based assessments; distinct from role-based certifications.",
       "https://learn.microsoft.com/en-us/credentials/applied-skills/"
     ],
@@ -157,7 +157,7 @@ window.CATALOG = {
       "freeCodeCamp",
       "Python Certification",
       "Software development",
-      "Skills assessment",
+      "Assessed certificate",
       "Programming and problem solving.",
       "https://www.freecodecamp.org/news/freecodecamps-new-python-certification-is-now-live"
     ],
@@ -165,7 +165,7 @@ window.CATALOG = {
       "freeCodeCamp",
       "JavaScript Certification",
       "Software development",
-      "Skills assessment",
+      "Assessed certificate",
       "JavaScript programming.",
       "https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live/"
     ],
@@ -173,7 +173,7 @@ window.CATALOG = {
       "freeCodeCamp",
       "Relational Databases Certification",
       "Data & databases",
-      "Skills assessment",
+      "Assessed certificate",
       "SQL and relational databases.",
       "https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live/"
     ],
@@ -181,7 +181,7 @@ window.CATALOG = {
       "freeCodeCamp / Microsoft",
       "Foundational C# with Microsoft",
       "Software development",
-      "Skills assessment",
+      "Assessed certificate",
       "C# fundamentals; distinct from Microsoft role-based certifications.",
       "https://www.freecodecamp.org/"
     ],
@@ -189,7 +189,7 @@ window.CATALOG = {
       "HubSpot Academy",
       "Certification catalog",
       "Business & marketing",
-      "Skills assessment",
+      "Credential catalog",
       "Digital marketing and sales. Select only credentials whose exercises do not require paid subscriptions.",
       "https://academy.hubspot.com/certification-overview"
     ],
@@ -199,23 +199,235 @@ window.CATALOG = {
       "Cybersecurity",
       "Existing vouchers only",
       "Closed to new applicants May 20, 2026. Existing valid exam codes may be used through December 31, 2026; maintenance fees may apply.",
-      "https://www.isc2.org/landing/1mcc"
+      "https://www.isc2.org/landing/1mcc",
+      null,
+      {
+        "examBy": "2026-12-31"
+      }
     ],
     [
       "ACM",
       "ACM Certified Reviewer",
       "Research & academic publishing",
-      "Certificate program",
-      "Complete ACM's peer reviewer training and certification course covering review criteria, ethical responsibilities, and constructive evaluation of computing research. Registration and any applicable requirements should be checked with ACM.",
+      "Fee unverified",
+      "Complete ACM's peer reviewer training and certification course covering review criteria, ethical responsibilities, and constructive evaluation of computing research. Registration and any applicable requirements should be checked with ACM. Current fee terms not independently confirmed; do not assume free.",
       "https://reviewers.acm.org/training-course"
     ],
     [
       "Elsevier",
       "Elsevier Certified Peer Reviewer",
       "Research & academic publishing",
-      "Certificate program",
+      "Assessed certificate",
       "Free Researcher Academy program covering the peer-review process, review reports and ethics; complete the required modules and assessment (3+ hours). Certification does not guarantee selection as a reviewer.",
       "https://researcheracademy.elsevier.com/navigating-peer-review/certified-peer-reviewer-course"
+    ],
+    [
+      "Oracle",
+      "Oracle Agentic AI Foundations Associate",
+      "AI & cloud",
+      "Free exam",
+      "Free certification exam on agentic AI concepts and patterns.",
+      "https://learn.oracle.com/ols/learning-path/become-an-oracle-agentic-ai-foundations-associate/146553/163239"
+    ],
+    [
+      "Oracle",
+      "Oracle Multicloud Foundations Associate",
+      "AI & cloud",
+      "Free exam",
+      "Foundations-level multicloud certification.",
+      "https://learn.oracle.com/ols/learning-path/become-an-oracle-multicloud-foundations-associate/163512/166469"
+    ],
+    [
+      "Oracle",
+      "Oracle AI Database Foundations Associate",
+      "Data & databases",
+      "Free exam",
+      "Foundations-level AI database certification.",
+      "https://learn.oracle.com/ols/learning-path/become-an-oracle-ai-database-foundations-associate/146553/162213"
+    ],
+    [
+      "Google Skillshop",
+      "Google Analytics Certification",
+      "Business & marketing",
+      "Free exam",
+      "Google Analytics measurement certification; distinct from Google Cloud professional exams.",
+      "https://support.google.com/skillshop/answer/14744470?hl=en"
+    ],
+    [
+      "Google Skillshop",
+      "Google Ads certifications",
+      "Business & marketing",
+      "Credential catalog",
+      "Foundational product-specific Google Ads assessments; advanced professional certifications are not publicly available.",
+      "https://support.google.com/skillshop/answer/14741235?hl=en"
+    ],
+    [
+      "IBM SkillsBuild",
+      "Cybersecurity Fundamentals",
+      "Cybersecurity",
+      "Assessed certificate",
+      "Complete the course and pass its assessment at 80% or higher; free for registered learners.",
+      "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals"
+    ],
+    [
+      "Fortinet",
+      "Fortinet NSE 1 Certified in Cybersecurity",
+      "Cybersecurity",
+      "Course-based certification",
+      "Complete the free online Cybersecurity and Cloud Fundamentals course under the July 2026 NSE requirements.",
+      "https://helpdesk.training.fortinet.com/support/solutions/articles/73000665753"
+    ],
+    [
+      "Fortinet",
+      "Fortinet NSE 2 Certified in Cybersecurity",
+      "Cybersecurity",
+      "Course-based certification",
+      "Complete the free online Introduction to the Next Generation Firewall course.",
+      "https://helpdesk.training.fortinet.com/support/solutions/articles/73000665753"
+    ],
+    [
+      "Wiley",
+      "Peer Reviewer Course",
+      "Research & academic publishing",
+      "Assessed certificate",
+      "Free peer-review course with assessment and certificate.",
+      "https://www.wileyresearcheracademy.com/p/peer-reviewer-course"
+    ],
+    [
+      "ACS",
+      "ACS Reviewer Lab",
+      "Research & academic publishing",
+      "Completion certificate",
+      "Free peer review training with completion certificate and optional badge request.",
+      "https://institute.acs.org/courses/acs-reviewer-lab.html"
+    ],
+    [
+      "HubSpot Academy",
+      "Digital Marketing Certification",
+      "Business & marketing",
+      "Course-based certification",
+      "Free certification course in digital marketing strategy.",
+      "https://academy.hubspot.com/courses/digital-marketing"
+    ],
+    [
+      "HubSpot Academy",
+      "Content Marketing Certification",
+      "Business & marketing",
+      "Course-based certification",
+      "Free certification course in content marketing.",
+      "https://academy.hubspot.com/courses/content-marketing"
+    ],
+    [
+      "AWS",
+      "AWS Serverless Demonstrated",
+      "AI & cloud",
+      "Microcredential",
+      "Serverless applications and troubleshooting. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams.",
+      "https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/"
+    ],
+    [
+      "AWS",
+      "AWS Agentic AI Demonstrated",
+      "AI & cloud",
+      "Microcredential",
+      "Agentic AI workloads and Bedrock. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams.",
+      "https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/"
+    ],
+    [
+      "AWS",
+      "AWS Application Networking Demonstrated",
+      "AI & cloud",
+      "Microcredential",
+      "Application networking in AWS. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams.",
+      "https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/"
+    ],
+    [
+      "AWS",
+      "AWS Incident Response Demonstrated",
+      "Cybersecurity",
+      "Microcredential",
+      "Respond to incidents in AWS. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams.",
+      "https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/"
+    ],
+    [
+      "AWS",
+      "AWS MLOps Demonstrated",
+      "AI & cloud",
+      "Microcredential",
+      "Machine learning operations. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams.",
+      "https://aws.amazon.com/blogs/training-and-certification/may-2026-new-offerings/"
+    ],
+    [
+      "AWS",
+      "AWS Data Streaming Demonstrated",
+      "Data & databases",
+      "Microcredential",
+      "Real-time data streaming pipelines. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams.",
+      "https://aws.amazon.com/blogs/training-and-certification/prove-your-data-analytics-skills-three-new-microcredentials-now-available/"
+    ],
+    [
+      "AWS",
+      "AWS Data Lakehouse Demonstrated",
+      "Data & databases",
+      "Microcredential",
+      "Data lakehouse architecture. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams.",
+      "https://aws.amazon.com/blogs/training-and-certification/prove-your-data-analytics-skills-three-new-microcredentials-now-available/"
+    ],
+    [
+      "AWS",
+      "AWS Data Visualization Demonstrated",
+      "Data & databases",
+      "Microcredential",
+      "Analytics dashboards and reporting. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams.",
+      "https://aws.amazon.com/blogs/training-and-certification/prove-your-data-analytics-skills-three-new-microcredentials-now-available/"
+    ],
+    [
+      "AWS",
+      "AWS Securing Agent Identities Demonstrated",
+      "Cybersecurity",
+      "Microcredential",
+      "Identity and access for AI agents. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams.",
+      "https://aws.amazon.com/blogs/training-and-certification/prove-your-agentic-ai-skills-two-new-microcredentials-now-available/"
+    ],
+    [
+      "AWS",
+      "AWS Databases for Agentic AI Demonstrated",
+      "Data & databases",
+      "Microcredential",
+      "Agent data and memory using AWS databases. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams.",
+      "https://aws.amazon.com/blogs/training-and-certification/prove-your-agentic-ai-skills-two-new-microcredentials-now-available/"
+    ],
+    [
+      "SAP",
+      "SAP Certified – Joule Studio Developer",
+      "AI & cloud",
+      "Occasional free exam",
+      "One free exam attempt. Claim by December 31, 2026; the campaign page says finish by January 31, 2027, but the FAQ still says December 31, 2026. Plan for the earlier deadline; complete practice tasks and exam within the 24-hour practice-system window.",
+      "https://learning.sap.com/joule-studio-certification",
+      null,
+      {
+        "opens": "2026-10-01",
+        "claimBy": "2026-12-31",
+        "examBy": "2026-12-31",
+        "discount": 100,
+        "terms": "https://learning.sap.com/helpcenter/certification-support/free-joule-studio"
+      }
+    ],
+    [
+      "Microsoft",
+      "Data Days 2026 – DP-600 / DP-700 / DP-800",
+      "Data & databases",
+      "Existing vouchers only",
+      "100% voucher request deadline passed December 10, 2026. Existing eligible holders must sit their exam by their assigned date, no later than December 31, 2026. Offer required two sessions and an 85% practice assessment score.",
+      "https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271",
+      null,
+      {
+        "opens": "2026-11-02",
+        "claimBy": "2026-12-10",
+        "examBy": "2026-12-31",
+        "discount": 100,
+        "terms": "https://aka.ms/dd/cert100/terms"
+      }
     ]
   ],
   "archive": [
