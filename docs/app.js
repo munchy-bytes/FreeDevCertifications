@@ -11,7 +11,7 @@ const view=$("view");let layout="grid";try{if(localStorage.getItem("library-view
 
 const state={category:"All",search:"",provider:"All",type:"All",sort:"default"};
 const counts=items.reduce((a,r)=>(a[r[2]]=(a[r[2]]||0)+1,a),Object.create(null));
-const theme=$("theme");let themeChoice="dark";try{const t=localStorage.getItem("cert-theme-v2");if(["dark","light","system"].includes(t))themeChoice=t}catch(e){}function applyTheme(value){if(value==="system")delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=value;theme.value=value;}applyTheme(themeChoice);theme.addEventListener("change",()=>{applyTheme(theme.value);try{localStorage.setItem("cert-theme-v2",theme.value)}catch(e){}});
+const theme=$("theme");let themeChoice="system";try{const t=localStorage.getItem("cert-theme-v2");if(["dark","light","system"].includes(t))themeChoice=t}catch(e){}function applyTheme(value){if(value==="system")delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=value;theme.value=value;}applyTheme(themeChoice);theme.addEventListener("change",()=>{applyTheme(theme.value);try{localStorage.setItem("cert-theme-v2",theme.value)}catch(e){}});
 $("reviewed").textContent=data.reviewed;
 const updated=$("last-updated");if(updated&&data.updatedAt){const date=new Date(data.updatedAt);if(Number.isFinite(date.getTime())){updated.dateTime=data.updatedAt;updated.textContent=new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit",hourCycle:"h23",timeZone:"UTC"}).format(date)+" UTC";updated.title=data.updatedAt;}}
 const n=t=>items.filter(r=>r[3]===t).length;
