@@ -74,7 +74,6 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | freeCodeCamp | [JavaScript Certification](https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live/) | Software development | JavaScript programming. |
 | freeCodeCamp | [Relational Databases Certification](https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live/) | Data & databases | SQL and relational databases. |
 | freeCodeCamp / Microsoft | [Foundational C# with Microsoft](https://www.freecodecamp.org/) | Software development | C# fundamentals; distinct from Microsoft role-based certifications. |
-| Elsevier | [Elsevier Certified Peer Reviewer](https://researcheracademy.elsevier.com/navigating-peer-review/certified-peer-reviewer-course) | Research & academic publishing | Free Researcher Academy program covering the peer-review process, review reports and ethics; complete the required modules and assessment (3+ hours). Certification does not guarantee selection as a reviewer. |
 | IBM SkillsBuild | [Cybersecurity Fundamentals](https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals) | Cybersecurity | Complete the course and pass its assessment at 80% or higher; free for registered learners. |
 | Wiley | [Peer Reviewer Course](https://www.wileyresearcheracademy.com/p/peer-reviewer-course) | Research & academic publishing | Free peer-review course with assessment and certificate. |
 
@@ -88,6 +87,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | HubSpot Academy | [Digital Marketing Certification](https://academy.hubspot.com/courses/digital-marketing) | Business & marketing | Free certification course in digital marketing strategy. |
 | HubSpot Academy | [Content Marketing Certification](https://academy.hubspot.com/courses/content-marketing) | Business & marketing | Free certification course in content marketing. |
 | ACM | [ACM Certified Reviewer](https://reviewers.acm.org/training-course) | Research & academic publishing | Free peer reviewer training and certification course covering review criteria, ethical responsibilities and constructive evaluation of computing research. Complete the required training and any applicable assessments. |
+| Elsevier | [Elsevier Certified Peer Reviewer](https://researcheracademy.elsevier.com/navigating-peer-review/certified-peer-reviewer-course) | Research & academic publishing | Free Researcher Academy program covering the peer-review process, review reports and ethics; complete the required modules and assessment (3+ hours). Certification does not guarantee selection as a reviewer. |
 
 ## Credential catalogs
 
