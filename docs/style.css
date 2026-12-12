@@ -101,3 +101,13 @@ header{background:var(--panel);border-bottom:1px solid var(--line)}.nav{display:
 .memorial-cv-body{padding:14px;background:var(--bg)}.memorial-cv-body img{display:block;width:100%;height:auto;background:#fff;border-radius:6px}
 .memorial-cv-footer{padding:10px 18px;text-align:right;font-size:.78rem}
 @media(max-width:520px){.memorial-cv-dialog{width:calc(100% - 20px)}.memorial-cv-header{padding:11px 12px}.memorial-cv-body{padding:8px}.memorial-cv-footer{padding:10px 12px}}
+
+/* Small project-support ribbon. Reserve space so it never covers navigation. */
+header{position:relative}
+.github-star-corner{position:absolute;top:0;right:0;width:118px;height:118px;overflow:hidden;pointer-events:none;z-index:3}
+.github-star-ribbon{position:absolute;top:32px;right:-42px;display:flex;align-items:center;justify-content:center;gap:5px;width:164px;height:25px;transform:rotate(45deg);background:var(--brand-orange-light,#ffad70);color:#34241b;font-size:10px;font-weight:750;line-height:1;text-decoration:none;white-space:nowrap;box-shadow:0 2px 5px #0002;pointer-events:auto}
+.github-star-ribbon:hover{background:#ffc294;text-decoration:underline}
+.github-star-ribbon:focus-visible{outline:2px solid #34241b;outline-offset:-3px}
+.github-star-ribbon svg{flex-shrink:0}
+@media(min-width:1001px){header .nav{padding-right:100px}}
+@media(max-width:1000px){header{padding-top:27px}.github-star-corner{width:auto;height:auto;overflow:visible}.github-star-ribbon{position:relative;top:auto;right:auto;transform:none;width:auto;height:23px;padding:0 10px;border-radius:0 0 0 7px;font-size:10px;box-shadow:none}}
