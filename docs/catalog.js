@@ -209,8 +209,8 @@ window.CATALOG = {
       "ACM",
       "ACM Certified Reviewer",
       "Research & academic publishing",
-      "Fee unverified",
-      "Complete ACM's peer reviewer training and certification course covering review criteria, ethical responsibilities, and constructive evaluation of computing research. Registration and any applicable requirements should be checked with ACM. Current fee terms not independently confirmed; do not assume free.",
+      "Course-based certification",
+      "Free peer reviewer training and certification course covering review criteria, ethical responsibilities and constructive evaluation of computing research. Complete the required training and any applicable assessments.",
       "https://reviewers.acm.org/training-course"
     ],
     [
