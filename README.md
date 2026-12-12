@@ -6,6 +6,9 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)**
 
+> [!NOTE]
+> **AI-assisted content:** This directory is updated with the assistance of AI. Not every entry or update is independently reviewed by a human. Information may be inaccurate, incomplete or outdated. Always verify certification availability, fees, eligibility and deadlines on the official provider's website before registering.
+
 > [!IMPORTANT]
 > Free training is not necessarily a free certification exam. Verify eligibility, geography, voucher availability, expiry, retake and maintenance fees before enrolling. Skills assessments are listed separately from traditional certification exams.
 
