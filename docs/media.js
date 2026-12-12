@@ -174,6 +174,36 @@ window.LIBRARY_MEDIA = {
       "source": "https://www.credly.com/org/amazon-web-services/badge/aws-mlops-demonstrated",
       "label": "Issuer-published badge",
       "kind": "badge"
+    },
+    "Oracle Agentic AI Foundations Associate": {
+      "url": "data:image/webp;base64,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",
+      "source": "https://learn.oracle.com/ols/learning-path/become-an-oracle-agentic-ai-foundations-associate/146553/163239",
+      "label": "2026 badge · contributor-supplied image",
+      "kind": "badge"
+    },
+    "OCI Foundations Associate": {
+      "url": "https://miro.medium.com/v2/resize%3Afit%3A1104/1%2AuMOsR8wvTcZ6CM6ZZdhgcQ%402x.jpeg",
+      "source": "https://medium.com/%40ayomidetrillz/how-i-passed-two-oracle-cloud-infrastructure-certifications-in-2025-54a5bf35857d",
+      "label": "2025 badge · earlier exam version",
+      "kind": "badge"
+    },
+    "OCI AI Foundations Associate": {
+      "url": "https://jaisanth.tech/assets/Oracle_Ai_foundations_accociate_badge_1-CWA2jxZf.webp",
+      "source": "https://jaisanth.tech/",
+      "label": "2025 badge · earlier exam version",
+      "kind": "badge"
+    },
+    "OCI Architect Associate": {
+      "url": "https://maxdoubin.com/images/certs/oci-architect-associate.webp",
+      "source": "https://maxdoubin.com/certifications",
+      "label": "2026 badge · public credential example",
+      "kind": "badge"
+    },
+    "Oracle Multicloud Foundations Associate": {
+      "url": "https://maxdoubin.com/images/certs/oracle-multicloud-foundations.webp",
+      "source": "https://maxdoubin.com/certifications",
+      "label": "2026 badge · public credential example",
+      "kind": "badge"
     }
   }
 };
