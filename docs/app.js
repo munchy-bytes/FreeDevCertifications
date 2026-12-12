@@ -36,6 +36,11 @@ function featuredExamsFor(rows,date){
   const distinct=entries=>{const seen=new Set();return entries.filter(r=>{const k=key(r);if(seen.has(k))return false;seen.add(k);return true})};
   const promos=distinct(rows.filter(r=>r[3]==="Occasional free exam"&&r[7]?.discount===100&&(!r[7].opens||r[7].opens<=day)&&r[7].claimBy&&day<=r[7].claimBy&&(!r[7].examBy||day<=r[7].examBy)).sort((a,b)=>a[7].claimBy.localeCompare(b[7].claimBy)||a[1].localeCompare(b[1])));
   const selected=promos.slice(0,2),used=new Set(selected.map(key));
+  // Editorial pick for the week of December 7–13, 2026; the regular rotation resumes Monday UTC.
+  if(day>="2026-12-07"&&day<"2026-12-14"&&selected.length<2){
+    const pick=rows.find(r=>r[0]==="Google for Education"&&r[1]==="Gemini Certified Educator"&&r[3]==="Free exam"&&!used.has(key(r))&&(!r[7]?.examBy||day<=r[7].examBy));
+    if(pick){selected.push(pick);used.add(key(pick))}
+  }
   const pool=distinct(rows.filter(r=>r[3]==="Free exam"&&!used.has(key(r))&&(!r[7]?.examBy||day<=r[7].examBy)).sort((a,b)=>a[1].localeCompare(b[1])||a[0].localeCompare(b[0])));
   let seed=0x4d425954;for(let i=pool.length-1;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const j=seed%(i+1);[pool[i],pool[j]]=[pool[j],pool[i]]}
   const week=Math.floor((date.getTime()-Date.UTC(1970,0,5))/604800000);
