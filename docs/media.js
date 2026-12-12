@@ -162,6 +162,18 @@ window.LIBRARY_MEDIA = {
       "source": "https://learning.sap.com/certifications/sap-certified-joule-studio-developer",
       "label": "Issuer-published badge",
       "kind": "badge"
+    },
+    "AWS Serverless Demonstrated": {
+      "url": "https://images.credly.com/images/b3885091-25bc-42d0-8989-34cca82f3056/blob",
+      "source": "https://www.credly.com/org/amazon-web-services/badge/aws-serverless-demonstrated",
+      "label": "Issuer-published badge",
+      "kind": "badge"
+    },
+    "AWS MLOps Demonstrated": {
+      "url": "https://images.credly.com/images/60d4b86c-cbec-4d31-aeb1-5e86864305a1/blob",
+      "source": "https://www.credly.com/org/amazon-web-services/badge/aws-mlops-demonstrated",
+      "label": "Issuer-published badge",
+      "kind": "badge"
     }
   }
 };
