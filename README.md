@@ -4,6 +4,8 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
+**Last updated: December 12, 2026, 12:31 UTC**
+
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)**
 
 > [!NOTE]
@@ -34,7 +36,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | Oracle | [Oracle Agentic AI Foundations Associate](https://learn.oracle.com/ols/learning-path/become-an-oracle-agentic-ai-foundations-associate/146553/163239) | AI & cloud | Free certification exam on agentic AI concepts and patterns. |
 | Oracle | [Oracle Multicloud Foundations Associate](https://learn.oracle.com/ols/learning-path/become-an-oracle-multicloud-foundations-associate/163512/166469) | AI & cloud | Foundations-level multicloud certification. |
 | Oracle | [Oracle AI Database Foundations Associate](https://learn.oracle.com/ols/learning-path/become-an-oracle-ai-database-foundations-associate/146553/162213) | Data & databases | Foundations-level AI database certification. |
-| Google Skillshop | [Google Analytics Certification](https://support.google.com/skillshop/answer/14744470?hl=en) | Business & marketing | Google Analytics measurement certification; distinct from Google Cloud professional exams. |
+| Google Skillshop | [Google Analytics Certification](https://skillshop.docebosaas.com/pages/17/certifications) | Business & marketing | Google Analytics measurement certification; distinct from Google Cloud professional exams. |
 
 ## Current occasional free exams
 
@@ -96,7 +98,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | HackerRank | [Skills Verification](https://www.hackerrank.com/skills-verification) | Software development | SQL, Python, R, Java, JavaScript and other skills. |
 | Microsoft | [Applied Skills](https://learn.microsoft.com/en-us/credentials/applied-skills/) | AI & cloud | Interactive lab-based assessments; distinct from role-based certifications. |
 | HubSpot Academy | [Certification catalog](https://academy.hubspot.com/certification-overview) | Business & marketing | Digital marketing and sales. Select only credentials whose exercises do not require paid subscriptions. |
-| Google Skillshop | [Google Ads certifications](https://support.google.com/skillshop/answer/14741235?hl=en) | Business & marketing | Foundational product-specific Google Ads assessments; advanced professional certifications are not publicly available. |
+| Google Skillshop | [Google Ads certifications](https://skillshop.docebosaas.com/pages/17/certifications) | Business & marketing | Foundational product-specific Google Ads assessments; advanced professional certifications are not publicly available. |
 
 ## Existing vouchers only
 
@@ -149,4 +151,4 @@ These historical images illustrate credentials, including retired versions. Use 
 
 Open an issue or pull request with the official credential name, provider URL, evidence of free exam or assessment, eligibility, required costs, expiry date and date checked. Distinguish free exams, conditional vouchers, skills credentials and course completion certificates. Clearly mark historical offers.
 
-The static website lives in `docs/`. For catalog updates, edit `docs/catalog.js` and the README together. Enable GitHub Pages from the `main` branch, `/docs` folder. No build step is required.
+The static website lives in `docs/`. For catalog updates, edit `docs/catalog.js` and the README together. Set `updatedAt` to the actual successful update time in ISO 8601 UTC (e.g. `2026-12-12T12:31:48Z`); do not substitute the visitor's page-load time. Advance `reviewed` only when a catalog review is actually performed. Enable GitHub Pages from the `main` branch, `/docs` folder. No build step is required.
