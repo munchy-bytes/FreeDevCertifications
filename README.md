@@ -12,7 +12,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 > [!IMPORTANT]
 > Free training is not necessarily a free certification exam. Verify eligibility, geography, voucher availability, expiry, retake and maintenance fees before enrolling. Skills assessments are listed separately from traditional certification exams.
 
-Credential classifications distinguish exam-based certifications, voucher-dependent exams, lab-based microcredentials, assessed/course-based certificates, and multi-credential catalogs. A listing is not necessarily a single exam. Fee-unverified entries are not confirmed free. Dates below are as reviewed December 12, 2026; the website automatically moves expired dated offers to its archive.
+Credential classifications distinguish exam-based certifications, voucher-dependent exams, lab-based microcredentials, assessed/course-based certificates, and multi-credential catalogs. A listing is not necessarily a single exam. Dates below are as reviewed December 12, 2026; the website automatically moves expired dated offers to its archive.
 
 ## Free certification exams
 
@@ -87,6 +87,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | ACS | [ACS Reviewer Lab](https://institute.acs.org/courses/acs-reviewer-lab.html) | Research & academic publishing | Free peer review training with completion certificate and optional badge request. |
 | HubSpot Academy | [Digital Marketing Certification](https://academy.hubspot.com/courses/digital-marketing) | Business & marketing | Free certification course in digital marketing strategy. |
 | HubSpot Academy | [Content Marketing Certification](https://academy.hubspot.com/courses/content-marketing) | Business & marketing | Free certification course in content marketing. |
+| ACM | [ACM Certified Reviewer](https://reviewers.acm.org/training-course) | Research & academic publishing | Free peer reviewer training and certification course covering review criteria, ethical responsibilities and constructive evaluation of computing research. Complete the required training and any applicable assessments. |
 
 ## Credential catalogs
 
@@ -103,12 +104,6 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | --- | --- | --- | --- |
 | ISC2 | [Certified in Cybersecurity (CC) – existing vouchers](https://www.isc2.org/landing/1mcc) | Cybersecurity | Closed to new applicants May 20, 2026. Existing valid exam codes may be used through December 31, 2026; maintenance fees may apply. |
 | Microsoft | [Data Days 2026 – DP-600 / DP-700 / DP-800](https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271) | Data & databases | 100% voucher request deadline passed December 10, 2026. Existing eligible holders must sit their exam by their assigned date, no later than December 31, 2026. Offer required two sessions and an 85% practice assessment score. |
-
-## Fee not verified
-
-| Provider | Credential | Category | Details |
-| --- | --- | --- | --- |
-| ACM | [ACM Certified Reviewer](https://reviewers.acm.org/training-course) | Research & academic publishing | Complete ACM's peer reviewer training and certification course covering review criteria, ethical responsibilities, and constructive evaluation of computing research. Registration and any applicable requirements should be checked with ACM. Current fee terms not independently confirmed; do not assume free. |
 
 ## Archived entries
 
