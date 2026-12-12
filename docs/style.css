@@ -80,3 +80,11 @@ header{background:var(--panel);border-bottom:1px solid var(--line)}.nav{display:
 .memorial-links{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.memorial-links a{display:inline-flex;align-items:center;gap:5px;font-size:.72rem;font-weight:650;color:var(--muted);text-decoration:none}.memorial-links a:hover{text-decoration:underline;color:var(--accent)}.memorial-links img{border-radius:3px;object-fit:contain;background:white}.memorial-links a span{color:var(--accent);font-size:.65rem}
 @media(max-width:850px){.memorial-card{grid-template-columns:1fr;gap:13px;padding:17px 20px}.memorial-message{border-left:0;border-top:1px solid var(--line);padding:12px 0 0}.memorial-portrait{width:78px;height:78px;flex-basis:78px}}
 @media(max-width:520px){.memorial-card{padding:15px;gap:10px;border-radius:15px}.memorial-person{gap:12px}.memorial-portrait{width:72px;height:72px;flex-basis:72px}.memorial-message{font-size:.8rem}.memorial-links{gap:9px 13px}}
+
+/* Ahmad's professional titles and the proverb from his CV. */
+.memorial-titles{font-size:.73rem;line-height:1.5;color:var(--muted);margin:5px 0 0;max-width:260px}
+.memorial-proverb{margin:10px 0 12px;padding:8px 0 8px 12px;border-left:2px solid var(--brand-orange)}
+.memorial-proverb blockquote{font-size:.88rem;font-style:italic;line-height:1.5;color:var(--ink);margin:0;font-weight:550}
+.memorial-proverb figcaption{font-size:.7rem;color:var(--muted);margin-top:4px}
+.memorial-quote-context{font-style:normal}
+@media(max-width:520px){.memorial-titles{font-size:.7rem}.memorial-proverb blockquote{font-size:.82rem}}
