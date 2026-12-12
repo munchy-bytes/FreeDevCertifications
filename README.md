@@ -52,6 +52,15 @@ Microsoft's [student discounts](https://learn.microsoft.com/en-us/credentials/ce
 | freeCodeCamp / Microsoft | [Foundational C# with Microsoft](https://www.freecodecamp.org/) | Software development | C# fundamentals; distinct from Microsoft role-based certifications. |
 | HubSpot Academy | [Certification catalog](https://academy.hubspot.com/certification-overview) | Business & marketing | Digital marketing and sales. Select only credentials whose exercises do not require paid subscriptions. |
 
+## Free research and academic publishing certificate programs
+
+Training-based reviewer credentials are separate from standalone professional certification exams. Elsevier confirms free access; ACM's course is publicly listed, but the registration fee terms could not be independently verified during this update.
+
+| Provider | Credential | Category | Details |
+| --- | --- | --- | --- |
+| ACM | [ACM Certified Reviewer](https://reviewers.acm.org/training-course) | Research & academic publishing | Complete ACM's peer reviewer training and certification course covering review criteria, ethical responsibilities, and constructive evaluation of computing research. Registration and any applicable requirements should be checked with ACM. |
+| Elsevier | [Elsevier Certified Peer Reviewer](https://researcheracademy.elsevier.com/navigating-peer-review/certified-peer-reviewer-course) | Research & academic publishing | Free Researcher Academy program covering the peer-review process, review reports and ethics; complete the required modules and assessment (3+ hours). Certification does not guarantee selection as a reviewer. |
+
 ## Limited-time offers
 
 | Provider | Credential | Category | Details |
