@@ -8,6 +8,16 @@ first so we can discuss it.
 
 Please note we have a code of conduct. Follow it in all your interactions with the project.
 
+## Credential inclusion policy
+
+FreeDevCertifications is a directory of free professional certifications and substantive professional credentials, not a general online-course directory. Apply this policy to all new entries, including automated maintenance.
+
+- Include professional certification exams and verified full exam vouchers, including limited-time and eligibility-based offers.
+- Include course-based credentials only when the issuing provider explicitly presents the credential itself as a professional certificate or professional certification (for example, a Coursera Professional Certificate, ACM Certified Reviewer, or Elsevier Certified Peer Reviewer). The entire required credential pathway, including any assessment and issuance fee, must be available at no cost under the stated eligibility conditions.
+- Standalone professional skills assessments and provider-designated professional microcredentials may qualify; do not infer professional status simply because a course has a quiz, badge, or certificate.
+- Exclude ordinary online-course completion or participation certificates, free training or exam preparation alone, and courses with paid credential issuance. A reputable provider or an assessed course alone is not sufficient.
+- Verify the credential classification, costs, eligibility and current availability using official provider sources. When professional status or free issuance is unclear, hold the listing for verification rather than adding it.
+
 ## Pull Request Process
 
 1. Update the README.md with any free certification exam you want to add or update.
