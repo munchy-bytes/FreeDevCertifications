@@ -184,3 +184,9 @@ header{position:relative}
 .memorial-cv-dialog{width:min(1400px,calc(100% - 32px));margin:auto}
 .memorial-tribute-quote .memorial-cv-link{font-size:inherit}
 @media(max-width:520px){.memorial-cv-dialog{width:calc(100% - 20px)}}
+
+/* Only the explicit opt-out suppresses future memorial popups. */
+.memorial-tribute-dismiss-row{display:flex;justify-content:flex-end;margin-top:9px}
+.memorial-tribute-dismiss{appearance:none;background:transparent;border:0;padding:6px 0;color:var(--muted);font-size:.72rem;font-weight:500;text-decoration:underline;text-underline-offset:3px;cursor:pointer;line-height:1.4}
+.memorial-tribute-dismiss:hover{color:var(--accent)}
+.memorial-tribute-dismiss:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}

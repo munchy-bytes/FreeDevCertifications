@@ -4,7 +4,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 12, 2026, 14:20 UTC**
+**Last updated: December 12, 2026, 14:27 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)**
 
@@ -164,7 +164,7 @@ System theme and grid view are the defaults for both pages. Visitors may change 
 
 The directory's **Essential free certifications** shortcut filters to free exams, occasional free exams and course-based certifications in one click. Other filters remain available.
 
-The permanent Ahmad Traboulsi dedication includes a first-visit memorial dialog (with browser-local dismissal memory) and a button to reopen it from the homepage. Preserve the tribute, photo, and its accessibility behavior during routine maintenance.
+The permanent Ahmad Traboulsi dedication includes a welcoming memorial dialog that appears on each page visit until the visitor explicitly selects **Don’t show again**. Continue, the close button, Escape, and backdrop clicks only close the current instance. The explicit opt-out is stored in the browser, and the homepage memorial button can always reopen the tribute. Preserve the tribute, photo, and its accessibility behavior during routine maintenance.
 
 Collection counts reflect current search, provider and credential filters. The active collection's count matches the results; the All certifications count includes all matching collections. The results header identifies applied filters and offers a clear action.
 
