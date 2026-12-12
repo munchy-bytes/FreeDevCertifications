@@ -4,7 +4,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 12, 2026, 13:28 UTC**
+**Last updated: December 12, 2026, 13:33 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)**
 
@@ -161,3 +161,5 @@ The static website lives in `docs/`. For catalog updates, edit `docs/catalog.js`
 **Permanent memorial:** The homepage dedication to Ahmad Traboulsi (1991–2024), founder of Munchy Bytes, is intentional and must be preserved during routine or automated catalog maintenance.
 
 System theme and grid view are the defaults for both pages. Visitors may change these preferences, and subsequent selections are remembered.
+
+The directory's **Essential free certifications** shortcut filters to free exams, occasional free exams and course-based certifications in one click. Other filters remain available.

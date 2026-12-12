@@ -111,3 +111,17 @@ header{position:relative}
 .github-star-ribbon svg{flex-shrink:0}
 @media(min-width:1001px){header .nav{padding-right:100px}}
 @media(max-width:1000px){header{padding-top:27px}.github-star-corner{width:auto;height:auto;overflow:visible}.github-star-ribbon{position:relative;top:auto;right:auto;transform:none;width:auto;height:23px;padding:0 10px;border-radius:0 0 0 7px;font-size:10px;box-shadow:none}}
+
+/* Priority credential shortcut — prominent, accessible and theme-aware. */
+.filter-toolbar .filter-title{grid-column:1}
+.filter-toolbar .filter-fields{grid-column:2;grid-row:1}
+.essential-filter{grid-column:1/-1;grid-row:2;display:flex;align-items:center;flex-wrap:wrap;gap:9px 15px;padding-top:12px;border-top:1px solid var(--line)}
+.essential-filter-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid transparent;border-radius:10px;background:var(--brand-orange-light,#ffad70);color:#34241b;padding:11px 14px;font-size:.83rem;font-weight:750;line-height:1.35;text-align:left;min-height:44px}
+.essential-filter-button svg{flex-shrink:0}
+.essential-filter-button:hover{background:#ffc294}
+.essential-filter-button[aria-pressed=true]{background:var(--accent);color:var(--panel);border-color:var(--accent)}
+.essential-filter-button[aria-pressed=true]:hover{filter:brightness(1.08)}
+.essential-count{font-size:.72rem;border:1px solid currentColor;border-radius:6px;padding:2px 6px;min-width:24px;text-align:center;font-variant-numeric:tabular-nums}
+.essential-filter p{margin:0;flex:1 1 250px;color:var(--muted);font-size:.76rem;line-height:1.5}
+@media(max-width:1000px){.filter-toolbar .filter-fields{grid-column:1;grid-row:2}.essential-filter{grid-row:3}}
+@media(max-width:520px){.essential-filter-button{width:100%;justify-content:flex-start}.essential-count{margin-left:auto}.essential-filter{gap:7px}}
