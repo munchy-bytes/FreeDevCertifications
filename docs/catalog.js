@@ -588,5 +588,11 @@ window.CATALOG = {
       "2026"
     ]
   ],
-  "updatedAt": "2026-12-12T14:31:16Z"
+  "updatedAt": "2026-12-12T14:31:16Z",
+  "addedOn": {
+    "UK Government Digital Service|Get Tech Certified 2026": "2026-12-12",
+    "Cisco Networking Academy|Data Analytics Essentials": "2026-12-12",
+    "The Linux Foundation|LFS148: Getting Started with OpenTelemetry": "2026-12-12",
+    "Celonis|Process Intelligence Rising Star - Business": "2026-12-12"
+  }
 };

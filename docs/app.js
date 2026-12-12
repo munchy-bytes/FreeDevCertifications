@@ -9,7 +9,52 @@ function cover(provider,name,category,type){const figure=el("figure","credential
 // Brand colors are fixed to the original Munchy Bytes logo in style.css.
 const view=$("view");let layout="grid";try{if(localStorage.getItem("library-view-v2")==="list")layout="list"}catch(e){}function setView(v){layout=v;$("cards").classList.toggle("list-view",v==="list");view.value=v;try{localStorage.setItem("library-view-v2",v)}catch(e){}}view.addEventListener("change",()=>setView(view.value));setView(layout);
 
-const state={category:"All",search:"",provider:"All",type:"All",sort:"default"};
+const state={category:"All",search:"",provider:"All",type:"All",sort:"default",spotlight:"All"};
+// Editorial shortcuts into the existing catalog (no duplicate cards).
+const dayMs=86400000,dayNumber=s=>/^\d{4}-\d{2}-\d{2}$/.test(s||"")?Date.parse(s+"T00:00:00Z")/dayMs:NaN;
+const daysUntil=s=>dayNumber(s)-dayNumber(today);
+const addedDate=r=>(data.addedOn||{})[r[0]+"|"+r[1]];
+const isNew=r=>{const days=-daysUntil(addedDate(r));return Number.isFinite(days)&&days>=0&&days<14};
+function upcomingDeadline(r){
+  const offer=r[7];if(!offer||offer.opens&&offer.opens>today)return null;
+  if(!["Free exam","Occasional free exam","Conditional voucher","Existing vouchers only"].includes(r[3]))return null;
+  const existing=r[3]==="Existing vouchers only";
+  if(!existing&&offer.claimBy&&daysUntil(offer.claimBy)>=0)return {date:offer.claimBy,label:"Claim by",existing:false};
+  if(offer.examBy&&daysUntil(offer.examBy)>=0)return {date:offer.examBy,label:"Exam by",existing};
+  return null;
+}
+const expiringSoon=r=>{const d=upcomingDeadline(r);return !!d&&daysUntil(d.date)<=30};
+const spotlightMatch=(r,mode)=>mode==="All"||(mode==="new"?isNew(r):expiringSoon(r));
+const shortDate=s=>new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"short",timeZone:"UTC"}).format(new Date(s+"T00:00:00Z"));
+const spotlightDefs=[
+  {mode:"new",glyph:"✦",title:"What's new",desc:"Added to the directory in the past 14 days",empty:"No recently added listings"},
+  {mode:"ending",glyph:"◷",title:"Don't miss these opportunities",desc:"Claim or exam deadlines in the next 30 days",empty:"No approaching deadlines"}
+];
+const spotlightNodes=new Map();
+if(!archived){
+  const strip=el("section","catalog-spotlights");strip.setAttribute("aria-label","Catalog highlights");
+  for(const d of spotlightDefs){
+    const button=el("button","spotlight-button");button.type="button";button.dataset.mode=d.mode;button.setAttribute("aria-pressed","false");button.setAttribute("aria-controls","cards");button.title=d.desc;
+    const icon=el("span","spotlight-icon",d.glyph);icon.setAttribute("aria-hidden","true");
+    const copy=el("span","spotlight-copy"),title=el("strong","",d.title),summary=el("small","spotlight-summary",d.desc),count=el("span","spotlight-count","0");
+    copy.append(title,summary);button.append(icon,copy,count);strip.append(button);
+    button.addEventListener("click",()=>{state.spotlight=state.spotlight===d.mode?"All":d.mode;render()});
+    spotlightNodes.set(d.mode,{button,count,summary,def:d});
+  }
+  document.querySelector(".catalog-panel .controls").before(strip);
+}
+function syncSpotlights(){
+  const candidates=matchingEntries(state.type,state.category,"All");
+  for(const [mode,{button,count,summary,def}] of spotlightNodes){
+    const matches=candidates.filter(r=>spotlightMatch(r,mode));
+    const active=state.spotlight===mode;button.setAttribute("aria-pressed",String(active));count.textContent=String(matches.length);
+    count.setAttribute("aria-label",matches.length+" matching listings");
+    if(!matches.length){summary.textContent=def.empty;continue}
+    if(mode==="new"){summary.textContent="Added in the past 14 days";continue}
+    const nearest=matches.map(upcomingDeadline).sort((a,b)=>a.date.localeCompare(b.date))[0];
+    summary.textContent="Next deadline: "+shortDate(nearest.date)+" · Within 30 days";
+  }
+}
 const counts=items.reduce((a,r)=>(a[r[2]]=(a[r[2]]||0)+1,a),Object.create(null));
 const theme=$("theme");let themeChoice="system";try{const t=localStorage.getItem("cert-theme-v2");if(["dark","light","system"].includes(t))themeChoice=t}catch(e){}function applyTheme(value){if(value==="system")delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=value;theme.value=value;}applyTheme(themeChoice);theme.addEventListener("change",()=>{applyTheme(theme.value);try{localStorage.setItem("cert-theme-v2",theme.value)}catch(e){}});
 $("reviewed").textContent=data.reviewed;
@@ -61,14 +106,14 @@ const featured=archived?[]:featuredExamsFor(items,new Date());
 });
 // Faceted collection counts use the same filtering rules as the catalog,
 // except for the selected collection itself, so alternative collections remain browsable.
-function matchingEntries(type=state.type,category=state.category){const words=state.search.toLowerCase().trim().split(/\s+/).filter(Boolean);return items.filter(r=>(category==="All"||r[2]===category)&&(state.provider==="All"||r[0]===state.provider)&&matchesType(r[3],type)&&words.every(w=>r.join(" ").toLowerCase().includes(w)))}
-function activeFilters(){return [state.category!=="All"?"Collection: "+state.category:"",state.search.trim()?"Search: "+state.search.trim():"",state.provider!=="All"?"Provider: "+state.provider:"",state.type!=="All"?(state.type===essentialValue?"Essential free certifications":"Credential: "+state.type):""].filter(Boolean)}
+function matchingEntries(type=state.type,category=state.category,spotlight=state.spotlight){const words=state.search.toLowerCase().trim().split(/\s+/).filter(Boolean);return items.filter(r=>(category==="All"||r[2]===category)&&(state.provider==="All"||r[0]===state.provider)&&matchesType(r[3],type)&&spotlightMatch(r,spotlight)&&words.every(w=>r.join(" ").toLowerCase().includes(w)))}
+function activeFilters(){return [state.spotlight==="new"?"What’s new":state.spotlight==="ending"?"Approaching deadlines":"",state.category!=="All"?"Collection: "+state.category:"",state.search.trim()?"Search: "+state.search.trim():"",state.provider!=="All"?"Provider: "+state.provider:"",state.type!=="All"?(state.type===essentialValue?"Essential free certifications":"Credential: "+state.type):""].filter(Boolean)}
 const categoryNodes=new Map();
 function cats(){$("categories").replaceChildren();categoryNodes.clear();["All",...Object.keys(counts).sort((a,b)=>a.localeCompare(b))].forEach(c=>{const b=el("button","cat");b.type="button";b.dataset.tone=categoryTone[c]||"slate";const glyph=el("span","cat-icon",c==="All"?"▦":categoryGlyph[c]||"▤");glyph.setAttribute("aria-hidden","true");const label=el("strong","",c==="All"?"All certifications":c),count=el("small","cat-count","0");b.append(glyph,label,count);b.addEventListener("click",()=>{state.category=c;render()});categoryNodes.set(c,{button:b,count});$("categories").append(b)})}
-function syncCollections(){const matching=matchingEntries(state.type,"All");const totals=matching.reduce((a,r)=>(a[r[2]]=(a[r[2]]||0)+1,a),Object.create(null));for(const [category,node] of categoryNodes){const count=category==="All"?matching.length:(totals[category]||0);node.count.textContent=String(count);node.button.setAttribute("aria-pressed",String(state.category===category));node.button.dataset.empty=String(count===0);node.button.setAttribute("aria-label",(category==="All"?"All certifications":category)+": "+count+" matching entries")}const note=$("collection-count-note");note.hidden=!(state.search.trim()||state.provider!=="All"||state.type!=="All");}
+function syncCollections(){const matching=matchingEntries(state.type,"All");const totals=matching.reduce((a,r)=>(a[r[2]]=(a[r[2]]||0)+1,a),Object.create(null));for(const [category,node] of categoryNodes){const count=category==="All"?matching.length:(totals[category]||0);node.count.textContent=String(count);node.button.setAttribute("aria-pressed",String(state.category===category));node.button.dataset.empty=String(count===0);node.button.setAttribute("aria-label",(category==="All"?"All certifications":category)+": "+count+" matching entries")}const note=$("collection-count-note");note.hidden=!(state.search.trim()||state.provider!=="All"||state.type!=="All"||state.spotlight!=="All");if(state.spotlight!=="All")note.textContent="Counts reflect search, provider, credential and highlight filters across all collections.";else note.textContent="Counts reflect search, provider and credential filters across all collections.";}
 function syncFilterIndicator(){const filters=activeFilters(),count=filters.length,indicator=$("active-filter-indicator");indicator.hidden=count===0;$("active-filter-count").textContent=String(count);indicator.title=filters.join("; ");indicator.setAttribute("aria-label",count+" active "+(count===1?"filter: ":"filters: ")+filters.join("; "));$("clear-active-filters").hidden=count===0;}
-function render(){syncCollections();syncFilterIndicator();syncEssential();$("collection-heading").textContent=state.category==="All"?(archived?"Browse past opportunities":"Find your next credential"):state.category;const list=matchingEntries();if(state.sort==="name")list.sort((a,b)=>a[1].localeCompare(b[1]));if(state.sort==="provider")list.sort((a,b)=>a[0].localeCompare(b[0])||a[1].localeCompare(b[1]));$("result-count").textContent="Showing "+list.length+" of "+items.length+" entries";$("cards").replaceChildren();if(!list.length){$("cards").append(el("p","empty","No matching entries. Try a different search or reset filters."));return}list.forEach(([provider,name,category,type,details,url,period])=>{const a=el("article","cert"),top=el("div","top"),status=el("span","status",type);status.dataset.type=type;status.dataset.tone=(tones[type]||["slate"])[0];status.textContent=(tones[type]||["slate","•"])[1]+" "+type;const brand=el("span","provider");brand.append(providerIcon(provider),document.createTextNode(provider));top.append(brand,status);const body=el("div","cardbody");body.append(top,el("h3","",name),el("p","details",details));if(period)body.append(el("p","muted","Period: "+period));a.append(cover(provider,name,category,type),body);const foot=el("div","cardfoot"),link=el("a","",archived?"Historical source ↗":"Official source ↗");link.href=url;link.target="_blank";link.rel="noopener noreferrer";link.setAttribute("aria-label",(archived?"Historical source for ":"Official source for ")+name);const tag=el("span","category-tag", (categoryGlyph[category]||"▤")+" "+category);tag.dataset.tone=categoryTone[category]||"slate";foot.append(tag,link);body.append(foot);$("cards").append(a)})}
-$("search").addEventListener("input",e=>{state.search=e.target.value;render()});["provider","type","sort"].forEach(k=>$(k).addEventListener("change",e=>{state[k]=e.target.value;render()}));function resetFilters(){Object.assign(state,{category:"All",search:"",provider:"All",type:"All",sort:"default"});$("search").value="";$("provider").value="All";$("type").value="All";$("sort").value="default";render()}$("reset").addEventListener("click",resetFilters);$("clear-active-filters").addEventListener("click",()=>{resetFilters();$("reset").focus()});cats();render()})();
+function render(){syncCollections();syncFilterIndicator();syncEssential();syncSpotlights();$("collection-heading").textContent=state.category==="All"?(archived?"Browse past opportunities":"Find your next credential"):state.category;const list=matchingEntries();if(state.sort==="default"&&state.spotlight==="new")list.sort((a,b)=>addedDate(b).localeCompare(addedDate(a))||a[1].localeCompare(b[1]));if(state.sort==="default"&&state.spotlight==="ending")list.sort((a,b)=>upcomingDeadline(a).date.localeCompare(upcomingDeadline(b).date)||a[1].localeCompare(b[1]));if(state.sort==="name")list.sort((a,b)=>a[1].localeCompare(b[1]));if(state.sort==="provider")list.sort((a,b)=>a[0].localeCompare(b[0])||a[1].localeCompare(b[1]));$("result-count").textContent="Showing "+list.length+" of "+items.length+" entries";$("cards").replaceChildren();if(!list.length){$("cards").append(el("p","empty","No matching entries. Try a different search or reset filters."));return}list.forEach(row=>{const [provider,name,category,type,details,url,period]=row;const a=el("article","cert"),top=el("div","top"),status=el("span","status",type);status.dataset.type=type;status.dataset.tone=(tones[type]||["slate"])[0];status.textContent=(tones[type]||["slate","•"])[1]+" "+type;const brand=el("span","provider");brand.append(providerIcon(provider),document.createTextNode(provider));top.append(brand,status);const body=el("div","cardbody");body.append(top,el("h3","",name),el("p","details",details));if(period)body.append(el("p","muted","Period: "+period));if(!archived){const deadline=upcomingDeadline(row);if(expiringSoon(row)&&deadline){const n=daysUntil(deadline.date),line=el("p","catalog-deadline",deadline.label+" "+shortDate(deadline.date)+" "+deadline.date.slice(0,4)+" · "+(n===0?"Today":n===1?"1 day left":n+" days left")+(deadline.existing?" · Existing vouchers only":""));body.append(line)}if(isNew(row))body.append(el("p","catalog-added","Added "+shortDate(addedDate(row))));}a.append(cover(provider,name,category,type),body);const foot=el("div","cardfoot"),link=el("a","",archived?"Historical source ↗":"Official source ↗");link.href=url;link.target="_blank";link.rel="noopener noreferrer";link.setAttribute("aria-label",(archived?"Historical source for ":"Official source for ")+name);const tag=el("span","category-tag", (categoryGlyph[category]||"▤")+" "+category);tag.dataset.tone=categoryTone[category]||"slate";foot.append(tag,link);body.append(foot);$("cards").append(a)})}
+$("search").addEventListener("input",e=>{state.search=e.target.value;render()});["provider","type","sort"].forEach(k=>$(k).addEventListener("change",e=>{state[k]=e.target.value;render()}));function resetFilters(){Object.assign(state,{category:"All",search:"",provider:"All",type:"All",sort:"default",spotlight:"All"});$("search").value="";$("provider").value="All";$("type").value="All";$("sort").value="default";render()}$("reset").addEventListener("click",resetFilters);$("clear-active-filters").addEventListener("click",()=>{resetFilters();$("reset").focus()});cats();render()})();
 // Memorial CV preview: shared by the homepage card and first-visit tribute.
 // The existing memorial dialog stays open underneath this image viewer.
 (function(){
