@@ -139,8 +139,11 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   dialog.addEventListener("close",function(){if(opener)opener.focus();opener=null});
 })();
 
-// Permanent memorial: repeat on each page visit until explicitly dismissed.
+// Permanent memorial: only on the main directory, until explicitly dismissed.
 (function(){
+  // Fail closed on any future page, even if it reuses the directory markup.
+  const pathname=window.location.pathname;
+  if(document.body.dataset.page!=="directory"||!["/FreeDevCertifications/","/FreeDevCertifications","/FreeDevCertifications/index.html","/","/index.html"].includes(pathname))return;
   const dialog=document.getElementById("memorial-tribute"),trigger=document.getElementById("memorial-tribute-open"),close=document.getElementById("memorial-tribute-close"),continueButton=document.getElementById("memorial-tribute-continue"),dismiss=document.getElementById("memorial-tribute-dismiss");
   if(!dialog||!close||!continueButton||!dismiss||typeof dialog.showModal!=="function")return;
   // Deliberately use a new key: previous automatic impressions were not explicit opt-outs.
@@ -161,7 +164,7 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
 
 
 // Optional first-party consent for GA4 usage measurement. Shared by Discover and Archive.
-// No analytics library or events are sent before opt-in; no public visitor counters.
+// No analytics tracking library or tracking events are sent before opt-in.
 (function(){
   "use strict";
   const id="G-KPLMJVE136",key="fdc-analytics-consent-v1",page=document.body.dataset.page||"directory";

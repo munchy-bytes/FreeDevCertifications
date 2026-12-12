@@ -1,6 +1,6 @@
-// Public aggregate display is intentionally disabled until explicitly enabled.
+// Public aggregate display is enabled; no personal visitor data is published.
 // This is a public, read-only aggregate endpoint, not an API credential.
-const SHOW_VISITOR_METRICS = false;
+const SHOW_VISITOR_METRICS = true;
 (function(){
   "use strict";
   if(!SHOW_VISITOR_METRICS)return;
@@ -14,13 +14,19 @@ const SHOW_VISITOR_METRICS = false;
       typeof data.updated_at==="string" && Number.isFinite(Date.parse(data.updated_at)) &&
       Date.parse(data.updated_at)>=Date.parse(baseline) &&
       keys.every(key=>Number.isSafeInteger(data[key])&&data[key]>=0) &&
-      data.countries<=data.visitors && data.countries<=300 && data.visitors>0;
+      data.countries<=data.visitors && data.countries<=300;
   }
+  const status=section.querySelector("[data-visitor-status]");
+  for(const key of keys)section.querySelector('[data-metric="'+key+'"]').textContent="—";
+  status.textContent="Google Analytics · Loading statistics…";
+  section.hidden=false;
   function render(data){
-    if(!valid(data))return;
+    if(!valid(data)){
+      status.textContent=data?.status==="awaiting_data"?"Google Analytics · Awaiting first daily refresh":"Google Analytics · Statistics temporarily unavailable";
+      return;
+    }
     for(const key of keys)section.querySelector('[data-metric="'+key+'"]').textContent=data[key].toLocaleString("en-US");
     const stamp=new Date(data.updated_at).toISOString().slice(0,16).replace("T"," ");
-    const status=section.querySelector("[data-visitor-status]");
     status.textContent="Google Analytics · Since 12 Dec 2026 · Updated "+stamp+" UTC";
     status.title="Recorded GA4 users and page views through yesterday. Unknown countries excluded. Consent choices and blockers may reduce recorded totals.";
     section.hidden=false;
@@ -29,6 +35,6 @@ const SHOW_VISITOR_METRICS = false;
   const timer=setTimeout(()=>controller.abort(),8000);
   fetch(endpoint,{credentials:"omit",referrerPolicy:"no-referrer",cache:"no-store",signal:controller.signal})
     .then(response=>{if(!response.ok)throw Error("Metrics unavailable");return response.json()})
-    .then(render).catch(()=>{/* Missing, blocked, or invalid snapshots leave the footer unchanged. */})
+    .then(render).catch(()=>{status.textContent="Google Analytics · Statistics temporarily unavailable";})
     .finally(()=>clearTimeout(timer));
 })();
