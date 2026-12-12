@@ -251,7 +251,7 @@ window.CATALOG = {
       "Business & marketing",
       "Free exam",
       "Google Analytics measurement certification; distinct from Google Cloud professional exams.",
-      "https://support.google.com/skillshop/answer/14744470?hl=en"
+      "https://skillshop.docebosaas.com/pages/17/certifications"
     ],
     [
       "Google Skillshop",
@@ -259,7 +259,7 @@ window.CATALOG = {
       "Business & marketing",
       "Credential catalog",
       "Foundational product-specific Google Ads assessments; advanced professional certifications are not publicly available.",
-      "https://support.google.com/skillshop/answer/14741235?hl=en"
+      "https://skillshop.docebosaas.com/pages/17/certifications"
     ],
     [
       "IBM SkillsBuild",
@@ -548,5 +548,6 @@ window.CATALOG = {
       "https://learn.microsoft.com/en-us/credentials/support/microsoft-ai-agent-skills-sweepstakes-faq",
       "2026"
     ]
-  ]
+  ],
+  "updatedAt": "2026-12-12T12:31:48Z"
 };
