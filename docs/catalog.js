@@ -1,0 +1,324 @@
+window.CATALOG = {
+  "reviewed": "December 12, 2026",
+  "active": [
+    [
+      "Neo4j",
+      "Neo4j Certified Professional",
+      "Data & databases",
+      "Free exam",
+      "Cypher, graph modeling and application development",
+      "https://graphacademy.neo4j.com/certifications"
+    ],
+    [
+      "Neo4j",
+      "Neo4j Graph Data Science Certification",
+      "Data & databases",
+      "Free exam",
+      "Graph algorithms and graph analytics",
+      "https://graphacademy.neo4j.com/certifications"
+    ],
+    [
+      "Neo4j",
+      "Neo4j & Generative AI Certification",
+      "AI & cloud",
+      "Free exam",
+      "GraphRAG, vector search and knowledge graphs",
+      "https://graphacademy.neo4j.com/certifications/genai-certification"
+    ],
+    [
+      "KNIME",
+      "Basic Proficiency in KNIME Analytics Platform (L1)",
+      "Data & databases",
+      "Free exam",
+      "Data preparation, aggregation and visualization; higher levels may cost money.",
+      "https://www.knime.com/certification-program/"
+    ],
+    [
+      "Oracle",
+      "OCI Foundations Associate",
+      "AI & cloud",
+      "Free exam",
+      "Cloud infrastructure fundamentals",
+      "https://education.oracle.com/learn/oracle-cloud-infrastructure/pPillar_640"
+    ],
+    [
+      "Oracle",
+      "OCI AI Foundations Associate",
+      "AI & cloud",
+      "Free exam",
+      "AI and machine learning fundamentals",
+      "https://education.oracle.com/learn/oracle-cloud-infrastructure/pPillar_640"
+    ],
+    [
+      "Oracle",
+      "OCI Architect Associate",
+      "AI & cloud",
+      "Free exam",
+      "Design and deployment of OCI solutions",
+      "https://www.oracle.com/education/certification/"
+    ],
+    [
+      "Google for Education",
+      "Google Certified Educator – Level 1",
+      "Education & AI literacy",
+      "Free exam",
+      "Core Google Workspace for Education tools; educators. Credential valid for three years.",
+      "https://edu.google.com/learning-center/certifications/"
+    ],
+    [
+      "Google for Education",
+      "Google Certified Educator – Level 2",
+      "Education & AI literacy",
+      "Free exam",
+      "Advanced integration of educational technology; educators. Credential valid for three years.",
+      "https://edu.google.com/learning-center/certifications/"
+    ],
+    [
+      "Google for Education",
+      "Gemini Certified Educator",
+      "Education & AI literacy",
+      "Free exam",
+      "AI-assisted teaching; school educators. Credential valid for three years.",
+      "https://edu.google.com/learning-center/certifications/"
+    ],
+    [
+      "Google for Education",
+      "Gemini Certified Faculty",
+      "Education & AI literacy",
+      "Free exam",
+      "AI for teaching and research; higher education faculty. Credential valid for three years.",
+      "https://edu.google.com/learning-center/certifications/"
+    ],
+    [
+      "Google for Education",
+      "Gemini Certified Student (18+)",
+      "Education & AI literacy",
+      "Free exam",
+      "Responsible AI use; adult students. Credential valid for three years.",
+      "https://edu.google.com/learning-center/certifications/"
+    ],
+    [
+      "Google for Education",
+      "Gemini Certified Student (13–17)",
+      "Education & AI literacy",
+      "Free exam",
+      "AI literacy; school students aged 13–17. Credential valid for three years.",
+      "https://edu.google.com/learning-center/certifications/"
+    ],
+    [
+      "MongoDB",
+      "MongoDB Associate Database Administrator",
+      "Data & databases",
+      "Conditional voucher",
+      "Eligible students: verify GitHub Student Developer Pack membership and complete the relevant learning path.",
+      "https://www.mongodb.com/students"
+    ],
+    [
+      "MongoDB",
+      "MongoDB Associate Developer",
+      "Data & databases",
+      "Conditional voucher",
+      "Eligible students: verify GitHub Student Developer Pack membership and complete the relevant learning path.",
+      "https://www.mongodb.com/students"
+    ],
+    [
+      "MongoDB",
+      "MongoDB certifications for educators",
+      "Data & databases",
+      "Conditional voucher",
+      "Join MongoDB for Educators and complete the Developer or DBA learning path.",
+      "https://www.mongodb.com/academia"
+    ],
+    [
+      "GitHub",
+      "GitHub Foundations",
+      "Software development",
+      "Conditional voucher",
+      "Verified students; vouchers subject to availability.",
+      "https://education.github.com/experiences/foundations_certificate/"
+    ],
+    [
+      "HackerRank",
+      "Skills Verification",
+      "Software development",
+      "Skills assessment",
+      "SQL, Python, R, Java, JavaScript and other skills.",
+      "https://www.hackerrank.com/skills-verification"
+    ],
+    [
+      "Microsoft",
+      "Applied Skills",
+      "AI & cloud",
+      "Skills assessment",
+      "Interactive lab-based assessments; distinct from role-based certifications.",
+      "https://learn.microsoft.com/en-us/credentials/applied-skills/"
+    ],
+    [
+      "freeCodeCamp",
+      "Python Certification",
+      "Software development",
+      "Skills assessment",
+      "Programming and problem solving.",
+      "https://www.freecodecamp.org/news/freecodecamps-new-python-certification-is-now-live"
+    ],
+    [
+      "freeCodeCamp",
+      "JavaScript Certification",
+      "Software development",
+      "Skills assessment",
+      "JavaScript programming.",
+      "https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live/"
+    ],
+    [
+      "freeCodeCamp",
+      "Relational Databases Certification",
+      "Data & databases",
+      "Skills assessment",
+      "SQL and relational databases.",
+      "https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live/"
+    ],
+    [
+      "freeCodeCamp / Microsoft",
+      "Foundational C# with Microsoft",
+      "Software development",
+      "Skills assessment",
+      "C# fundamentals; distinct from Microsoft role-based certifications.",
+      "https://www.freecodecamp.org/"
+    ],
+    [
+      "HubSpot Academy",
+      "Certification catalog",
+      "Business & marketing",
+      "Skills assessment",
+      "Digital marketing and sales. Select only credentials whose exercises do not require paid subscriptions.",
+      "https://academy.hubspot.com/certification-overview"
+    ],
+    [
+      "ISC2",
+      "Certified in Cybersecurity (CC) – existing vouchers",
+      "Cybersecurity",
+      "Existing vouchers only",
+      "Closed to new applicants May 20, 2026. Existing valid exam codes may be used through December 31, 2026; maintenance fees may apply.",
+      "https://www.isc2.org/landing/1mcc"
+    ]
+  ],
+  "archive": [
+    [
+      "ArangoDB",
+      "ArangoDB Certified Professional",
+      "Data & databases",
+      "Unverified",
+      "Previous certification page redirects to corporate site; current registration and free status unconfirmed.",
+      "https://www.arangodb.com/learn/certification/",
+      "Previously listed"
+    ],
+    [
+      "DataStax",
+      "DataStax Certified Cassandra Administrator",
+      "Data & databases",
+      "Unverified",
+      "Former learning-path voucher and exam registration not confirmed; previous page redirects.",
+      "https://www.datastax.com/dev/certifications",
+      "Previously listed"
+    ],
+    [
+      "DataStax",
+      "DataStax Certified Cassandra Developer",
+      "Data & databases",
+      "Unverified",
+      "Former learning-path voucher and exam registration not confirmed; previous page redirects.",
+      "https://www.datastax.com/dev/certifications",
+      "Previously listed"
+    ],
+    [
+      "Neo4j",
+      "Neo4j 4.x Certified",
+      "Data & databases",
+      "Legacy",
+      "Old certification page; no longer listed in the current GraphAcademy catalog. Registration not verified.",
+      "https://neo4j.com/graphacademy/neo4j-certification-40/",
+      "Legacy version"
+    ],
+    [
+      "Redis",
+      "Redis Certified Developer",
+      "Data & databases",
+      "Discontinued",
+      "Registration ended June 10, 2024; program ended June 30, 2024; badges expired December 31, 2024.",
+      "https://redis.io/university/certification/",
+      "2024"
+    ],
+    [
+      "Microsoft",
+      "Free fundamentals certification for students",
+      "AI & cloud",
+      "Changed terms",
+      "Current general student benefit is discounted exams, not guaranteed free exams. Check institution-specific vouchers.",
+      "https://learn.microsoft.com/en-us/credentials/certifications/student-discounts",
+      "Previously listed"
+    ],
+    [
+      "KNIME",
+      "90-Day Data Skills Certification Challenge",
+      "Data & databases",
+      "Expired offer",
+      "2025 challenge ended September 14, 2025.",
+      "https://www.knime.com/blog/the-90-day-certification-challenge",
+      "2025"
+    ],
+    [
+      "QuerySurge",
+      "Holiday certification offer",
+      "Data & databases",
+      "Expired offer",
+      "Free training and certifications through December 31, 2022; historical code Holidays2022.",
+      "https://www.querysurge.com/certification-program",
+      "2022"
+    ],
+    [
+      "Google Cloud",
+      "Google Cloud promotion on Coursera",
+      "AI & cloud",
+      "Expired offer",
+      "October 7–November 6, 2021. Financial aid for other programs varies and may not cover full cost.",
+      "https://www.coursera.org/google-career-certificates",
+      "2021"
+    ],
+    [
+      "Microsoft",
+      "Ignite Cloud Skills Challenge – November 2021",
+      "AI & cloud",
+      "Expired offer",
+      "Historical free certification exam voucher campaign.",
+      "https://docs.microsoft.com/en-us/learn/certifications/microsoft-ignite-free-certification-exam-offer-nov-2021",
+      "2021"
+    ],
+    [
+      "Microsoft",
+      "Ignite Cloud Skills Challenge – October 2020",
+      "AI & cloud",
+      "Expired offer",
+      "Historical free certification exam voucher campaign.",
+      "https://docs.microsoft.com/en-us/learn/certifications/microsoft-ignite-cloud-skills-challenge-2020-free-certification-exam",
+      "2020"
+    ],
+    [
+      "Oracle",
+      "Free OCI training and certification campaign",
+      "AI & cloud",
+      "Expired offer",
+      "September 2021–February 28, 2022; see active catalog for current free exams.",
+      "https://www.oracle.com/news/announcement/oracle-offers-free-training-and-certification-for-oracle-cloud-infrastructure-2021-09-08/",
+      "2021–2022"
+    ],
+    [
+      "Microsoft",
+      "AI Agent Skills Sweepstakes",
+      "AI & cloud",
+      "Expired offer",
+      "June 15–July 15, 2026; chance to win an exam voucher, not a guaranteed free exam.",
+      "https://learn.microsoft.com/en-us/credentials/support/microsoft-ai-agent-skills-sweepstakes-faq",
+      "2026"
+    ]
+  ]
+};
