@@ -227,11 +227,6 @@
       "fingerprint": "[\"Credential catalog\",\"\",\"\",\"\",null,\"\"]",
       "relevant": true
     },
-    "IBM SkillsBuild|Cybersecurity Fundamentals": {
-      "active": false,
-      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
-      "relevant": false
-    },
     "Fortinet|Fortinet NSE 1 Certified in Cybersecurity": {
       "active": true,
       "fingerprint": "[\"Course-based certification\",\"\",\"\",\"\",null,\"\"]",
@@ -241,16 +236,6 @@
       "active": true,
       "fingerprint": "[\"Course-based certification\",\"\",\"\",\"\",null,\"\"]",
       "relevant": true
-    },
-    "Wiley|Peer Reviewer Course": {
-      "active": false,
-      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
-      "relevant": false
-    },
-    "ACS|ACS Reviewer Lab": {
-      "active": false,
-      "fingerprint": "[\"Completion certificate\",\"\",\"\",\"\",null,\"\"]",
-      "relevant": false
     },
     "HubSpot Academy|Digital Marketing Certification": {
       "active": true,
@@ -326,6 +311,21 @@
       "active": true,
       "fingerprint": "[\"Conditional voucher\",\"2026-10-01\",\"2026-12-31\",\"\",100,\"contractors excluded|register with a work email|uk civil servants and eligible public sector employees only\"]",
       "relevant": true
+    },
+    "IBM SkillsBuild|Cybersecurity Fundamentals": {
+      "active": false,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "Wiley|Peer Reviewer Course": {
+      "active": false,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "ACS|ACS Reviewer Lab": {
+      "active": false,
+      "fingerprint": "[\"Completion certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
     },
     "Cisco Networking Academy|Data Analytics Essentials": {
       "active": false,
