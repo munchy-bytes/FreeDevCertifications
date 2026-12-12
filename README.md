@@ -6,7 +6,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last updated: December 12, 2026, 14:31 UTC**
 
-**[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)**
+**[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)**
 
 > [!NOTE]
 > **AI-assisted content:** This directory is updated with the assistance of AI. Not every entry or update is independently reviewed by a human. Information may be inaccurate, incomplete or outdated. Always verify certification availability, fees, eligibility and deadlines on the official provider's website before registering.
@@ -173,3 +173,9 @@ The homepage displays up to two distinct featured free exams. Active 100% occasi
 ### Maintaining the catalog highlights
 
 The discovery toolbar includes **What's new** (entries added to the directory in the past 14 days) and **Don't miss these opportunities** (claim or exam deadlines in the next 30 days). Both filter the existing certification grid. When maintaining `docs/catalog.js`, preserve its top-level `addedOn` object. Add a `"Provider|Credential name": "YYYY-MM-DD"` entry for every genuinely new active listing using the date it was added to this directory (not its launch date or the review date). Keep prior dates unchanged on routine edits; migrate the key if a listing is renamed. Do not mark old listings as new or invent dates. For deadline highlights, preserve verified `opens`, `claimBy` and `examBy` ISO dates in the row's optional offer metadata; distinguish existing-voucher redemption from new claims. The browser automatically removes aged highlights, and only active catalog entries are considered. Do not change the memorial, analytics, or design when refreshing catalog data.
+
+### RSS updates
+
+Subscribe using the [RSS feed](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml): copy the feed URL into Feedly, Inoreader, Thunderbird, or any RSS reader. The feed announces new, reopened and meaningfully changed active opportunities; routine reviews and description-only corrections do not create notices (eligibility-related sentences are compared heuristically). It retains the latest 50 events with stable GUIDs. Initial entries are seeded only from known recent catalog additions.
+
+`node scripts/generate-rss.mjs` compares the current catalog against `scripts/rss-state.json`, updates `docs/feed.xml` and preserves the event history. Run from the repository root before committing a catalog update to publish both together. Preserve the state file; do not reset it during maintenance. The GitHub Actions workflow also runs on catalog updates and can be run manually. It requests a Pages rebuild after committing any generated files, because ordinary pushes using the workflow token do not automatically trigger branch-source Pages builds. If the build request is blocked by repository policy, commit the generated files alongside the next catalog update or request a Pages rebuild manually. For precise eligibility change detection, supply an optional structured `eligibility` field in the offer metadata (row index 7). No credentials, accounts or cookies are needed to subscribe.

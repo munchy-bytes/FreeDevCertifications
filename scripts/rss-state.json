@@ -1,0 +1,384 @@
+{
+  "version": 1,
+  "serial": 4,
+  "entries": {
+    "ArangoDB|ArangoDB Certified Professional": {
+      "active": false,
+      "fingerprint": "[\"Unverified\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "DataStax|DataStax Certified Cassandra Administrator": {
+      "active": false,
+      "fingerprint": "[\"Unverified\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "DataStax|DataStax Certified Cassandra Developer": {
+      "active": false,
+      "fingerprint": "[\"Unverified\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "Neo4j|Neo4j 4.x Certified": {
+      "active": false,
+      "fingerprint": "[\"Legacy\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "Redis|Redis Certified Developer": {
+      "active": false,
+      "fingerprint": "[\"Discontinued\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "Microsoft|Free fundamentals certification for students": {
+      "active": false,
+      "fingerprint": "[\"Changed terms\",\"\",\"\",\"\",null,\"current general student benefit is discounted exams not guaranteed free exams\"]",
+      "relevant": false
+    },
+    "KNIME|90-Day Data Skills Certification Challenge": {
+      "active": false,
+      "fingerprint": "[\"Expired offer\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "QuerySurge|Holiday certification offer": {
+      "active": false,
+      "fingerprint": "[\"Expired offer\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "Google Cloud|Google Cloud promotion on Coursera": {
+      "active": false,
+      "fingerprint": "[\"Expired offer\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "Microsoft|Ignite Cloud Skills Challenge – November 2021": {
+      "active": false,
+      "fingerprint": "[\"Expired offer\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "Microsoft|Ignite Cloud Skills Challenge – October 2020": {
+      "active": false,
+      "fingerprint": "[\"Expired offer\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "Oracle|Free OCI training and certification campaign": {
+      "active": false,
+      "fingerprint": "[\"Expired offer\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "Microsoft|AI Agent Skills Sweepstakes": {
+      "active": false,
+      "fingerprint": "[\"Expired offer\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": false
+    },
+    "Neo4j|Neo4j Certified Professional": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Neo4j|Neo4j Graph Data Science Certification": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Neo4j|Neo4j & Generative AI Certification": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "KNIME|Basic Proficiency in KNIME Analytics Platform (L1)": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Oracle|OCI Foundations Associate": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Oracle|OCI AI Foundations Associate": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Oracle|OCI Architect Associate": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Google for Education|Google Certified Educator – Level 1": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"educators\"]",
+      "relevant": true
+    },
+    "Google for Education|Google Certified Educator – Level 2": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"educators\"]",
+      "relevant": true
+    },
+    "Google for Education|Gemini Certified Educator": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"school educators\"]",
+      "relevant": true
+    },
+    "Google for Education|Gemini Certified Faculty": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"higher education faculty\"]",
+      "relevant": true
+    },
+    "Google for Education|Gemini Certified Student (18+)": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"adult students\"]",
+      "relevant": true
+    },
+    "Google for Education|Gemini Certified Student (13–17)": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"school students aged 13 17\"]",
+      "relevant": true
+    },
+    "MongoDB|MongoDB Associate Database Administrator": {
+      "active": true,
+      "fingerprint": "[\"Conditional voucher\",\"\",\"\",\"\",null,\"eligible students verify github student developer pack membership and complete the relevant learning path\"]",
+      "relevant": true
+    },
+    "MongoDB|MongoDB Associate Developer": {
+      "active": true,
+      "fingerprint": "[\"Conditional voucher\",\"\",\"\",\"\",null,\"eligible students verify github student developer pack membership and complete the relevant learning path\"]",
+      "relevant": true
+    },
+    "MongoDB|MongoDB certifications for educators": {
+      "active": true,
+      "fingerprint": "[\"Conditional voucher\",\"\",\"\",\"\",null,\"join mongodb for educators and complete the developer or dba learning path\"]",
+      "relevant": true
+    },
+    "GitHub|GitHub Foundations": {
+      "active": true,
+      "fingerprint": "[\"Conditional voucher\",\"\",\"\",\"\",null,\"verified students\"]",
+      "relevant": true
+    },
+    "HackerRank|Skills Verification": {
+      "active": true,
+      "fingerprint": "[\"Credential catalog\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Microsoft|Applied Skills": {
+      "active": true,
+      "fingerprint": "[\"Credential catalog\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "freeCodeCamp|Python Certification": {
+      "active": true,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "freeCodeCamp|JavaScript Certification": {
+      "active": true,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "freeCodeCamp|Relational Databases Certification": {
+      "active": true,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "freeCodeCamp / Microsoft|Foundational C# with Microsoft": {
+      "active": true,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "HubSpot Academy|Certification catalog": {
+      "active": true,
+      "fingerprint": "[\"Credential catalog\",\"\",\"\",\"\",null,\"select only credentials whose exercises do not require paid subscriptions\"]",
+      "relevant": true
+    },
+    "ISC2|Certified in Cybersecurity (CC) – existing vouchers": {
+      "active": true,
+      "fingerprint": "[\"Existing vouchers only\",\"\",\"\",\"2026-12-31\",null,\"closed to new applicants may 20 2026\"]",
+      "relevant": true
+    },
+    "ACM|ACM Certified Reviewer": {
+      "active": true,
+      "fingerprint": "[\"Course-based certification\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Elsevier|Elsevier Certified Peer Reviewer": {
+      "active": true,
+      "fingerprint": "[\"Course-based certification\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Oracle|Oracle Agentic AI Foundations Associate": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Oracle|Oracle Multicloud Foundations Associate": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Oracle|Oracle AI Database Foundations Associate": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Google Skillshop|Google Analytics Certification": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Google Skillshop|Google Ads certifications": {
+      "active": true,
+      "fingerprint": "[\"Credential catalog\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "IBM SkillsBuild|Cybersecurity Fundamentals": {
+      "active": true,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Fortinet|Fortinet NSE 1 Certified in Cybersecurity": {
+      "active": true,
+      "fingerprint": "[\"Course-based certification\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Fortinet|Fortinet NSE 2 Certified in Cybersecurity": {
+      "active": true,
+      "fingerprint": "[\"Course-based certification\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Wiley|Peer Reviewer Course": {
+      "active": true,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "ACS|ACS Reviewer Lab": {
+      "active": true,
+      "fingerprint": "[\"Completion certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "HubSpot Academy|Digital Marketing Certification": {
+      "active": true,
+      "fingerprint": "[\"Course-based certification\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "HubSpot Academy|Content Marketing Certification": {
+      "active": true,
+      "fingerprint": "[\"Course-based certification\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "AWS|AWS Serverless Demonstrated": {
+      "active": true,
+      "fingerprint": "[\"Microcredential\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "AWS|AWS Agentic AI Demonstrated": {
+      "active": true,
+      "fingerprint": "[\"Microcredential\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "AWS|AWS Application Networking Demonstrated": {
+      "active": true,
+      "fingerprint": "[\"Microcredential\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "AWS|AWS Incident Response Demonstrated": {
+      "active": true,
+      "fingerprint": "[\"Microcredential\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "AWS|AWS MLOps Demonstrated": {
+      "active": true,
+      "fingerprint": "[\"Microcredential\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "AWS|AWS Data Streaming Demonstrated": {
+      "active": true,
+      "fingerprint": "[\"Microcredential\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "AWS|AWS Data Lakehouse Demonstrated": {
+      "active": true,
+      "fingerprint": "[\"Microcredential\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "AWS|AWS Data Visualization Demonstrated": {
+      "active": true,
+      "fingerprint": "[\"Microcredential\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "AWS|AWS Securing Agent Identities Demonstrated": {
+      "active": true,
+      "fingerprint": "[\"Microcredential\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "AWS|AWS Databases for Agentic AI Demonstrated": {
+      "active": true,
+      "fingerprint": "[\"Microcredential\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "SAP|SAP Certified – Joule Studio Developer": {
+      "active": true,
+      "fingerprint": "[\"Occasional free exam\",\"2026-10-01\",\"2026-12-31\",\"2027-01-31\",100,\"\"]",
+      "relevant": true
+    },
+    "Microsoft|Data Days 2026 – DP-600 / DP-700 / DP-800": {
+      "active": true,
+      "fingerprint": "[\"Existing vouchers only\",\"2026-11-02\",\"2026-12-10\",\"2026-12-31\",100,\"existing eligible holders must sit their exam by their assigned date no later than december 31 2026\"]",
+      "relevant": true
+    },
+    "UK Government Digital Service|Get Tech Certified 2026": {
+      "active": true,
+      "fingerprint": "[\"Conditional voucher\",\"2026-10-01\",\"2026-12-31\",\"\",100,\"contractors excluded|register with a work email|uk civil servants and eligible public sector employees only\"]",
+      "relevant": true
+    },
+    "Cisco Networking Academy|Data Analytics Essentials": {
+      "active": true,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "The Linux Foundation|LFS148: Getting Started with OpenTelemetry": {
+      "active": true,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "Celonis|Process Intelligence Rising Star - Business": {
+      "active": true,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"free for eligible academic users of celonis academy\"]",
+      "relevant": true
+    }
+  },
+  "events": [
+    {
+      "id": "urn:freedevcertifications:event:4",
+      "title": "New opportunity: Process Intelligence Rising Star - Business (Celonis)",
+      "link": "https://www.credly.com/org/celonis/badge/process-intelligence-rising-star-business",
+      "description": "Free for eligible academic users of Celonis Academy; complete required process intelligence, business value and demo training, then pass the Rising Stars Business Assessment. Digital badge; distinct from professional Celonis certification exams. Credential type: Assessed certificate. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "Business & marketing",
+      "provider": "Celonis",
+      "date": "2026-12-12T14:31:16Z"
+    },
+    {
+      "id": "urn:freedevcertifications:event:3",
+      "title": "New opportunity: LFS148: Getting Started with OpenTelemetry (The Linux Foundation)",
+      "link": "https://www.credly.com/org/the-linux-foundation/badge/lfs148-getting-started-with-opentelemetry",
+      "description": "Free course and digital badge; score at least 70% on the final exam. Covers application instrumentation, telemetry and the OpenTelemetry Collector; not a professional certification exam. Credential type: Assessed certificate. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "Software development",
+      "provider": "The Linux Foundation",
+      "date": "2026-12-12T14:31:16Z"
+    },
+    {
+      "id": "urn:freedevcertifications:event:2",
+      "title": "New opportunity: Data Analytics Essentials (Cisco Networking Academy)",
+      "link": "https://www.credly.com/org/cisco/badge/data-analytics-essentials",
+      "description": "Free course and digital badge; pass the comprehensive exam with at least 70%. Covers analytics, Excel, SQL and Tableau; not a CCST or other professional Cisco certification. Credential type: Assessed certificate. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "Data & databases",
+      "provider": "Cisco Networking Academy",
+      "date": "2026-12-12T14:31:16Z"
+    },
+    {
+      "id": "urn:freedevcertifications:event:1",
+      "title": "New opportunity: Get Tech Certified 2026 (UK Government Digital Service)",
+      "link": "https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/",
+      "description": "UK civil servants and eligible public-sector employees only; contractors excluded. Register with a work email. Claim available free exam vouchers by December 31, 2026; exam redemption deadlines vary by provider. Not every pathway awards a credential. Credential type: Conditional voucher. Voucher discount: 100%. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "AI & cloud",
+      "provider": "UK Government Digital Service",
+      "date": "2026-12-12T14:31:16Z"
+    }
+  ]
+}

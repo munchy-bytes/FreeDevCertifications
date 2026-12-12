@@ -37,7 +37,13 @@ if(!archived){
     const button=el("button","spotlight-button");button.type="button";button.dataset.mode=d.mode;button.setAttribute("aria-pressed","false");button.setAttribute("aria-controls","cards");button.title=d.desc;
     const icon=el("span","spotlight-icon",d.glyph);icon.setAttribute("aria-hidden","true");
     const copy=el("span","spotlight-copy"),title=el("strong","",d.title),summary=el("small","spotlight-summary",d.desc),count=el("span","spotlight-count","0");
-    copy.append(title,summary);button.append(icon,copy,count);strip.append(button);
+    copy.append(title,summary);button.append(icon,copy,count);
+    if(d.mode==="new"){
+      const group=el("div","spotlight-new-group"),rss=el("a","rss-link spotlight-rss");
+      rss.href="feed.xml";rss.type="application/rss+xml";rss.title="Subscribe in your RSS reader";
+      rss.innerHTML="<svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"5\" cy=\"19\" r=\"1\" fill=\"currentColor\"/><path d=\"M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16\"/></svg><span>Subscribe</span>";
+      group.append(button,rss);strip.append(group);
+    }else strip.append(button);
     button.addEventListener("click",()=>{state.spotlight=state.spotlight===d.mode?"All":d.mode;render()});
     spotlightNodes.set(d.mode,{button,count,summary,def:d});
   }
@@ -190,7 +196,8 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   separator.textContent="·";
   separator.setAttribute("aria-hidden","true");
   separator.style.cssText="margin-inline:9px;align-self:center;color:var(--muted);font-size:.8rem;line-height:1";
-  footer.append(separator,settings);
+  const rssGroup=footer.querySelector(".footer-rss-group");
+  footer.insertBefore(separator,rssGroup);footer.insertBefore(settings,rssGroup);
   function show(open){panel.hidden=!open;settings.setAttribute("aria-expanded",String(open));document.body.classList.toggle("analytics-consent-open",open)}
   function persist(value){choice=value;try{localStorage.setItem(key,value)}catch(e){}}
   function start(){
