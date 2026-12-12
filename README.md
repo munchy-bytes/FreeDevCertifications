@@ -16,6 +16,8 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 Credential classifications distinguish exam-based certifications, voucher-dependent exams, lab-based microcredentials, assessed/course-based certificates, and multi-credential catalogs. A listing is not necessarily a single exam. Dates below are as reviewed December 12, 2026; the website automatically moves expired dated offers to its archive.
 
+**Scope:** Include professional certification exams, fully funded vouchers, provider-designated professional certificates and certifications, standalone professional skills assessments and professional microcredentials. Ordinary online-course completion or participation certificates and training-only badges are out of scope, even if the course has an assessment. See [the inclusion policy](Contributing.md#credential-inclusion-policy).
+
 ## Free certification exams
 
 | Provider | Credential | Category | Details |
@@ -69,27 +71,21 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | AWS | [AWS Securing Agent Identities Demonstrated](https://aws.amazon.com/blogs/training-and-certification/prove-your-agentic-ai-skills-two-new-microcredentials-now-available/) | Cybersecurity | Identity and access for AI agents. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
 | AWS | [AWS Databases for Agentic AI Demonstrated](https://aws.amazon.com/blogs/training-and-certification/prove-your-agentic-ai-skills-two-new-microcredentials-now-available/) | Data & databases | Agent data and memory using AWS databases. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
 
-## Free assessed certificates and skill assessments
+## Free exam-based credentials and professional skills assessments
 
 | Provider | Credential | Category | Details |
 | --- | --- | --- | --- |
-| freeCodeCamp | [Python Certification](https://www.freecodecamp.org/news/freecodecamps-new-python-certification-is-now-live) | Software development | Programming and problem solving. |
-| freeCodeCamp | [JavaScript Certification](https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live/) | Software development | JavaScript programming. |
-| freeCodeCamp | [Relational Databases Certification](https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live/) | Data & databases | SQL and relational databases. |
-| freeCodeCamp / Microsoft | [Foundational C# with Microsoft](https://www.freecodecamp.org/) | Software development | C# fundamentals; distinct from Microsoft role-based certifications. |
-| IBM SkillsBuild | [Cybersecurity Fundamentals](https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals) | Cybersecurity | Complete the course and pass its assessment at 80% or higher; free for registered learners. |
-| Wiley | [Peer Reviewer Course](https://www.wileyresearcheracademy.com/p/peer-reviewer-course) | Research & academic publishing | Free peer-review course with assessment and certificate. |
-| Cisco Networking Academy | [Data Analytics Essentials](https://www.credly.com/org/cisco/badge/data-analytics-essentials) | Data & databases | Free course and digital badge; pass the comprehensive exam with at least 70%. Covers analytics, Excel, SQL and Tableau; not a CCST or other professional Cisco certification. |
-| The Linux Foundation | [LFS148: Getting Started with OpenTelemetry](https://www.credly.com/org/the-linux-foundation/badge/lfs148-getting-started-with-opentelemetry) | Software development | Free course and digital badge; score at least 70% on the final exam. Covers application instrumentation, telemetry and the OpenTelemetry Collector; not a professional certification exam. |
-| Celonis | [Process Intelligence Rising Star - Business](https://www.credly.com/org/celonis/badge/process-intelligence-rising-star-business) | Business & marketing | Free for eligible academic users of Celonis Academy; complete required process intelligence, business value and demo training, then pass the Rising Stars Business Assessment. Digital badge; distinct from professional Celonis certification exams. |
+| freeCodeCamp | [Python Certification](https://www.freecodecamp.org/news/freecodecamps-new-python-certification-is-now-live) | Software development | Complete required certification projects and pass the freeCodeCamp certification exam; not a course completion certificate. |
+| freeCodeCamp | [JavaScript Certification](https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live/) | Software development | Complete five certification projects and pass the 50-question certification exam. |
+| freeCodeCamp | [Relational Databases Certification](https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live/) | Data & databases | Complete five certification projects and pass the 50-question certification exam covering relational databases. |
+| freeCodeCamp / Microsoft | [Foundational C# with Microsoft](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/) | Software development | Complete the Microsoft Learn training and pass the freeCodeCamp certification exam; distinct from Microsoft role-based certifications. |
 
-## Free course-based certifications and completion certificates
+## Free course-based professional certifications
 
 | Provider | Credential | Category | Details |
 | --- | --- | --- | --- |
 | Fortinet | [Fortinet NSE 1 Certified in Cybersecurity](https://helpdesk.training.fortinet.com/support/solutions/articles/73000665753) | Cybersecurity | Complete the free online Cybersecurity and Cloud Fundamentals course under the July 2026 NSE requirements. |
 | Fortinet | [Fortinet NSE 2 Certified in Cybersecurity](https://helpdesk.training.fortinet.com/support/solutions/articles/73000665753) | Cybersecurity | Complete the free online Introduction to the Next Generation Firewall course. |
-| ACS | [ACS Reviewer Lab](https://institute.acs.org/courses/acs-reviewer-lab.html) | Research & academic publishing | Free peer review training with completion certificate and optional badge request. |
 | HubSpot Academy | [Digital Marketing Certification](https://academy.hubspot.com/courses/digital-marketing) | Business & marketing | Free certification course in digital marketing strategy. |
 | HubSpot Academy | [Content Marketing Certification](https://academy.hubspot.com/courses/content-marketing) | Business & marketing | Free certification course in content marketing. |
 | ACM | [ACM Certified Reviewer](https://reviewers.acm.org/training-course) | Research & academic publishing | Free peer reviewer training and certification course covering review criteria, ethical responsibilities and constructive evaluation of computing research. Complete the required training and any applicable assessments. |

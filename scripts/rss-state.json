@@ -228,9 +228,9 @@
       "relevant": true
     },
     "IBM SkillsBuild|Cybersecurity Fundamentals": {
-      "active": true,
+      "active": false,
       "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
-      "relevant": true
+      "relevant": false
     },
     "Fortinet|Fortinet NSE 1 Certified in Cybersecurity": {
       "active": true,
@@ -243,14 +243,14 @@
       "relevant": true
     },
     "Wiley|Peer Reviewer Course": {
-      "active": true,
+      "active": false,
       "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
-      "relevant": true
+      "relevant": false
     },
     "ACS|ACS Reviewer Lab": {
-      "active": true,
+      "active": false,
       "fingerprint": "[\"Completion certificate\",\"\",\"\",\"\",null,\"\"]",
-      "relevant": true
+      "relevant": false
     },
     "HubSpot Academy|Digital Marketing Certification": {
       "active": true,
@@ -328,49 +328,22 @@
       "relevant": true
     },
     "Cisco Networking Academy|Data Analytics Essentials": {
-      "active": true,
+      "active": false,
       "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
-      "relevant": true
+      "relevant": false
     },
     "The Linux Foundation|LFS148: Getting Started with OpenTelemetry": {
-      "active": true,
+      "active": false,
       "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
-      "relevant": true
+      "relevant": false
     },
     "Celonis|Process Intelligence Rising Star - Business": {
-      "active": true,
+      "active": false,
       "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"free for eligible academic users of celonis academy\"]",
-      "relevant": true
+      "relevant": false
     }
   },
   "events": [
-    {
-      "id": "urn:freedevcertifications:event:4",
-      "title": "New opportunity: Process Intelligence Rising Star - Business (Celonis)",
-      "link": "https://www.credly.com/org/celonis/badge/process-intelligence-rising-star-business",
-      "description": "Free for eligible academic users of Celonis Academy; complete required process intelligence, business value and demo training, then pass the Rising Stars Business Assessment. Digital badge; distinct from professional Celonis certification exams. Credential type: Assessed certificate. Verify fees, eligibility and deadlines with the official provider.",
-      "category": "Business & marketing",
-      "provider": "Celonis",
-      "date": "2026-12-12T14:31:16Z"
-    },
-    {
-      "id": "urn:freedevcertifications:event:3",
-      "title": "New opportunity: LFS148: Getting Started with OpenTelemetry (The Linux Foundation)",
-      "link": "https://www.credly.com/org/the-linux-foundation/badge/lfs148-getting-started-with-opentelemetry",
-      "description": "Free course and digital badge; score at least 70% on the final exam. Covers application instrumentation, telemetry and the OpenTelemetry Collector; not a professional certification exam. Credential type: Assessed certificate. Verify fees, eligibility and deadlines with the official provider.",
-      "category": "Software development",
-      "provider": "The Linux Foundation",
-      "date": "2026-12-12T14:31:16Z"
-    },
-    {
-      "id": "urn:freedevcertifications:event:2",
-      "title": "New opportunity: Data Analytics Essentials (Cisco Networking Academy)",
-      "link": "https://www.credly.com/org/cisco/badge/data-analytics-essentials",
-      "description": "Free course and digital badge; pass the comprehensive exam with at least 70%. Covers analytics, Excel, SQL and Tableau; not a CCST or other professional Cisco certification. Credential type: Assessed certificate. Verify fees, eligibility and deadlines with the official provider.",
-      "category": "Data & databases",
-      "provider": "Cisco Networking Academy",
-      "date": "2026-12-12T14:31:16Z"
-    },
     {
       "id": "urn:freedevcertifications:event:1",
       "title": "New opportunity: Get Tech Certified 2026 (UK Government Digital Service)",

@@ -158,7 +158,7 @@ window.CATALOG = {
       "Python Certification",
       "Software development",
       "Assessed certificate",
-      "Programming and problem solving.",
+      "Complete required certification projects and pass the freeCodeCamp certification exam; not a course completion certificate.",
       "https://www.freecodecamp.org/news/freecodecamps-new-python-certification-is-now-live"
     ],
     [
@@ -166,7 +166,7 @@ window.CATALOG = {
       "JavaScript Certification",
       "Software development",
       "Assessed certificate",
-      "JavaScript programming.",
+      "Complete five certification projects and pass the 50-question certification exam.",
       "https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live/"
     ],
     [
@@ -174,7 +174,7 @@ window.CATALOG = {
       "Relational Databases Certification",
       "Data & databases",
       "Assessed certificate",
-      "SQL and relational databases.",
+      "Complete five certification projects and pass the 50-question certification exam covering relational databases.",
       "https://www.freecodecamp.org/news/freecodecamps-new-relational-databases-certification-is-now-live/"
     ],
     [
@@ -182,8 +182,8 @@ window.CATALOG = {
       "Foundational C# with Microsoft",
       "Software development",
       "Assessed certificate",
-      "C# fundamentals; distinct from Microsoft role-based certifications.",
-      "https://www.freecodecamp.org/"
+      "Complete the Microsoft Learn training and pass the freeCodeCamp certification exam; distinct from Microsoft role-based certifications.",
+      "https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/"
     ],
     [
       "HubSpot Academy",
@@ -262,14 +262,6 @@ window.CATALOG = {
       "https://skillshop.docebosaas.com/pages/17/certifications"
     ],
     [
-      "IBM SkillsBuild",
-      "Cybersecurity Fundamentals",
-      "Cybersecurity",
-      "Assessed certificate",
-      "Complete the course and pass its assessment at 80% or higher; free for registered learners.",
-      "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals"
-    ],
-    [
       "Fortinet",
       "Fortinet NSE 1 Certified in Cybersecurity",
       "Cybersecurity",
@@ -284,22 +276,6 @@ window.CATALOG = {
       "Course-based certification",
       "Complete the free online Introduction to the Next Generation Firewall course.",
       "https://helpdesk.training.fortinet.com/support/solutions/articles/73000665753"
-    ],
-    [
-      "Wiley",
-      "Peer Reviewer Course",
-      "Research & academic publishing",
-      "Assessed certificate",
-      "Free peer-review course with assessment and certificate.",
-      "https://www.wileyresearcheracademy.com/p/peer-reviewer-course"
-    ],
-    [
-      "ACS",
-      "ACS Reviewer Lab",
-      "Research & academic publishing",
-      "Completion certificate",
-      "Free peer review training with completion certificate and optional badge request.",
-      "https://institute.acs.org/courses/acs-reviewer-lab.html"
     ],
     [
       "HubSpot Academy",
@@ -443,30 +419,6 @@ window.CATALOG = {
         "discount": 100,
         "terms": "https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/get-tech-certified-faqs/"
       }
-    ],
-    [
-      "Cisco Networking Academy",
-      "Data Analytics Essentials",
-      "Data & databases",
-      "Assessed certificate",
-      "Free course and digital badge; pass the comprehensive exam with at least 70%. Covers analytics, Excel, SQL and Tableau; not a CCST or other professional Cisco certification.",
-      "https://www.credly.com/org/cisco/badge/data-analytics-essentials"
-    ],
-    [
-      "The Linux Foundation",
-      "LFS148: Getting Started with OpenTelemetry",
-      "Software development",
-      "Assessed certificate",
-      "Free course and digital badge; score at least 70% on the final exam. Covers application instrumentation, telemetry and the OpenTelemetry Collector; not a professional certification exam.",
-      "https://www.credly.com/org/the-linux-foundation/badge/lfs148-getting-started-with-opentelemetry"
-    ],
-    [
-      "Celonis",
-      "Process Intelligence Rising Star - Business",
-      "Business & marketing",
-      "Assessed certificate",
-      "Free for eligible academic users of Celonis Academy; complete required process intelligence, business value and demo training, then pass the Rising Stars Business Assessment. Digital badge; distinct from professional Celonis certification exams.",
-      "https://www.credly.com/org/celonis/badge/process-intelligence-rising-star-business"
     ]
   ],
   "archive": [
@@ -590,9 +542,6 @@ window.CATALOG = {
   ],
   "updatedAt": "2026-12-12T14:31:16Z",
   "addedOn": {
-    "UK Government Digital Service|Get Tech Certified 2026": "2026-12-12",
-    "Cisco Networking Academy|Data Analytics Essentials": "2026-12-12",
-    "The Linux Foundation|LFS148: Getting Started with OpenTelemetry": "2026-12-12",
-    "Celonis|Process Intelligence Rising Star - Business": "2026-12-12"
+    "UK Government Digital Service|Get Tech Certified 2026": "2026-12-12"
   }
 };
