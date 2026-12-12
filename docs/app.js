@@ -139,7 +139,7 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   dialog.addEventListener("close",function(){if(opener)opener.focus();opener=null});
 })();
 
-// Permanent memorial: only on the main directory, until explicitly dismissed.
+// Permanent memorial: once per tab session, on the main directory only.
 (function(){
   // Fail closed on any future page, even if it reuses the directory markup.
   const pathname=window.location.pathname;
@@ -148,17 +148,20 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   if(!dialog||!close||!continueButton||!dismiss||typeof dialog.showModal!=="function")return;
   // Deliberately use a new key: previous automatic impressions were not explicit opt-outs.
   const key="munchy-bytes-memorial-dismissed-v1";
+  const sessionKey="munchy-bytes-memorial-seen-v1";
   let openedManually=false;
   function isDismissed(){try{if(localStorage.getItem(key)==="1")return true}catch(e){}try{return sessionStorage.getItem(key)==="1"}catch(e){return false}}
   function markDismissed(){try{localStorage.setItem(key,"1")}catch(e){}try{sessionStorage.setItem(key,"1")}catch(e){}}
-  function open(manual){if(dialog.open)return;openedManually=manual;dialog.showModal()}
+  function seenThisSession(){try{return sessionStorage.getItem(sessionKey)==="1"}catch(e){return false}}
+  function markSeen(){try{sessionStorage.setItem(sessionKey,"1")}catch(e){}}
+  function open(manual){if(dialog.open)return;openedManually=manual;dialog.showModal();markSeen()}
   if(trigger){trigger.hidden=false;trigger.addEventListener("click",()=>open(true))}
   close.addEventListener("click",()=>dialog.close());
   continueButton.addEventListener("click",()=>dialog.close());
   dismiss.addEventListener("click",()=>{markDismissed();dialog.close()});
   dialog.addEventListener("click",event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close()}});
   dialog.addEventListener("close",()=>{if(openedManually&&trigger)trigger.focus();openedManually=false});
-  if(!isDismissed())open(false);
+  if(!isDismissed()&&!seenThisSession())open(false);
 })();
 
 
