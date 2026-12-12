@@ -186,7 +186,11 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   const settings=button("Privacy settings","analytics-settings");
   settings.setAttribute("aria-expanded","false");
   settings.setAttribute("aria-controls",panel.id);
-  footer.append(settings);
+  const separator=document.createElement("span");
+  separator.textContent="·";
+  separator.setAttribute("aria-hidden","true");
+  separator.style.cssText="margin-inline:9px;align-self:center;color:var(--muted);font-size:.8rem;line-height:1";
+  footer.append(separator,settings);
   function show(open){panel.hidden=!open;settings.setAttribute("aria-expanded",String(open));document.body.classList.toggle("analytics-consent-open",open)}
   function persist(value){choice=value;try{localStorage.setItem(key,value)}catch(e){}}
   function start(){
