@@ -217,7 +217,7 @@ window.CATALOG = {
       "Elsevier",
       "Elsevier Certified Peer Reviewer",
       "Research & academic publishing",
-      "Assessed certificate",
+      "Course-based certification",
       "Free Researcher Academy program covering the peer-review process, review reports and ethics; complete the required modules and assessment (3+ hours). Certification does not guarantee selection as a reviewer.",
       "https://researcheracademy.elsevier.com/navigating-peer-review/certified-peer-reviewer-course"
     ],
