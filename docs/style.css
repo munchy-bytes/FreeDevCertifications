@@ -259,3 +259,26 @@ body.analytics-consent-open{padding-bottom:96px}
 .github-stars-metric svg{color:#b87a18}
 :root[data-theme=dark] .github-stars-metric svg{color:#efb858}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .github-stars-metric svg{color:#efb858}}
+
+
+/* Compact, native follow.it form: no third-party script or image requests. */
+.email-updates{display:flex;align-items:center;justify-content:space-between;gap:14px 28px;border-top:1px solid var(--line);margin-top:15px;padding-top:16px;padding-bottom:2px;scroll-margin-top:24px}
+.email-updates-copy{display:flex;align-items:center;gap:12px;min-width:0}
+.email-updates-icon{width:38px;height:38px;border-radius:10px;background:var(--soft);color:var(--accent);display:grid;place-items:center;flex:none}
+.email-updates-icon svg{width:21px;height:21px}
+.email-updates-copy h2{color:var(--ink);font-size:.95rem;line-height:1.35;margin:0;font-weight:750}
+.email-updates-copy p{margin:2px 0 0;font-size:.78rem;color:var(--muted)}
+.email-updates-controls{flex:0 1 540px;min-width:0}
+.email-updates-form{display:flex;align-items:stretch;gap:7px;margin:0}
+.email-updates-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.email-updates-form input{flex:1;min-width:0;width:100%;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:9px 12px;font-size:.85rem;min-height:42px}
+.email-updates-form input::placeholder{color:var(--muted);opacity:1}
+.email-updates-form button{border:1px solid transparent;border-radius:8px;background:var(--accent);color:var(--panel);font-weight:750;padding:9px 16px;font-size:.82rem;min-height:42px;white-space:nowrap}
+.email-updates-form button:hover{filter:brightness(.93)}
+.email-updates-note{font-size:.69rem;color:var(--muted);margin:5px 0 0;line-height:1.5}
+.footer-email-group{display:inline-flex;align-items:center;gap:9px;margin-left:9px}
+.spotlight-subscriptions{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:2px;padding:3px 9px 3px 2px;flex-shrink:0}
+.spotlight-subscriptions .spotlight-rss,.spotlight-subscriptions .spotlight-email{padding:2px 0;margin:0;line-height:1.2;font-size:.69rem}
+.spotlight-email svg{width:13px;height:13px}
+@media(max-width:850px){.email-updates{align-items:flex-start;flex-direction:column;gap:10px}.email-updates-controls{flex:auto;width:100%}}
+@media(max-width:400px){.email-updates-form button{padding-inline:10px}.spotlight-subscriptions{padding-right:5px}.spotlight-subscriptions .rss-link{font-size:.65rem}}

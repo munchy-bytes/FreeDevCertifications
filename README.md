@@ -6,7 +6,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last updated: December 14, 2026, 11:11 UTC**
 
-**[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)**
+**[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)** · **[Email updates via follow.it](https://follow.it/freedevcertifications-munchy-bytes?leanpub)**
 
 > [!NOTE]
 > **AI-assisted content:** This directory is updated with the assistance of AI. Not every entry or update is independently reviewed by a human. Information may be inaccurate, incomplete or outdated. Always verify certification availability, fees, eligibility and deadlines on the official provider's website before registering.
@@ -189,3 +189,8 @@ The site can display aggregate GA4 visitors, page views and countries reached in
 ### GitHub community stars
 
 Both pages display the repository's GitHub star count in the existing corner ribbon and alongside footer reach metrics. The shared same-origin snapshot in `docs/github-stars.json` is seeded from GitHub's official repository API and refreshed by `.github/workflows/update-github-stars.yml` every six hours (and manually on demand). `node scripts/update-github-stars.mjs <count>` validates the count and writes a snapshot only when the value changes, so ordinary checks do not generate commits or RSS events. The displayed snapshot date records when the count was stored, not the most recent check. The workflow requests a Pages rebuild after publishing a changed count; if repository policy blocks that request, the snapshot is still stored in GitHub and will be published on a subsequent Pages build. Star metrics do not depend on GA4 or consent and make no visitor-side GitHub API requests. An unavailable snapshot shows a dash in the footer and leaves the ribbon link usable. Do not alter the catalog maintenance timestamp merely to refresh stars.
+
+
+### Email subscriptions
+
+The main directory includes a compact email form that posts directly to the configured follow.it subscription endpoint in a new tab. Visitors can also use the [hosted follow options](https://follow.it/freedevcertifications-munchy-bytes?leanpub). Email addresses are submitted to follow.it only when visitors explicitly subscribe; the site does not store subscriber addresses or load follow.it scripts or images. Delivery and subscription management are handled by follow.it using the existing RSS feed. Keep the form endpoint and links intact during maintenance; no changes to RSS generation or the catalog are required.
