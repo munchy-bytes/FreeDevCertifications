@@ -1,0 +1,86 @@
+/* Separate partial-discount catalog. */
+window.DISCOUNT_CATALOG = {
+  "reviewed": "2026-12-14",
+  "offers": [
+    {
+      "id": "juniper",
+      "provider": "Juniper Networks",
+      "domain": "juniper.net",
+      "title": "Associate-level certification voucher",
+      "category": "Networking",
+      "kind": "Earned voucher",
+      "percent": 75,
+      "savings": "75% off",
+      "cost": "25% of standard exam fee",
+      "eligibility": "Score at least 70% on the voucher assessment for an eligible associate exam after preparation.",
+      "redeem": "Redeem within 30 days of issuance; see portal for qualifying exams.",
+      "examBy": "",
+      "url": "https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12612",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "aws-certified",
+      "provider": "AWS",
+      "domain": "aws.amazon.com",
+      "title": "AWS Certified exam benefit",
+      "category": "Cloud & AI",
+      "kind": "Existing credential",
+      "percent": 50,
+      "savings": "50% off",
+      "cost": "50% of standard exam fee",
+      "eligibility": "Earn an AWS Certification first.",
+      "redeem": "Find the voucher in your certification account; apply to an eligible future exam or recertification. Check your voucher expiry.",
+      "examBy": "",
+      "url": "https://aws.amazon.com/certification/benefits/",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "microsoft-academic",
+      "provider": "Microsoft",
+      "domain": "microsoft.com",
+      "title": "Microsoft Certification academic pricing",
+      "category": "Cloud & AI",
+      "kind": "Academic pricing",
+      "percent": null,
+      "savings": "Academic price",
+      "cost": "Varies by exam and country",
+      "eligibility": "Verified students in eligible countries; India and China excluded from the general academic pricing policy.",
+      "redeem": "Verify academic status before paying; check final pricing during registration.",
+      "examBy": "",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/student-discounts",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "google-launchpad",
+      "provider": "Google Cloud",
+      "domain": "cloud.google.com",
+      "title": "Career Launchpad certification pathways",
+      "category": "Cloud & AI",
+      "kind": "Institutional program",
+      "percent": 50,
+      "savings": "50% off",
+      "cost": "50% of standard exam fee",
+      "eligibility": "Learners at participating education or eligible workforce organizations must complete the designated pathway.",
+      "redeem": "Associate Cloud Engineer, Cloud Digital Leader, Generative AI Leader or Associate Data Practitioner (also requires introductory data engineering course).",
+      "examBy": "",
+      "url": "https://cloud.google.com/edu/faculty/career-launchpad",
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "aws-reinvent",
+      "provider": "AWS",
+      "domain": "aws.amazon.com",
+      "title": "re:Invent 2026 exam voucher",
+      "category": "Cloud & AI",
+      "kind": "Existing vouchers only",
+      "percent": 50,
+      "savings": "50% off",
+      "cost": "50% of standard exam fee; event costs excluded",
+      "eligibility": "Eligible in-person registrants only. Event ended December 4; virtual registrants excluded.",
+      "redeem": "Access the attendee portal. Book testing before January 31, 2027 as stated in the FAQ; voucher expires January 31. Confirm cutoff.",
+      "examBy": "2027-01-31",
+      "url": "https://aws.amazon.com/events/reinvent/faqs/",
+      "verified": "2026-12-14"
+    }
+  ]
+};

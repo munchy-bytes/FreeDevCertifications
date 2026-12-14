@@ -18,6 +18,10 @@ FreeDevCertifications is a directory of free professional certifications and sub
 - Exclude ordinary online-course completion or participation certificates, free training or exam preparation alone, and courses with paid credential issuance. A reputable provider or an assessed course alone is not sufficient.
 - Verify the credential classification, costs, eligibility and current availability using official provider sources. When professional status or free issuance is unclear, hold the listing for verification rather than adding it.
 
+## Certification discount policy
+
+The separate Discounts page accepts provider-confirmed partial discounts on professional certification exams, including academic pricing, limited promotions and earned vouchers. Never count these as free credentials or send them through the free RSS feed. Exclude training-only sales, unverified codes, affiliate links, ordinary course certificates and paid issuance without a genuine discount. Record the percentage when confirmed (otherwise null), remaining cost, eligibility, redemption instructions, claim and exam deadlines when known, official URL and verification date in `docs/discounts.js`. Label existing-voucher-only offers and retain expired offers in the discount history. Re-open official terms and double-check changes before committing.
+
 ## Pull Request Process
 
 1. Update the README.md with any free certification exam you want to add or update.
