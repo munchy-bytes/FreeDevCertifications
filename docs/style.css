@@ -436,3 +436,11 @@ nav .memorial-nav[hidden]{display:none}
 .support-copy-status:empty{display:none}
 .support-thanks{text-align:center;color:var(--muted);font-size:.75rem;margin:14px 0 0}
 @media(max-width:460px){.support-dialog-inner{padding:10px 14px 16px}.support-action{padding:9px;gap:8px}.support-sidebar-button,.support-footer-button{min-height:40px}}
+
+/* Memorial rose: a quiet red accent distinct from orange community support. */
+:root{--memorial-rose-bg:#fbe5e6;--memorial-rose-ink:#a33e4b;--memorial-rose-border:#edbfc4}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--memorial-rose-bg:#482b30;--memorial-rose-ink:#f4abb4;--memorial-rose-border:#79505a}}
+:root[data-theme=dark]{--memorial-rose-bg:#482b30;--memorial-rose-ink:#f4abb4;--memorial-rose-border:#79505a}
+nav .memorial-nav{background:var(--memorial-rose-bg);color:var(--memorial-rose-ink);border-color:var(--memorial-rose-border)}
+nav .memorial-nav:hover{border-color:var(--memorial-rose-ink);box-shadow:inset 0 0 0 1px var(--memorial-rose-ink)}
+nav .memorial-nav:focus-visible{outline-color:var(--memorial-rose-ink)}
