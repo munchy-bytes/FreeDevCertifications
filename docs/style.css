@@ -282,3 +282,9 @@ body.analytics-consent-open{padding-bottom:96px}
 .spotlight-email svg{width:13px;height:13px}
 @media(max-width:850px){.email-updates{align-items:flex-start;flex-direction:column;gap:10px}.email-updates-controls{flex:auto;width:100%}}
 @media(max-width:400px){.email-updates-form button{padding-inline:10px}.spotlight-subscriptions{padding-right:5px}.spotlight-subscriptions .rss-link{font-size:.65rem}}
+
+/* Official follow.it publisher button in the main navigation. */
+nav a.followit-nav{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:36px;padding:3px 4px;line-height:1;text-decoration:none}
+nav a.followit-nav img{display:block;height:28px;width:auto;max-width:126px;object-fit:contain;font-size:.72rem;color:var(--ink)}
+nav a.followit-nav:hover{background:var(--soft);border-radius:8px}
+@media(max-width:520px){nav a.followit-nav img{height:25px;max-width:110px}}
