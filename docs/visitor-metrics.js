@@ -18,6 +18,8 @@ const SHOW_VISITOR_METRICS = true;
   }
   const status=section.querySelector("[data-visitor-status]");
   for(const key of keys)section.querySelector('[data-metric="'+key+'"]').textContent="—";
+  for(const node of section.querySelectorAll("[data-ga-metric]"))node.hidden=false;
+  status.hidden=false;
   status.textContent="Google Analytics · Loading statistics…";
   section.hidden=false;
   function render(data){

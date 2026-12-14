@@ -249,3 +249,13 @@ body.analytics-consent-open{padding-bottom:96px}
 .visitor-metric strong{font-size:1rem;color:var(--ink);font-variant-numeric:tabular-nums}
 .visitor-metrics-status{display:block;margin-top:7px;color:var(--muted);font-size:.69rem;line-height:1.4}
 @media(max-width:520px){.visitor-metrics-grid{gap:8px 15px}.visitor-metric{font-size:.73rem}.visitor-metric strong{font-size:.92rem}}
+
+/* Shared GitHub community count; independent of visitor analytics. */
+.github-star-count[hidden],.visitor-metric[hidden],.visitor-metrics-status[hidden]{display:none!important}
+.github-star-count{padding:2px 5px;border:1px solid #34241b42;border-radius:4px;background:#34241b12;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+@media(min-width:1001px){.github-star-corner{width:142px;height:142px}.github-star-ribbon{top:40px;right:-46px;width:192px;gap:4px}}
+.github-stars-metric{color:var(--muted);text-decoration:none}
+.github-stars-metric:hover{text-decoration:underline;text-underline-offset:3px}
+.github-stars-metric svg{color:#b87a18}
+:root[data-theme=dark] .github-stars-metric svg{color:#efb858}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .github-stars-metric svg{color:#efb858}}
