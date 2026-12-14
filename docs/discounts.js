@@ -1,4 +1,3 @@
-/* Separate partial-discount catalog. */
 window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-14",
   "offers": [
@@ -276,6 +275,21 @@ window.DISCOUNT_CATALOG = {
         "https://www.isaca.org/credentialing/cism"
       ],
       "verified": "2026-12-14"
+    },
+    {
+      "id": "zaka-ml-student",
+      "provider": "ZAKA",
+      "domain": "zaka.ai",
+      "title": "Machine Learning Specialization — student discount",
+      "category": "AI & cloud",
+      "kind": "Academic pricing",
+      "percent": null,
+      "savings": "Student discount",
+      "cost": "Standard tuition US$2,967; student discount amount and final payable price not published. Confirm any additional fees.",
+      "eligibility": "Students applying to the Machine Learning Specialization; Python fundamentals and familiarity with Python data libraries expected. Confirm student eligibility and cohort availability directly.",
+      "redeem": "Apply through the official program page and request a written student price before payment. Program includes capstone projects and a ZAKA-issued certification; external CertNexus certification is a separate opportunity and exam fees are not confirmed as included.",
+      "url": "https://zaka.ai/machine-learning/",
+      "verified": "2026-12-14"
     }
   ],
   "addedOn": {
@@ -294,6 +308,7 @@ window.DISCOUNT_CATALOG = {
     "sap-teched-2026": "2026-12-14",
     "pmi-member-pricing": "2026-12-14",
     "iiba-year-end-2026": "2026-12-14",
-    "isaca-member-exams": "2026-12-14"
+    "isaca-member-exams": "2026-12-14",
+    "zaka-ml-student": "2026-12-14"
   }
 };

@@ -20,6 +20,8 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 
 **Scholarships and financial aid:** The directory also monitors Udacity Nanodegrees, edX Professional Certificate programs, Coursera Professional Certificates and equivalent relevant professional programs. Full scholarships are separately labeled and subject to selection; partial awards and verified financial aid appear in Discounts, not as free credentials. Ordinary course completion certificates, free trials and academic degree scholarships remain excluded. See [funded professional learning programs](Contributing.md#funded-professional-learning-programs) for official monitoring sources and verification requirements.
 
+**Regional professional programs:** Coverage includes verified professional program discounts and scholarships from ZAKA and credible university continuing education centers, particularly in Lebanon. See [regional monitoring and inclusion rules](Contributing.md#regional-and-university-continuing-education-offers). Program certificates are distinguished from external industry certification exams; ordinary completion certificates remain excluded.
+
 ## Free certification exams
 
 | Provider | Credential | Category | Details |

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 25,
+  "serial": 26,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -380,6 +380,16 @@
   },
   "events": [
     {
+      "id": "urn:freedevcertifications:event:26",
+      "title": "[Discount] Discount available: Machine Learning Specialization — student discount (ZAKA)",
+      "link": "https://zaka.ai/machine-learning/",
+      "description": "Discounted professional credential — not free. Student discount. Remaining cost: Standard tuition US$2,967; student discount amount and final payable price not published. Confirm any additional fees.. Eligibility: Students applying to the Machine Learning Specialization; Python fundamentals and familiarity with Python data libraries expected. Confirm student eligibility and cohort availability directly. How to claim / redeem: Apply through the official program page and request a written student price before payment. Program includes capstone projects and a ZAKA-issued certification; external CertNexus certification is a separate opportunity and exam fees are not confirmed as included. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "AI & cloud",
+      "provider": "ZAKA",
+      "date": "2026-12-14T17:26:51.074Z",
+      "opportunityType": "Discount"
+    },
+    {
       "id": "urn:freedevcertifications:event:25",
       "title": "[Discount] Discount available: CISA, CISM, CGEIT and CRISC member exam pricing (ISACA)",
       "link": "https://support.isaca.org/s/article/What-are-all-of-the-possible-costs-associated-with-becoming-CISA-CISM-CGEIT-CRISC-certified-1597877239642",
@@ -672,6 +682,11 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Membership benefit\",null,\"185 exam savings\",\"us 575 member vs us 760 non member exam application us 50 membership dues and maintenance fees separate\",\"isaca members individual certification experience and application requirements still apply\",\"register at the member price while membership is active compare all costs including dues and required maintenance before enrolling\",\"\",\"\",\"\",\"\"]"
+    },
+    "zaka-ml-student": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Academic pricing\",null,\"student discount\",\"standard tuition us 2 967 student discount amount and final payable price not published confirm any additional fees\",\"students applying to the machine learning specialization python fundamentals and familiarity with python data libraries expected confirm student eligibility and cohort availability directly\",\"apply through the official program page and request a written student price before payment program includes capstone projects and a zaka issued certification external certnexus certification is a separate opportunity and exam fees are not confirmed as included\",\"\",\"\",\"\",\"\"]"
     }
   }
 }
