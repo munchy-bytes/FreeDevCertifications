@@ -13,8 +13,8 @@ function updateFeed(catalog, previous, now) {
     if(o.eligibility!=null)return clean(Array.isArray(o.eligibility)?o.eligibility.join(" "):o.eligibility);
     return String(r[4]||"").split(/(?<=[.!?;])\s+|\n/).filter(s=>/\b(eligib\w*|only|restricted|residen\w*|students?|educators?|faculty|employees?|contractors?|citizens?|members?|scholarship|work email|academic users|countries|regions?|excluded|applicants?)\b/i.test(s)).map(clean).filter(Boolean).sort().join("|");
   };
-  const fingerprint=r=>{const o=r[7]||{};return JSON.stringify([r[3],o.opens||"",o.claimBy||"",o.examBy||"",o.discount??null,eligibility(r)])};
-  const relevant=r=>statuses.has(r[3])&&(!r[7]?.examBy||r[7].examBy>=day)&&(!r[7]?.opens||r[7].opens<=day)&&(!(r[3]==="Occasional free exam"||r[3]==="Conditional voucher")||!r[7]?.claimBy||r[7].claimBy>=day);
+  const fingerprint=r=>{const o=r[7]||{};return JSON.stringify([r[3],o.opens||"",o.claimBy||"",o.examBy||"",o.discount??null,eligibility(r),...(o.claimClosesAt?[o.claimClosesAt]:[])])};
+  const relevant=r=>statuses.has(r[3])&&(!r[7]?.examBy||r[7].examBy>=day)&&(!r[7]?.opens||r[7].opens<=day)&&(!(r[3]==="Occasional free exam"||r[3]==="Conditional voucher")||!r[7]?.claimBy||(r[7].claimClosesAt?Date.parse(now)<Date.parse(r[7].claimClosesAt):r[7].claimBy>=day));
   const newEligible=r=>relevant(r)&&r[3]!=="Existing vouchers only";
   const state=previous?JSON.parse(JSON.stringify(previous)):{version:1,serial:0,entries:{},events:[]};
   const records={};

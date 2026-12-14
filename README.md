@@ -4,7 +4,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 12, 2026, 22:43 UTC**
+**Last updated: December 14, 2026, 11:11 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)**
 
@@ -58,6 +58,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | MongoDB | [MongoDB certifications for educators](https://www.mongodb.com/academia) | Data & databases | Join MongoDB for Educators and complete the Developer or DBA learning path. |
 | GitHub | [GitHub Foundations](https://education.github.com/experiences/foundations_certificate/) | Software development | Verified students; vouchers subject to availability. |
 | UK Government Digital Service | [Get Tech Certified 2026](https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/) | AI & cloud | UK civil servants and eligible public-sector employees only; contractors excluded. Register with a work email. Claim available free exam vouchers by December 31, 2026; exam redemption deadlines vary by provider. Not every pathway awards a credential. |
+| Cisco | [12 Days of Learning – Cisco Associate exam voucher giveaway](https://learnwith.cisco.com/12-days-of-learning-giveaway.html) | Cybersecurity | Free entry; 12 randomly selected winners each receive one voucher covering the full exam fee for CCNA, CCNA Cybersecurity or CCNA Automation. Not a guaranteed voucher. Enter once by February 1, 2027, 11:59 p.m. Pacific Time (may close earlier under the rules); notification February 2; voucher valid through January 31, 2028. Open to eligible adults 18+; geographic, employer and government/Cisco-affiliation restrictions apply. Taxes or other expenses, if any, are not covered. See official rules. [Official rules](https://learnwith.cisco.com/rs/564-WHV-323/images/12-days-of-learning-terms-and-conditions.pdf?version=0). |
 
 ## Free microcredentials
 

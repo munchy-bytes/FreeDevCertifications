@@ -29,6 +29,7 @@ window.LIBRARY_MEDIA = {
     "SAP": "sap.com",
     "UK Government Digital Service": "gov.uk",
     "Cisco Networking Academy": "netacad.com",
+    "Cisco": "cisco.com",
     "The Linux Foundation": "linuxfoundation.org",
     "Celonis": "celonis.com",
     "Boomi": "boomi.com",

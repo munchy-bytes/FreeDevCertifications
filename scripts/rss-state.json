@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "serial": 8,
+  "serial": 9,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -332,6 +332,11 @@
       "fingerprint": "[\"Occasional free exam\",\"\",\"2026-12-31\",\"2026-12-31\",100,\"\"]",
       "relevant": true
     },
+    "Cisco|12 Days of Learning – Cisco Associate exam voucher giveaway": {
+      "active": true,
+      "fingerprint": "[\"Conditional voucher\",\"2026-12-01\",\"2027-02-01\",\"2028-01-31\",100,\"free entry age 18 one entry per person 12 randomly selected winners only geographic government cisco affiliation and employer restrictions subject to official rules\",\"2027-02-02T08:00:00Z\"]",
+      "relevant": true
+    },
     "IBM SkillsBuild|Cybersecurity Fundamentals": {
       "active": false,
       "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
@@ -364,6 +369,15 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:9",
+      "title": "New opportunity: 12 Days of Learning – Cisco Associate exam voucher giveaway (Cisco)",
+      "link": "https://learnwith.cisco.com/12-days-of-learning-giveaway.html",
+      "description": "Free entry; 12 randomly selected winners each receive one voucher covering the full exam fee for CCNA, CCNA Cybersecurity or CCNA Automation. Not a guaranteed voucher. Enter once by February 1, 2027, 11:59 p.m. Pacific Time (may close earlier under the rules); notification February 2; voucher valid through January 31, 2028. Open to eligible adults 18+; geographic, employer and government/Cisco-affiliation restrictions apply. Taxes or other expenses, if any, are not covered. See official rules. Credential type: Conditional voucher. Voucher discount: 100%. Claim deadline: 2027-02-01. Exam deadline: 2028-01-31. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "Cybersecurity",
+      "provider": "Cisco",
+      "date": "2026-12-14T11:11:02.599Z"
+    },
     {
       "id": "urn:freedevcertifications:event:8",
       "title": "New opportunity: AI Foundation Microcredential (AIFM™) (CertiProf)",

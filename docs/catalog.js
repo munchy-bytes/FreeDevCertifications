@@ -458,6 +458,24 @@ window.CATALOG = {
         "discount": 100,
         "terms": "https://certiprof.com/pages/ai-foundation-microcredential"
       }
+    ],
+    [
+      "Cisco",
+      "12 Days of Learning – Cisco Associate exam voucher giveaway",
+      "Cybersecurity",
+      "Conditional voucher",
+      "Free entry; 12 randomly selected winners each receive one voucher covering the full exam fee for CCNA, CCNA Cybersecurity or CCNA Automation. Not a guaranteed voucher. Enter once by February 1, 2027, 11:59 p.m. Pacific Time (may close earlier under the rules); notification February 2; voucher valid through January 31, 2028. Open to eligible adults 18+; geographic, employer and government/Cisco-affiliation restrictions apply. Taxes or other expenses, if any, are not covered. See official rules.",
+      "https://learnwith.cisco.com/12-days-of-learning-giveaway.html",
+      null,
+      {
+        "opens": "2026-12-01",
+        "claimBy": "2027-02-01",
+        "claimClosesAt": "2027-02-02T08:00:00Z",
+        "examBy": "2028-01-31",
+        "discount": 100,
+        "terms": "https://learnwith.cisco.com/rs/564-WHV-323/images/12-days-of-learning-terms-and-conditions.pdf?version=0",
+        "eligibility": "Free entry; age 18+; one entry per person; 12 randomly selected winners only; geographic, government, Cisco-affiliation and employer restrictions; subject to official rules"
+      }
     ]
   ],
   "archive": [
@@ -579,12 +597,13 @@ window.CATALOG = {
       "2026"
     ]
   ],
-  "updatedAt": "2026-12-12T22:43:52.592Z",
+  "updatedAt": "2026-12-14T11:11:02.599Z",
   "addedOn": {
     "UK Government Digital Service|Get Tech Certified 2026": "2026-12-12",
     "Boomi|Boomi Training & Certification": "2026-12-13",
     "SCRUMstudy|Scrum Fundamentals Certified (SFC™)": "2026-12-13",
     "Plesk|Plesk Obsidian Professional Certification": "2026-12-13",
-    "CertiProf|AI Foundation Microcredential (AIFM™)": "2026-12-13"
+    "CertiProf|AI Foundation Microcredential (AIFM™)": "2026-12-13",
+    "Cisco|12 Days of Learning – Cisco Associate exam voucher giveaway": "2026-12-14"
   }
 };

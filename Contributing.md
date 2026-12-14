@@ -12,7 +12,7 @@ Please note we have a code of conduct. Follow it in all your interactions with t
 
 FreeDevCertifications is a directory of free professional certifications and substantive professional credentials, not a general online-course directory. Apply this policy to all new entries, including automated maintenance.
 
-- Include professional certification exams and verified full exam vouchers, including limited-time and eligibility-based offers.
+- Include professional certification exams and verified full exam vouchers, including limited-time and eligibility-based offers. Official no-purchase-required exam voucher giveaways may be included as Conditional voucher only when the prize covers the full exam fee; clearly disclose random selection, prize count, eligibility and deadlines. Do not feature giveaways as guaranteed free exams.
 - Include course-based credentials only when the issuing provider explicitly presents the credential itself as a professional certificate or professional certification (for example, a Coursera Professional Certificate, ACM Certified Reviewer, or Elsevier Certified Peer Reviewer). The entire required credential pathway, including any assessment and issuance fee, must be available at no cost under the stated eligibility conditions.
 - Standalone professional skills assessments and provider-designated professional microcredentials may qualify; do not infer professional status simply because a course has a quiz, badge, or certificate.
 - Exclude ordinary online-course completion or participation certificates, free training or exam preparation alone, and courses with paid credential issuance. A reputable provider or an assessed course alone is not sufficient.
