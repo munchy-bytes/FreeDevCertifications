@@ -380,3 +380,18 @@ nav .memorial-nav{width:35px;height:35px;display:inline-grid;place-items:center;
 nav .memorial-nav[hidden]{display:none}
 
 .secondary-hero>div{min-width:0}.secondary-hero-stat{overflow-wrap:anywhere}
+
+/* Approved compact hero layout: preserve all three Discover cards and normalize desktop minimum heights. */
+@media(min-width:801px){
+  body[data-page="directory"] .hero-main{min-height:0;padding:30px 34px}
+  body[data-page="directory"] .hero h1{font-size:clamp(2rem,4vw,3.8rem);line-height:1.06;letter-spacing:-.055em;margin:8px 0 14px}
+  body[data-page="directory"] .hero-main p:not(.eyebrow){max-width:620px;font-size:15px;margin:0 0 18px}
+  body[data-page="directory"] .hero-actions{gap:14px}
+  body[data-page="directory"] .bento-community-stack .bento-stat{padding:16px 20px}
+  body[data-page="directory"] .bento-community-stack .hero-count{font-size:4rem;letter-spacing:-.06em}
+  body[data-page="directory"] .bento-community-stack .hero-count-label{margin:3px 0 8px;font-size:1rem}
+  body[data-page="directory"] .bento-community-stack .bento-note{margin-top:7px;max-width:none}
+  body[data-page="directory"] .bento-write{padding:12px 16px}
+  body[data-page="directory"] .bento-community-stack{grid-template-rows:minmax(0,1fr) auto}
+  body[data-page="directory"] .hero-main,body[data-page="directory"] .bento-community-stack,.secondary-hero{min-height:var(--hero-height,340px)}
+}
