@@ -361,3 +361,16 @@ nav .memorial-nav:hover{box-shadow:inset 0 0 0 1px var(--accent)}
 
 /* All three toolbar fields occupy their full grid track and align at the same height. */
 .controls>div{min-width:0}.controls input,.controls select,.controls .view-switch{height:42px;min-height:42px}.view-field .view-switch button{height:100%}
+
+/* One unified community footer panel, with a balanced metadata row above public metrics. */
+.footer-community{display:flex;flex-direction:column;gap:10px}
+.footer-community .foot{gap:8px 18px}
+.footer-community .foot>span{min-width:0}
+.footer-community .footer-meta{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px 18px;margin:0;padding:8px 0 0;border:0;font-size:.76rem}
+.footer-community .footer-updated{margin-right:auto;min-width:0;line-height:1.45}
+.footer-community .footer-updated svg,.footer-community .rss-link svg,.footer-community .analytics-settings svg{width:16px;height:16px;color:var(--accent);flex:none}
+.footer-community .footer-rss-group,.footer-community .footer-email-group{margin:0;gap:0}
+.footer-community .rss-link,.footer-community .analytics-settings{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:600;line-height:1.45;text-decoration:none;padding:3px 0;white-space:nowrap;color:var(--muted)}
+.footer-community .rss-link:hover,.footer-community .analytics-settings:hover{color:var(--accent);text-decoration:underline}
+@media(max-width:800px){.footer-community .footer-meta{justify-content:flex-start;gap:7px 14px}.footer-community .footer-updated{flex:1 0 100%;margin:0}}
+@media(max-width:420px){.footer-community .footer-meta{gap:7px 10px}.footer-community .rss-link,.footer-community .analytics-settings{font-size:.72rem}}

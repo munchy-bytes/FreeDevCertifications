@@ -179,7 +179,7 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   const copy=document.createElement("div");
   copy.className="analytics-consent-copy";
   const description=document.createElement("span");
-  description.textContent="Allow Google Analytics cookies to help us improve this site?";
+  description.textContent="Allow optional Google Analytics cookies to measure visits and catalog interactions? Public statistics remain visible if you decline; your own visit will not be included in GA4.";
   const info=document.createElement("a");
   info.href="https://policies.google.com/technologies/partner-sites";
   info.target="_blank";info.rel="noopener noreferrer";
@@ -193,12 +193,11 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   const settings=button("Privacy settings","analytics-settings");
   settings.setAttribute("aria-expanded","false");
   settings.setAttribute("aria-controls",panel.id);
-  const separator=document.createElement("span");
-  separator.textContent="·";
-  separator.setAttribute("aria-hidden","true");
-  separator.style.cssText="margin-inline:9px;align-self:center;color:var(--muted);font-size:.8rem;line-height:1";
   const rssGroup=footer.querySelector(".footer-rss-group");
-  footer.insertBefore(separator,rssGroup);footer.insertBefore(settings,rssGroup);
+  const privacyIcon=document.createElementNS("http://www.w3.org/2000/svg","svg");
+  for(const [k,v] of Object.entries({viewBox:"0 0 24 24",width:"16",height:"16",fill:"none",stroke:"currentColor","stroke-width":"1.7","stroke-linecap":"round","stroke-linejoin":"round","aria-hidden":"true"}))privacyIcon.setAttribute(k,v);
+  const shield=document.createElementNS("http://www.w3.org/2000/svg","path");shield.setAttribute("d","M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z");privacyIcon.append(shield);settings.prepend(privacyIcon);
+  footer.insertBefore(settings,rssGroup);
   function show(open){panel.hidden=!open;settings.setAttribute("aria-expanded",String(open));document.body.classList.toggle("analytics-consent-open",open)}
   function persist(value){choice=value;try{localStorage.setItem(key,value)}catch(e){}}
   function start(){

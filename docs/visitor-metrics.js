@@ -1,4 +1,4 @@
-// Public aggregate display is enabled; no personal visitor data is published.
+// Public aggregate display is enabled independently of local analytics consent; no personal visitor data is published.
 // This is a public, read-only aggregate endpoint, not an API credential.
 const SHOW_VISITOR_METRICS = true;
 (function(){
@@ -29,8 +29,8 @@ const SHOW_VISITOR_METRICS = true;
     }
     for(const key of keys)section.querySelector('[data-metric="'+key+'"]').textContent=data[key].toLocaleString("en-US");
     const stamp=new Date(data.updated_at).toISOString().slice(0,16).replace("T"," ");
-    status.textContent="Google Analytics · Since 12 Dec 2026 · Updated "+stamp+" UTC";
-    status.title="Recorded GA4 users and page views through yesterday. Unknown countries excluded. Consent choices and blockers may reduce recorded totals.";
+    status.textContent="Google Analytics · Recorded (consenting) traffic · Since 12 Dec 2026 · Updated "+stamp+" UTC";
+    status.title="Recorded GA4 users and page views through yesterday, not a count of all visits. Unknown countries excluded. Public totals are visible regardless of local consent; visits without analytics consent and blocked tracking are not included.";
     section.hidden=false;
   }
   const controller=new AbortController();
