@@ -36,6 +36,20 @@ try{
  await p.goto(origin+"/discounts.html");
  await p.locator("#result-count").waitFor();
  assert.equal(await p.locator("#cards .discount-card").count(),active.length);
+ assert.equal(await p.locator("#cards .discount-disclosure[open]").count(),0);
+ if(active.length){
+   const card=p.locator("#cards .discount-card").first(),id=await card.getAttribute("data-offer-id"),offer=active.find(o=>o.id===id),details=card.locator(".discount-disclosure");
+   assert.equal(await card.locator(".discount-cost").isVisible(),true);
+   assert.equal(await card.locator(".discount-details").isVisible(),false);
+   await details.locator("summary").click();
+   assert.equal(await details.evaluate(x=>x.open),true);
+   assert.equal(await details.locator("dt").allTextContents().then(x=>x.join("|")),"Eligibility|How to claim / redeem");
+   assert.equal(await details.locator("dd").allTextContents().then(x=>x.join("|")),offer.eligibility+"|"+offer.redeem);
+   assert.equal(await p.locator("#cards .discount-disclosure[open]").count(),1);
+   await details.locator("summary").press("Enter");
+   assert.equal(await details.evaluate(x=>x.open),false);
+ }
+
  assert.equal(await p.locator('nav a[aria-current="page"]').innerText(),"Discounts");
  assert.equal(await p.locator("#memorial-tribute").count(),1);assert.equal(await p.locator("#memorial-tribute").evaluate(x=>x.open),false);
  assert.equal(await p.locator("nav .subscribe-nav").getAttribute("href"),"index.html#email-updates");
@@ -54,6 +68,7 @@ try{
  assert.equal(await p.locator("#cards .discount-card").count(),active.filter(o=>deadline(o)&&diff(deadline(o))>=-30).length);
  await p.click("#reset");
  await p.selectOption("#view","list");assert.equal(await p.locator("#cards").evaluate(x=>x.classList.contains("list-view")),true);
+ if(active.length){const details=p.locator("#cards .discount-disclosure").first();await details.locator("summary").click();assert.equal(await details.evaluate(x=>x.open),true);await details.locator("summary").click();assert.equal(await details.evaluate(x=>x.open),false);}
  await p.reload();assert.equal(await p.locator("#view").inputValue(),"list");assert.equal(await p.locator("#cards").evaluate(x=>x.classList.contains("list-view")),true);
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2),false,"List overflow");
  await p.selectOption("#view","grid");assert.equal(await p.locator("#cards").evaluate(x=>x.classList.contains("list-view")),false);
