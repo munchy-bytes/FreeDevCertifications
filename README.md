@@ -6,7 +6,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last updated: December 14, 2026, 11:11 UTC**
 
-**[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)** · **[Email updates via follow.it](https://follow.it/freedevcertifications-munchy-bytes?leanpub)**
+**[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Certification discounts](https://munchy-bytes.github.io/FreeDevCertifications/discounts.html)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)** · **[Email updates via follow.it](https://follow.it/freedevcertifications-munchy-bytes?leanpub)**
 
 > [!NOTE]
 > **AI-assisted content:** This directory is updated with the assistance of AI. Not every entry or update is independently reviewed by a human. Information may be inaccurate, incomplete or outdated. Always verify certification availability, fees, eligibility and deadlines on the official provider's website before registering.
@@ -194,3 +194,10 @@ Both pages display the repository's GitHub star count in the existing corner rib
 ### Email subscriptions
 
 The main directory includes a compact email form that posts directly to the configured follow.it subscription endpoint in a new tab. Visitors can also use the [hosted follow options](https://follow.it/freedevcertifications-munchy-bytes?leanpub). Email addresses are submitted to follow.it only when visitors explicitly subscribe; the site does not store subscriber addresses or load follow.it scripts or images. Delivery and subscription management are handled by follow.it using the existing RSS feed. Keep the form endpoint and links intact during maintenance; no changes to RSS generation or the catalog are required.
+
+
+### Certification discounts (separate catalog)
+
+Partial exam vouchers and academic pricing are maintained in `docs/discounts.js`, not `docs/catalog.js`, free counts or the free RSS feed. Each record requires an official source, verification date, remaining cost (or explicit variable pricing), eligibility and redemption instructions. Expired offers remain in the discount history. See [discount policy](Contributing.md#certification-discount-policy).
+
+Discount notification policy: the existing RSS feed and follow.it subscription remain free-opportunity-only. Discount alerts are not mixed into that feed. The discount page clearly distinguishes new qualification routes from closed events with still-redeemable vouchers. When a provider does not publish a universal expiry, leave `examBy` absent and check the issued voucher; review these entries in subsequent daily runs. Do not invent expiry dates. Retain confirmed expired rows and set `status: "Expired"` when expiry is confirmed without a fixed date.
