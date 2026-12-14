@@ -395,3 +395,44 @@ nav .memorial-nav[hidden]{display:none}
   body[data-page="directory"] .bento-community-stack{grid-template-rows:minmax(0,1fr) auto}
   body[data-page="directory"] .hero-main,body[data-page="directory"] .bento-community-stack,.secondary-hero{min-height:var(--hero-height,340px)}
 }
+
+/* Community support: a quiet sidebar card and footer button share one native dialog. */
+.support-sidebar{margin:15px 0 0;padding:12px 10px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.support-sidebar-heading{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:.84rem;line-height:1.3}
+.support-icon{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:9px;background:var(--soft);color:var(--accent)}
+.support-sidebar p{font-size:.74rem;color:var(--muted);margin:8px 0 10px;line-height:1.45}
+.support-summary{display:grid;gap:7px;margin-bottom:12px}
+.support-summary span{display:flex;gap:7px;align-items:center;color:var(--muted);font-size:.73rem;line-height:1.3}
+.support-summary svg{width:15px;height:15px;flex:none;color:var(--accent)}
+.support-summary span:first-child svg,.support-star svg{color:#a86a12}
+:root[data-theme=dark] .support-summary span:first-child svg,:root[data-theme=dark] .support-star svg{color:#ffcb70}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .support-summary span:first-child svg,:root:not([data-theme=light]) .support-star svg{color:#ffcb70}}
+.support-sidebar-button,.support-footer-button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:var(--accent);font-size:.76rem;font-weight:700;line-height:1.35}
+.support-sidebar-button{width:100%;justify-content:space-between;text-align:left}
+.support-footer-actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px 14px}
+.support-footer-button svg{width:17px;height:17px;flex:none}
+.support-sidebar-button:hover,.support-footer-button:hover,.support-action:hover{border-color:var(--accent)}
+.support-dialog:not([open]){display:none}
+.support-dialog{width:min(530px,calc(100% - 28px));max-width:none;max-height:calc(100vh - 28px);max-height:calc(100dvh - 28px);margin:auto;padding:0;border:1px solid var(--line);border-radius:20px;background:var(--panel);color:var(--ink);overflow:auto;box-shadow:0 20px 70px #0005}
+.support-dialog::backdrop{background:#0009}
+.support-dialog-inner{padding:14px 24px 20px}
+.support-dialog-top{display:flex;justify-content:flex-end}
+.support-close{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--line);border-radius:9px;background:var(--panel);font-size:1.5rem;line-height:1}
+.support-dialog-heading{background:transparent;border:0;text-align:center;margin:0 0 18px}
+.support-dialog-icon{width:50px;height:50px;margin:0 auto 10px;border-radius:13px}
+.support-dialog-icon svg{width:28px;height:28px}
+.support-dialog-heading h2{font-size:clamp(1.25rem,4vw,1.6rem);line-height:1.2;letter-spacing:-.035em;margin:0 0 7px}
+.support-dialog-heading p{font-size:.85rem;color:var(--muted);margin:0}
+.support-actions{display:grid;gap:8px}
+.support-action{display:flex;align-items:center;gap:11px;text-align:left;width:100%;min-width:0;padding:11px;border:1px solid var(--line);border-radius:11px;background:var(--bg);color:var(--ink);text-decoration:none}
+.support-action-copy{flex:1;min-width:0;display:grid;gap:3px}
+.support-action-copy strong{font-size:.86rem;line-height:1.3}
+.support-action-copy small{font-size:.73rem;color:var(--muted);line-height:1.4}
+.support-arrow{flex:none;width:16px;height:16px;color:var(--accent)}
+.support-copy-fallback[hidden]{display:none}
+.support-copy-fallback{display:grid;gap:5px;margin-top:10px;font-size:.75rem;color:var(--muted)}
+.support-copy-fallback input{width:100%;font-size:.77rem}
+.support-copy-status{margin:8px 0 0;text-align:center;color:var(--accent);font-size:.75rem}
+.support-copy-status:empty{display:none}
+.support-thanks{text-align:center;color:var(--muted);font-size:.75rem;margin:14px 0 0}
+@media(max-width:460px){.support-dialog-inner{padding:10px 14px 16px}.support-action{padding:9px;gap:8px}.support-sidebar-button,.support-footer-button{min-height:40px}}
