@@ -3,10 +3,150 @@
   <channel>
     <title>FreeDevCertifications | Munchy Bytes</title>
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
-    <description>New and meaningfully updated free certifications, vouchers and assessed credentials. AI-assisted catalog: verify terms with the provider.</description>
+    <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:41:14 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:44:39 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: CISA, CISM, CGEIT and CRISC member exam pricing (ISACA)</title>
+      <link>https://support.isaca.org/s/article/What-are-all-of-the-possible-costs-associated-with-becoming-CISA-CISM-CGEIT-CRISC-certified-1597877239642</link>
+      <description>Discounted certification — not free. $185 exam savings. Remaining cost: US$575 member vs US$760 non-member exam; application US$50, membership dues and maintenance fees separate. Eligibility: ISACA members; individual certification experience and application requirements still apply. How to claim / redeem: Register at the member price while membership is active. Compare all costs, including dues and required maintenance, before enrolling. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>MIS &amp; IT management</category>
+      <category>ISACA</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:25</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Year-end certification exam promotion (IIBA)</title>
+      <link>https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/</link>
+      <description>Discounted certification — not free. 20% off. Remaining cost: 80% of eligible exam price; application fees not discounted. Eligibility: Individual members and non-members buying eligible exams (ECBA, CCBA, CBAP, AAC, CBDA, CCA, CPOA), qualifying packages or rewrites; excludes application fees and bulk purchases. How to claim / redeem: Automatic checkout discount, no code required. Purchase by December 31, 2026, 11:59 PM Eastern Time; schedule according to purchased exam eligibility window. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>MIS &amp; IT management</category>
+      <category>IIBA</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:24</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: PMI certification member pricing (PMI)</title>
+      <link>https://www.pmi.org/shop/us/p-/membership/pmi-membership/101010-101662</link>
+      <description>Discounted certification — not free. Member pricing. Remaining cost: Varies by exam and location; membership dues are separate. Eligibility: PMI members meeting the selected credential prerequisites (e.g. PMP, CAPM or PMI-ACP). How to claim / redeem: Sign in with active membership and compare member versus non-member exam pricing at checkout; PMI advertises up to 30% on eligible certification, renewal and eLearning benefits. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Project management &amp; agile</category>
+      <category>PMI</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:23</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: SAP TechEd 2026 certification promotion (SAP)</title>
+      <link>https://learning.sap.com/teched?url_id=text-sapcommunity-prdteng-TechEd-LSC</link>
+      <description>Discounted certification — not free. 25% off. Remaining cost: 75% of price of eligible two-attempt certification booking. Eligibility: SAP TechEd or Tour stop registrants/attendees; qualifying registration required. How to claim / redeem: Use the official attendee benefit to purchase a two-attempt certification booking by December 31, 2026. Exam redemption follows purchase terms. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Enterprise software</category>
+      <category>SAP</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:22</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Kubestronaut certification coupons (CNCF)</title>
+      <link>https://www.cncf.io/training/kubestronaut/</link>
+      <description>Discounted certification — not free. 50% off. Remaining cost: 50% of eligible exam fee; prior certifications required. Eligibility: Approved Kubestronauts with the required Kubernetes certifications; five coupons each year for themselves or to share. How to claim / redeem: Apply program coupons to individual CNCF exams, not training or multi-exam bundles. Check coupon expiry. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>CNCF</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:21</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: University Alliance student certification discount (Databricks)</title>
+      <link>https://www.databricks.com/university</link>
+      <description>Discounted certification — not free. 25% off. Remaining cost: 75% of standard exam fee. Eligibility: University Alliance students who successfully complete a Databricks course. How to claim / redeem: Join the University Alliance Student program through the official page and follow its instructions for eligible certification discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Data &amp; databases</category>
+      <category>Databricks</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:20</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: SnowPro regional exam discount (Snowflake)</title>
+      <link>https://learn.snowflake.com/en/certifications/</link>
+      <description>Discounted certification — not free. 20% off. Remaining cost: 80% of standard fee, plus applicable taxes. Eligibility: Exam delivered in India; no worldwide offer is implied. How to claim / redeem: Schedule through the Snowflake Certification Portal and verify regional pricing at checkout. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Data &amp; databases</category>
+      <category>Snowflake</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:19</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Tux Rewards certification coupon (Linux Foundation)</title>
+      <link>https://training.linuxfoundation.org/tux-rewards/</link>
+      <description>Discounted certification — not free. 50% off. Remaining cost: 50% of eligible exam fee; prior $500 qualifying spend required. Eligibility: Accumulate 500 points through qualifying purchases ($1 per point, maximum 500 points per day); excludes FinOps Certified Practitioner and THRIVE subscriptions/bundles. How to claim / redeem: Generate the coupon in LF Profile &gt; Purchases &gt; Coupons; use within one year of last eligible purchase. Annual purchase required to retain membership. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>Linux Foundation</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:18</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: 2026 Silver member education benefit (Linux Foundation)</title>
+      <link>https://training.linuxfoundation.org/about/member-benefits/</link>
+      <description>Discounted certification — not free. 50% off. Remaining cost: 50% of eligible exam price; organization membership costs separate. Eligibility: Employees of a qualifying 2026 Linux Foundation Silver member organization; ten coupons allocated per member organization. How to claim / redeem: Contact the organization’s designated membership representative for a coupon; apply to an eligible certification. Review renewed member terms in 2027. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>Linux Foundation</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:17</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Networking Academy certification discounts (Cisco)</title>
+      <link>https://www.netacad.com/resources/program-info/certification-discount-information</link>
+      <description>Discounted certification — not free. Eligible exam discount. Remaining cost: Varies by eligible exam and location. Eligibility: Qualifying Networking Academy learners who meet course and assessment requirements; not automatically available to all self-paced learners. How to claim / redeem: Check certification discount eligibility in your NetAcad profile and ask your academy about the qualifying course, amount and expiry. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Networking</category>
+      <category>Cisco</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:16</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Career Launchpad certification pathways (Google Cloud)</title>
+      <link>https://cloud.google.com/edu/faculty/career-launchpad</link>
+      <description>Discounted certification — not free. 50% off. Remaining cost: 50% of standard exam fee. Eligibility: Learners at participating education or eligible workforce organizations must complete the designated pathway. How to claim / redeem: Associate Cloud Engineer, Cloud Digital Leader, Generative AI Leader or Associate Data Practitioner (also requires introductory data engineering course). Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; AI</category>
+      <category>Google Cloud</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:15</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Microsoft Certification academic pricing (Microsoft)</title>
+      <link>https://learn.microsoft.com/en-us/credentials/certifications/student-discounts</link>
+      <description>Discounted certification — not free. Academic price. Remaining cost: Varies by exam and country. Eligibility: Verified students in eligible countries; India and China excluded from the general academic pricing policy. How to claim / redeem: Verify academic status before paying; check final pricing during registration. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; AI</category>
+      <category>Microsoft</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:14</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: AWS Certified exam benefit (AWS)</title>
+      <link>https://aws.amazon.com/certification/benefits/</link>
+      <description>Discounted certification — not free. 50% off. Remaining cost: 50% of standard exam fee. Eligibility: Earn an AWS Certification first. How to claim / redeem: Find the voucher in your certification account; apply to an eligible future exam or recertification. Check your voucher expiry. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; AI</category>
+      <category>AWS</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:13</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Associate-level certification voucher (Juniper Networks)</title>
+      <link>https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12612</link>
+      <description>Discounted certification — not free. 75% off. Remaining cost: 25% of standard exam fee. Eligibility: Score at least 70% on the voucher assessment for an eligible associate exam after preparation. How to claim / redeem: Complete the voucher assessment and check the validity period in the issued voucher and learning portal before booking. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Networking</category>
+      <category>Juniper Networks</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:12</guid>
+      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
+    </item>
     <item>
       <title>New opportunity: SAP Learning Hub, student edition (SAP)</title>
       <link>https://learning.sap.com/free-student-edition</link>

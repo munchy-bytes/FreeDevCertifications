@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "serial": 11,
+  "version": 2,
+  "serial": 25,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -380,6 +380,146 @@
   },
   "events": [
     {
+      "id": "urn:freedevcertifications:event:25",
+      "title": "[Discount] Discount available: CISA, CISM, CGEIT and CRISC member exam pricing (ISACA)",
+      "link": "https://support.isaca.org/s/article/What-are-all-of-the-possible-costs-associated-with-becoming-CISA-CISM-CGEIT-CRISC-certified-1597877239642",
+      "description": "Discounted certification — not free. $185 exam savings. Remaining cost: US$575 member vs US$760 non-member exam; application US$50, membership dues and maintenance fees separate. Eligibility: ISACA members; individual certification experience and application requirements still apply. How to claim / redeem: Register at the member price while membership is active. Compare all costs, including dues and required maintenance, before enrolling. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "MIS & IT management",
+      "provider": "ISACA",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:24",
+      "title": "[Discount] Discount available: Year-end certification exam promotion (IIBA)",
+      "link": "https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/",
+      "description": "Discounted certification — not free. 20% off. Remaining cost: 80% of eligible exam price; application fees not discounted. Eligibility: Individual members and non-members buying eligible exams (ECBA, CCBA, CBAP, AAC, CBDA, CCA, CPOA), qualifying packages or rewrites; excludes application fees and bulk purchases. How to claim / redeem: Automatic checkout discount, no code required. Purchase by December 31, 2026, 11:59 PM Eastern Time; schedule according to purchased exam eligibility window. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "MIS & IT management",
+      "provider": "IIBA",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:23",
+      "title": "[Discount] Discount available: PMI certification member pricing (PMI)",
+      "link": "https://www.pmi.org/shop/us/p-/membership/pmi-membership/101010-101662",
+      "description": "Discounted certification — not free. Member pricing. Remaining cost: Varies by exam and location; membership dues are separate. Eligibility: PMI members meeting the selected credential prerequisites (e.g. PMP, CAPM or PMI-ACP). How to claim / redeem: Sign in with active membership and compare member versus non-member exam pricing at checkout; PMI advertises up to 30% on eligible certification, renewal and eLearning benefits. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Project management & agile",
+      "provider": "PMI",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:22",
+      "title": "[Discount] Discount available: SAP TechEd 2026 certification promotion (SAP)",
+      "link": "https://learning.sap.com/teched?url_id=text-sapcommunity-prdteng-TechEd-LSC",
+      "description": "Discounted certification — not free. 25% off. Remaining cost: 75% of price of eligible two-attempt certification booking. Eligibility: SAP TechEd or Tour stop registrants/attendees; qualifying registration required. How to claim / redeem: Use the official attendee benefit to purchase a two-attempt certification booking by December 31, 2026. Exam redemption follows purchase terms. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Enterprise software",
+      "provider": "SAP",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:21",
+      "title": "[Discount] Discount available: Kubestronaut certification coupons (CNCF)",
+      "link": "https://www.cncf.io/training/kubestronaut/",
+      "description": "Discounted certification — not free. 50% off. Remaining cost: 50% of eligible exam fee; prior certifications required. Eligibility: Approved Kubestronauts with the required Kubernetes certifications; five coupons each year for themselves or to share. How to claim / redeem: Apply program coupons to individual CNCF exams, not training or multi-exam bundles. Check coupon expiry. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "CNCF",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:20",
+      "title": "[Discount] Discount available: University Alliance student certification discount (Databricks)",
+      "link": "https://www.databricks.com/university",
+      "description": "Discounted certification — not free. 25% off. Remaining cost: 75% of standard exam fee. Eligibility: University Alliance students who successfully complete a Databricks course. How to claim / redeem: Join the University Alliance Student program through the official page and follow its instructions for eligible certification discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Data & databases",
+      "provider": "Databricks",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:19",
+      "title": "[Discount] Discount available: SnowPro regional exam discount (Snowflake)",
+      "link": "https://learn.snowflake.com/en/certifications/",
+      "description": "Discounted certification — not free. 20% off. Remaining cost: 80% of standard fee, plus applicable taxes. Eligibility: Exam delivered in India; no worldwide offer is implied. How to claim / redeem: Schedule through the Snowflake Certification Portal and verify regional pricing at checkout. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Data & databases",
+      "provider": "Snowflake",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:18",
+      "title": "[Discount] Discount available: Tux Rewards certification coupon (Linux Foundation)",
+      "link": "https://training.linuxfoundation.org/tux-rewards/",
+      "description": "Discounted certification — not free. 50% off. Remaining cost: 50% of eligible exam fee; prior $500 qualifying spend required. Eligibility: Accumulate 500 points through qualifying purchases ($1 per point, maximum 500 points per day); excludes FinOps Certified Practitioner and THRIVE subscriptions/bundles. How to claim / redeem: Generate the coupon in LF Profile > Purchases > Coupons; use within one year of last eligible purchase. Annual purchase required to retain membership. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "Linux Foundation",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:17",
+      "title": "[Discount] Discount available: 2026 Silver member education benefit (Linux Foundation)",
+      "link": "https://training.linuxfoundation.org/about/member-benefits/",
+      "description": "Discounted certification — not free. 50% off. Remaining cost: 50% of eligible exam price; organization membership costs separate. Eligibility: Employees of a qualifying 2026 Linux Foundation Silver member organization; ten coupons allocated per member organization. How to claim / redeem: Contact the organization’s designated membership representative for a coupon; apply to an eligible certification. Review renewed member terms in 2027. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "Linux Foundation",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:16",
+      "title": "[Discount] Discount available: Networking Academy certification discounts (Cisco)",
+      "link": "https://www.netacad.com/resources/program-info/certification-discount-information",
+      "description": "Discounted certification — not free. Eligible exam discount. Remaining cost: Varies by eligible exam and location. Eligibility: Qualifying Networking Academy learners who meet course and assessment requirements; not automatically available to all self-paced learners. How to claim / redeem: Check certification discount eligibility in your NetAcad profile and ask your academy about the qualifying course, amount and expiry. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Networking",
+      "provider": "Cisco",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:15",
+      "title": "[Discount] Discount available: Career Launchpad certification pathways (Google Cloud)",
+      "link": "https://cloud.google.com/edu/faculty/career-launchpad",
+      "description": "Discounted certification — not free. 50% off. Remaining cost: 50% of standard exam fee. Eligibility: Learners at participating education or eligible workforce organizations must complete the designated pathway. How to claim / redeem: Associate Cloud Engineer, Cloud Digital Leader, Generative AI Leader or Associate Data Practitioner (also requires introductory data engineering course). Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & AI",
+      "provider": "Google Cloud",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:14",
+      "title": "[Discount] Discount available: Microsoft Certification academic pricing (Microsoft)",
+      "link": "https://learn.microsoft.com/en-us/credentials/certifications/student-discounts",
+      "description": "Discounted certification — not free. Academic price. Remaining cost: Varies by exam and country. Eligibility: Verified students in eligible countries; India and China excluded from the general academic pricing policy. How to claim / redeem: Verify academic status before paying; check final pricing during registration. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & AI",
+      "provider": "Microsoft",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:13",
+      "title": "[Discount] Discount available: AWS Certified exam benefit (AWS)",
+      "link": "https://aws.amazon.com/certification/benefits/",
+      "description": "Discounted certification — not free. 50% off. Remaining cost: 50% of standard exam fee. Eligibility: Earn an AWS Certification first. How to claim / redeem: Find the voucher in your certification account; apply to an eligible future exam or recertification. Check your voucher expiry. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & AI",
+      "provider": "AWS",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:12",
+      "title": "[Discount] Discount available: Associate-level certification voucher (Juniper Networks)",
+      "link": "https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12612",
+      "description": "Discounted certification — not free. 75% off. Remaining cost: 25% of standard exam fee. Eligibility: Score at least 70% on the voucher assessment for an eligible associate exam after preparation. How to claim / redeem: Complete the voucher assessment and check the validity period in the issued voucher and learning portal before booking. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Networking",
+      "provider": "Juniper Networks",
+      "date": "2026-12-14T15:44:39.919Z",
+      "opportunityType": "Discount"
+    },
+    {
       "id": "urn:freedevcertifications:event:11",
       "title": "New opportunity: SAP Learning Hub, student edition (SAP)",
       "link": "https://learning.sap.com/free-student-edition",
@@ -451,5 +591,87 @@
       "provider": "UK Government Digital Service",
       "date": "2026-12-12T14:31:16Z"
     }
-  ]
+  ],
+  "discountEntries": {
+    "juniper": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Earned voucher\",75,\"75 off\",\"25 of standard exam fee\",\"score at least 70 on the voucher assessment for an eligible associate exam after preparation\",\"complete the voucher assessment and check the validity period in the issued voucher and learning portal before booking\",\"\",\"\",\"\",\"\"]"
+    },
+    "aws-certified": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Existing credential\",50,\"50 off\",\"50 of standard exam fee\",\"earn an aws certification first\",\"find the voucher in your certification account apply to an eligible future exam or recertification check your voucher expiry\",\"\",\"\",\"\",\"\"]"
+    },
+    "microsoft-academic": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Academic pricing\",null,\"academic price\",\"varies by exam and country\",\"verified students in eligible countries india and china excluded from the general academic pricing policy\",\"verify academic status before paying check final pricing during registration\",\"\",\"\",\"\",\"\"]"
+    },
+    "google-launchpad": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Institutional program\",50,\"50 off\",\"50 of standard exam fee\",\"learners at participating education or eligible workforce organizations must complete the designated pathway\",\"associate cloud engineer cloud digital leader generative ai leader or associate data practitioner also requires introductory data engineering course\",\"\",\"\",\"\",\"\"]"
+    },
+    "aws-reinvent": {
+      "active": true,
+      "relevant": false,
+      "fingerprint": "[\"Existing vouchers only\",50,\"50 off\",\"50 of standard exam fee event costs excluded\",\"eligible in person registrants only event ended december 4 virtual registrants excluded\",\"access the attendee portal book testing before january 31 2027 as stated in the faq voucher expires january 31 confirm cutoff\",\"\",\"\",\"2027-01-31\",\"\"]"
+    },
+    "cisco-netacad": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Academic pricing\",null,\"eligible exam discount\",\"varies by eligible exam and location\",\"qualifying networking academy learners who meet course and assessment requirements not automatically available to all self paced learners\",\"check certification discount eligibility in your netacad profile and ask your academy about the qualifying course amount and expiry\",\"\",\"\",\"\",\"\"]"
+    },
+    "lf-silver": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Institutional program\",50,\"50 off\",\"50 of eligible exam price organization membership costs separate\",\"employees of a qualifying 2026 linux foundation silver member organization ten coupons allocated per member organization\",\"contact the organization s designated membership representative for a coupon apply to an eligible certification review renewed member terms in 2027\",\"\",\"\",\"\",\"\"]"
+    },
+    "lf-tux": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Loyalty benefit\",50,\"50 off\",\"50 of eligible exam fee prior 500 qualifying spend required\",\"accumulate 500 points through qualifying purchases 1 per point maximum 500 points per day excludes finops certified practitioner and thrive subscriptions bundles\",\"generate the coupon in lf profile purchases coupons use within one year of last eligible purchase annual purchase required to retain membership\",\"\",\"\",\"\",\"\"]"
+    },
+    "snowflake-india": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Regional pricing\",20,\"20 off\",\"80 of standard fee plus applicable taxes\",\"exam delivered in india no worldwide offer is implied\",\"schedule through the snowflake certification portal and verify regional pricing at checkout\",\"\",\"\",\"\",\"\"]"
+    },
+    "databricks-university": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Academic pricing\",25,\"25 off\",\"75 of standard exam fee\",\"university alliance students who successfully complete a databricks course\",\"join the university alliance student program through the official page and follow its instructions for eligible certification discounts\",\"\",\"\",\"\",\"\"]"
+    },
+    "databricks-festival-nov2026": {
+      "active": true,
+      "relevant": false,
+      "fingerprint": "[\"Existing vouchers only\",50,\"50 off\",\"50 of standard certification fee\",\"completed every module of at least one listed pathway from november 10 to december 8 2026 the event is closed new learners cannot qualify\",\"official distribution scheduled december 14 redeem with your customer academy email in webassessor check your issued voucher for its actual expiration date a universal exam deadline was not confirmed\",\"\",\"2026-12-08\",\"\",\"\"]"
+    },
+    "cncf-kubestronaut": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Existing credential\",50,\"50 off\",\"50 of eligible exam fee prior certifications required\",\"approved kubestronauts with the required kubernetes certifications five coupons each year for themselves or to share\",\"apply program coupons to individual cncf exams not training or multi exam bundles check coupon expiry\",\"\",\"\",\"\",\"\"]"
+    },
+    "sap-teched-2026": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Event benefit\",25,\"25 off\",\"75 of price of eligible two attempt certification booking\",\"sap teched or tour stop registrants attendees qualifying registration required\",\"use the official attendee benefit to purchase a two attempt certification booking by december 31 2026 exam redemption follows purchase terms\",\"\",\"2026-12-31\",\"\",\"\"]"
+    },
+    "pmi-member-pricing": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Membership benefit\",null,\"member pricing\",\"varies by exam and location membership dues are separate\",\"pmi members meeting the selected credential prerequisites e g pmp capm or pmi acp\",\"sign in with active membership and compare member versus non member exam pricing at checkout pmi advertises up to 30 on eligible certification renewal and elearning benefits\",\"\",\"\",\"\",\"\"]"
+    },
+    "iiba-year-end-2026": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Limited-time promotion\",20,\"20 off\",\"80 of eligible exam price application fees not discounted\",\"individual members and non members buying eligible exams ecba ccba cbap aac cbda cca cpoa qualifying packages or rewrites excludes application fees and bulk purchases\",\"automatic checkout discount no code required purchase by december 31 2026 11 59 pm eastern time schedule according to purchased exam eligibility window\",\"2026-10-29\",\"2026-12-31\",\"\",\"\"]"
+    },
+    "isaca-member-exams": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Membership benefit\",null,\"185 exam savings\",\"us 575 member vs us 760 non member exam application us 50 membership dues and maintenance fees separate\",\"isaca members individual certification experience and application requirements still apply\",\"register at the member price while membership is active compare all costs including dues and required maintenance before enrolling\",\"\",\"\",\"\",\"\"]"
+    }
+  }
 }

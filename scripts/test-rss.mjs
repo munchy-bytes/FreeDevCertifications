@@ -1,0 +1,18 @@
+import {readFileSync} from "node:fs";
+const source=readFileSync(new URL("./generate-rss.mjs",import.meta.url),"utf8");
+const fn=source.slice(source.indexOf("function updateFeed("),source.indexOf("\nconst catalog=parseCatalog"));
+const generate=new Function(fn+"\nreturn updateFeed;")();
+const verify=(ok,msg)=>{if(!ok)throw Error(msg)};
+const date="2026-12-14T12:00:00Z",tomorrow="2026-12-15T12:00:00Z";
+const free={active:[["Provider","Free exam","AI & cloud","Free exam","No fees.","https://example.org/free"]],archive:[],addedOn:{"Provider|Free exam":"2026-12-14"}};
+const baseOffer={id:"sample",provider:"Provider",title:"Discount & exam",category:"AI & cloud",kind:"Academic pricing",percent:50,savings:"50% off",cost:"Half price",eligibility:"Students only",redeem:"Apply",url:"https://example.org/discount?a=1&b=2",verified:"2026-12-14"};
+const prev=generate(free,null,date).state;const first=generate(free,prev,date,{offers:[baseOffer,{...baseOffer,id:"closed",kind:"Existing vouchers only"},{...baseOffer,id:"expired",examBy:"2026-12-13"},{...baseOffer,id:"future",opens:"2026-12-20"}]});
+verify(first.state.events.length===2,"One free, one discount");verify(first.state.events[0].title.startsWith("[Discount]"),"Discount title");verify(first.state.events[0].description.includes("Remaining cost:"),"Discount cost");verify(first.rss.includes("Discount &amp; exam")&&first.rss.includes("a=1&amp;b=2"),"XML escaping");verify(first.state.events.some(e=>e.id===prev.events[0].id&&e.title===prev.events[0].title),"Preserve free GUID/title");
+const again=generate(free,first.state,date,{offers:[baseOffer,{...baseOffer,id:"closed",kind:"Existing vouchers only"},{...baseOffer,id:"expired",examBy:"2026-12-13"},{...baseOffer,id:"future",opens:"2026-12-20"}]});verify(again.rss===first.rss&&JSON.stringify(again.state)===JSON.stringify(first.state),"Idempotence");
+const reviewed=generate(free,first.state,tomorrow,{offers:[{...baseOffer,verified:"2026-12-15"}]});verify(reviewed.state.events.length===2,"No review event");
+const changed=generate(free,reviewed.state,tomorrow,{offers:[{...baseOffer,percent:75,savings:"75% off",cost:"Quarter price"}]});verify(changed.state.events.length===3&&changed.state.events[0].title.includes("Discount updated"),"Material change");
+const closed=generate(free,changed.state,tomorrow,{offers:[{...baseOffer,claimBy:"2026-12-14",examBy:"2027-01-01"}]});verify(closed.state.events.length===3,"No closed claim alert");
+const reopened=generate(free,closed.state,tomorrow,{offers:[baseOffer]});verify(reopened.state.events.length===4&&reopened.state.events[0].title.includes("available again"),"Reopened discount");
+let bad=false;try{generate(free,prev,date,{offers:[{...baseOffer,percent:100}]})}catch{bad=true}verify(bad,"Reject 100% as partial discount");
+bad=false;try{generate(free,prev,date,{offers:[baseOffer,baseOffer]})}catch{bad=true}verify(bad,"Reject duplicate discount");
+console.log("RSS regression checks passed");
