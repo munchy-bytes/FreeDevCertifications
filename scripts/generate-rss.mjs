@@ -6,7 +6,7 @@ function parseCatalog(source){return JSON.parse(source.trim().replace(/^window\.
 function updateFeed(catalog, previous, now, discounts = {offers:[]}) {
   const site="https://munchy-bytes.github.io/FreeDevCertifications/";
   const day=now.slice(0,10),key=r=>r[0]+"|"+r[1];
-  const statuses=new Set(["Free exam","Occasional free exam","Conditional voucher","Existing vouchers only","Skills assessment","Assessed certificate","Course-based certification","Completion certificate","Microcredential","Credential catalog","Certificate program"]);
+  const statuses=new Set(["Free exam","Occasional free exam","Conditional voucher","Existing vouchers only","Skills assessment","Assessed certificate","Course-based certification","Completion certificate","Microcredential","Credential catalog","Certificate program","Full scholarship"]);
   const clean=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
   const eligibility=r=> {
     const o=r[7]||{};
@@ -14,7 +14,7 @@ function updateFeed(catalog, previous, now, discounts = {offers:[]}) {
     return String(r[4]||"").split(/(?<=[.!?;])\s+|\n/).filter(s=>/\b(eligib\w*|only|restricted|residen\w*|students?|educators?|faculty|employees?|contractors?|citizens?|members?|scholarship|work email|academic users|countries|regions?|excluded|applicants?)\b/i.test(s)).map(clean).filter(Boolean).sort().join("|");
   };
   const fingerprint=r=>{const o=r[7]||{};return JSON.stringify([r[3],o.opens||"",o.claimBy||"",o.examBy||"",o.discount??null,eligibility(r),...(o.claimClosesAt?[o.claimClosesAt]:[])])};
-  const relevant=r=>statuses.has(r[3])&&(!r[7]?.examBy||r[7].examBy>=day)&&(!r[7]?.opens||r[7].opens<=day)&&(!(r[3]==="Occasional free exam"||r[3]==="Conditional voucher")||!r[7]?.claimBy||(r[7].claimClosesAt?Date.parse(now)<Date.parse(r[7].claimClosesAt):r[7].claimBy>=day));
+  const relevant=r=>statuses.has(r[3])&&(!r[7]?.examBy||r[7].examBy>=day)&&(!r[7]?.opens||r[7].opens<=day)&&(!(r[3]==="Occasional free exam"||r[3]==="Conditional voucher"||r[3]==="Full scholarship")||(!r[7]?.claimBy&&!r[7]?.claimClosesAt)||(r[7].claimClosesAt?Date.parse(now)<Date.parse(r[7].claimClosesAt):r[7].claimBy>=day));
   const newEligible=r=>relevant(r)&&r[3]!=="Existing vouchers only";
   const state=previous?JSON.parse(JSON.stringify(previous)):{version:1,serial:0,entries:{},events:[]};
   const records={};
@@ -34,7 +34,7 @@ function updateFeed(catalog, previous, now, discounts = {offers:[]}) {
     else if(old?.active&&newEligible(r)&&!old.relevant)kind="Available again";
     else if(old?.active&&relevant(r)&&old.fingerprint!==records[id].fingerprint)kind="Opportunity updated";
     if(!kind)continue;
-    const o=r[7]||{},details=[r[4],"Credential type: "+r[3]+".",o.discount!=null?"Voucher discount: "+o.discount+"%.":"",o.claimBy?"Claim deadline: "+o.claimBy+".":"",o.examBy?"Exam deadline: "+o.examBy+".":"","Verify fees, eligibility and deadlines with the official provider."].filter(Boolean).join(" ");
+    const o=r[7]||{},details=[r[4],"Credential type: "+r[3]+".",o.discount!=null?"Voucher discount: "+o.discount+"%.":"",o.claimBy?(r[3]==="Full scholarship"?"Application deadline: ":"Claim deadline: ")+o.claimBy+".":"",o.examBy?"Exam deadline: "+o.examBy+".":"","Verify fees, eligibility and deadlines with the official provider."].filter(Boolean).join(" ");
     state.events.push({id:"urn:freedevcertifications:event:"+(++state.serial),title:"[Free] "+kind+": "+r[1]+" ("+r[0]+")",link:r[5],description:details,category:r[2],provider:r[0],date:stamp});
   }
   // Retain disappeared entries as inactive to distinguish reactivation from discovery.
@@ -53,7 +53,7 @@ function updateFeed(catalog, previous, now, discounts = {offers:[]}) {
     discountRecords[o.id]={active:true,relevant:eligible,fingerprint:terms};
     const kind=!eligible?null:!old?"Discount available":!old.relevant||!old.active?"Discount available again":old.fingerprint!==terms?"Discount updated":null;
     if(!kind)continue;
-    const details=["Discounted certification — not free.",o.savings+".","Remaining cost: "+o.cost+".","Eligibility: "+o.eligibility,"How to claim / redeem: "+o.redeem,o.claimBy?"Claim deadline: "+o.claimBy+".":"",o.examBy?"Exam deadline: "+o.examBy+".":"","Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed."].filter(Boolean).join(" ");
+    const details=["Discounted professional credential — not free.",o.savings+".","Remaining cost: "+o.cost+".","Eligibility: "+o.eligibility,"How to claim / redeem: "+o.redeem,o.claimBy?"Claim deadline: "+o.claimBy+".":"",o.examBy?"Exam deadline: "+o.examBy+".":"","Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed."].filter(Boolean).join(" ");
     state.events.push({id:"urn:freedevcertifications:event:"+(++state.serial),title:"[Discount] "+kind+": "+o.title+" ("+o.provider+")",link:o.url,description:details,category:o.category,provider:o.provider,date:now,opportunityType:"Discount"});
   }
   for(const [id,old] of Object.entries(priorDiscounts))if(!Object.hasOwn(discountRecords,id))discountRecords[id]={...old,active:false,relevant:false};

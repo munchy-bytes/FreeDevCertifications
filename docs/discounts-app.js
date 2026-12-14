@@ -27,7 +27,7 @@ function card(o,historical=false){
   const c=el("article","cert discount-card"),figure=el("figure","credential-cover"),cover=el("div","cover-visual discount-cover"),body=el("div","cardbody"),top=el("div","top"),brand=el("span","provider"),status=el("span","status",historical?"Expired":o.kind);
   c.dataset.offerId=o.id;
   cover.dataset.tone=historical?"slate":"amber";
-  cover.append(el("span","discount-cover-kicker","CERTIFICATION DISCOUNT"),el("strong","discount-cover-saving",o.savings),el("span","discount-cover-label",historical?"Historical offer":"Not a free exam"));
+  cover.append(el("span","discount-cover-kicker","CERTIFICATION DISCOUNT"),el("strong","discount-cover-saving",o.savings),el("span","discount-cover-label",historical?"Historical offer":"Not a free credential"));
   figure.append(cover);
   brand.append(providerIcon(o),document.createTextNode(o.provider));
   status.dataset.tone=historical?"rose":o.kind==="Existing vouchers only"?"amber":"teal";
@@ -35,7 +35,7 @@ function card(o,historical=false){
   const cost=el("p","discount-cost");cost.append(el("strong","","Pay: "),document.createTextNode(o.cost));
   body.append(top,el("h3","",o.title),cost);
   const timing=el("dl","discount-timing");
-  const dates=[...(o.claimBy?[["Claim / qualify by",date(o.claimBy)]]:[]),...(o.examBy?[["Exam by",date(o.examBy)]]:[]),...(!o.examBy&&o.kind==="Existing vouchers only"?[["Exam by","Check your issued voucher"]]:[]),...(!o.examBy&&!o.claimBy&&o.kind!=="Existing vouchers only"?[["Deadline","No fixed date published"]]:[])];
+  const dates=[...(o.claimBy?[[o.kind==="Partial scholarship"?"Apply by":"Claim / qualify by",date(o.claimBy)]]:[]),...(o.examBy?[["Exam by",date(o.examBy)]]:[]),...(!o.examBy&&o.kind==="Existing vouchers only"?[["Exam by","Check your issued voucher"]]:[]),...(!o.examBy&&!o.claimBy&&o.kind!=="Existing vouchers only"?[["Deadline","No fixed date published"]]:[])];
   for(const [label,value] of dates){const row=el("div","discount-timing-row");row.append(el("dt","",label),el("dd","",value));timing.append(row)}
   body.append(timing);
   if(!historical){const d=deadline(o);if(ending(o)&&d){const n=days(d.date);body.append(el("p","catalog-deadline",d.label+" · "+(n===0?"Today":n===1?"1 day left":n+" days left")+(o.kind==="Existing vouchers only"?" · Existing vouchers only":"")))}}

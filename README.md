@@ -1,6 +1,6 @@
 # FREE Professional Certification Exams
 
-Professional certification helps demonstrate knowledge and skills, build credibility, and open career opportunities. Exam fees can be a barrier for students, developers, project managers, business analysts and IT professionals. This community-maintained list brings together certification exams and assessed credentials that can be earned at no cost. I hope it helps someone find a better opportunity. Contributions are always welcome!
+Professional certification helps demonstrate knowledge and skills, build credibility, and open career opportunities. Exam fees can be a barrier for students, developers, project managers, business analysts and IT professionals. This community-maintained list brings together certification exams, assessed credentials and fully funded professional learning programs that can be earned at no cost by eligible learners. I hope it helps someone find a better opportunity. Contributions are always welcome!
 
 **Last reviewed: December 12, 2026**
 
@@ -17,6 +17,8 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 Credential classifications distinguish exam-based certifications, voucher-dependent exams, lab-based microcredentials, assessed/course-based certificates, and multi-credential catalogs. A listing is not necessarily a single exam. Dates below are as reviewed December 12, 2026; the website automatically moves expired dated offers to its archive.
 
 **Scope:** Scope includes computer science, IT, project/program management, agile and Scrum, management information systems (MIS), business analysis, IT service management, enterprise systems (ERP/CRM), IT governance, audit/risk, process improvement and digital transformation. Professional associations, standards bodies, universities and other credible issuers qualify as well as technology companies; unrelated general management credentials are outside the scope. Include professional certification exams, fully funded vouchers, provider-designated professional certificates and certifications, standalone professional skills assessments and professional microcredentials. Ordinary online-course completion or participation certificates and training-only badges are out of scope, even if the course has an assessment. See [the inclusion policy](Contributing.md#credential-inclusion-policy).
+
+**Scholarships and financial aid:** The directory also monitors Udacity Nanodegrees, edX Professional Certificate programs, Coursera Professional Certificates and equivalent relevant professional programs. Full scholarships are separately labeled and subject to selection; partial awards and verified financial aid appear in Discounts, not as free credentials. Ordinary course completion certificates, free trials and academic degree scholarships remain excluded. See [funded professional learning programs](Contributing.md#funded-professional-learning-programs) for official monitoring sources and verification requirements.
 
 ## Free certification exams
 
