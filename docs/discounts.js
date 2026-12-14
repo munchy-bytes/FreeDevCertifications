@@ -277,5 +277,23 @@ window.DISCOUNT_CATALOG = {
       ],
       "verified": "2026-12-14"
     }
-  ]
+  ],
+  "addedOn": {
+    "juniper": "2026-12-14",
+    "aws-certified": "2026-12-14",
+    "microsoft-academic": "2026-12-14",
+    "google-launchpad": "2026-12-14",
+    "aws-reinvent": "2026-12-14",
+    "cisco-netacad": "2026-12-14",
+    "lf-silver": "2026-12-14",
+    "lf-tux": "2026-12-14",
+    "snowflake-india": "2026-12-14",
+    "databricks-university": "2026-12-14",
+    "databricks-festival-nov2026": "2026-12-14",
+    "cncf-kubestronaut": "2026-12-14",
+    "sap-teched-2026": "2026-12-14",
+    "pmi-member-pricing": "2026-12-14",
+    "iiba-year-end-2026": "2026-12-14",
+    "isaca-member-exams": "2026-12-14"
+  }
 };

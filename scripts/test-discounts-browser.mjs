@@ -34,15 +34,29 @@ try{
  await context.route("**/*",route=>route.request().url().startsWith(origin)?route.continue():route.abort());
  const p=await context.newPage(),errors=[];p.on("pageerror",e=>errors.push(e.message));
  await p.goto(origin+"/discounts.html");
- await p.locator("#discount-count").waitFor();
- assert.equal(await p.locator("#discount-cards .discount-card").count(),active.length);
+ await p.locator("#result-count").waitFor();
+ assert.equal(await p.locator("#cards .discount-card").count(),active.length);
  assert.equal(await p.locator('nav a[aria-current="page"]').innerText(),"Discounts");
  assert.equal(await p.locator("#memorial-tribute").count(),0);
  assert.equal(await p.locator("nav .subscribe-nav").getAttribute("href"),"index.html#email-updates");
- if(active.length){const provider=active[0].provider;await p.selectOption("#discount-provider",provider);assert.equal(await p.locator("#discount-cards .discount-card").count(),active.filter(o=>o.provider===provider).length);}
- await p.fill("#discount-search","xyz-unmatched-test");
- assert.equal(await p.locator("#discount-cards .discount-card").count(),0);
- await p.click("#discount-reset");assert.equal(await p.locator("#discount-cards .discount-card").count(),active.length);
+ if(active.length){const provider=active[0].provider;await p.selectOption("#provider",provider);assert.equal(await p.locator("#cards .discount-card").count(),active.filter(o=>o.provider===provider).length);}
+ await p.fill("#search","xyz-unmatched-test");
+ assert.equal(await p.locator("#cards .discount-card").count(),0);
+ await p.click("#reset");assert.equal(await p.locator("#cards .discount-card").count(),active.length);
+ assert.equal(await p.locator("#categories .cat").count(),new Set(active.map(o=>o.category)).size+1);
+ if(active.length){const category=active[0].category;await p.locator("#categories .cat").filter({hasText:category}).first().click();assert.equal(await p.locator("#cards .discount-card").count(),active.filter(o=>o.category===category).length);assert.equal(await p.locator("#active-filter-indicator").isVisible(),true);await p.click("#clear-active-filters");}
+ await p.locator('.spotlight-button[data-mode="new"]').click();
+ const added=o=>catalog.addedOn?.[o.id],diff=s=>(Date.parse(day)-Date.parse(s))/86400000;
+ assert.equal(await p.locator("#cards .discount-card").count(),active.filter(o=>o.kind!=="Existing vouchers only"&&(!o.claimBy||o.claimBy>=day)&&diff(added(o))>=0&&diff(added(o))<14).length);
+ await p.locator('.spotlight-button[data-mode="new"]').click();
+ await p.locator('.spotlight-button[data-mode="ending"]').click();
+ const deadline=o=>o.kind!=="Existing vouchers only"&&o.claimBy&&o.claimBy>=day?o.claimBy:o.examBy&&o.examBy>=day?o.examBy:null;
+ assert.equal(await p.locator("#cards .discount-card").count(),active.filter(o=>deadline(o)&&diff(deadline(o))>=-30).length);
+ await p.click("#reset");
+ await p.selectOption("#view","list");assert.equal(await p.locator("#cards").evaluate(x=>x.classList.contains("list-view")),true);
+ await p.reload();assert.equal(await p.locator("#view").inputValue(),"list");assert.equal(await p.locator("#cards").evaluate(x=>x.classList.contains("list-view")),true);
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2),false,"List overflow");
+ await p.selectOption("#view","grid");assert.equal(await p.locator("#cards").evaluate(x=>x.classList.contains("list-view")),false);
  await p.selectOption("#theme","dark");assert.equal(await p.locator("html").getAttribute("data-theme"),"dark");
  await p.selectOption("#theme","light");assert.equal(await p.locator("html").getAttribute("data-theme"),"light");
  const overflow=await p.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2);assert.equal(overflow,false,"Discount page horizontal overflow at "+width);
