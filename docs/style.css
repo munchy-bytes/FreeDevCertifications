@@ -309,3 +309,23 @@ nav a.subscribe-nav:focus-visible{outline-color:var(--followit-ink)}
 /* Discounts share the Discover catalog layout and controls; savings are editorial graphics, not credential badges. */
 .discounts .discount-card{padding:10px;gap:0}.discounts .discount-cover{background:var(--tint);color:var(--tone);border:1px solid var(--edge);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;text-align:center;padding:10px}.discount-cover-kicker{font-size:.61rem;letter-spacing:.08em;font-weight:750}.discount-cover-saving{font-size:clamp(1.35rem,2.5vw,2.4rem);line-height:1.12;letter-spacing:-.04em;overflow-wrap:anywhere}.discount-cover-label{font-size:.69rem}.discounts .discount-details{padding:6px 0 0;margin:0}.discounts .discount-cost{font-weight:700;color:var(--ink)}.discounts .discount-details dd{overflow-wrap:anywhere}.discounts .list-view .discount-cover-saving{font-size:1.45rem}.discounts .list-view .discount-cover-kicker{font-size:.52rem}.discounts .list-view .discount-cover-label{font-size:.62rem}.discounts .discount-history .grid{margin-top:12px}.discounts .catalog-panel .discount-empty{margin-top:16px}
 @media(max-width:520px){.discounts .list-view .discount-cover-saving{font-size:1rem}.discounts .list-view .discount-cover-kicker{font-size:.48rem}.discounts .list-view .discount-cover-label{font-size:.53rem}.discounts .list-view .discount-cover{padding:5px}.discounts .list-view .media-label{font-size:.58rem}}
+
+/* Shared, quiet memorial navigation and homepage community invitation. */
+nav .memorial-nav{margin:0;display:inline-flex;align-items:center;gap:5px;font-size:.84rem;font-weight:650;padding:8px 11px;border:0;border-radius:8px;background:var(--soft);color:var(--accent);white-space:nowrap}
+nav .memorial-nav svg{flex:none}
+nav .memorial-nav:hover{box-shadow:inset 0 0 0 1px var(--accent)}
+.bento-community-stack{grid-column:span 4;grid-row:span 2;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:13px;min-width:0}
+.bento-community-stack .bento-stat{grid-column:auto;grid-row:auto;min-height:0;padding:21px 23px;border-radius:24px;justify-content:center}
+.bento-community-stack .hero-count{font-size:clamp(3.6rem,6.4vw,6.4rem)}
+.bento-community-stack .hero-count-label{margin:4px 0 12px}
+.bento-community-stack .bento-note{margin-top:9px}
+.bento-write{min-width:0;display:flex;align-items:center;gap:12px;padding:16px 18px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);text-decoration:none}
+.bento-write:hover{border-color:var(--accent);background:var(--soft)}
+.write-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;flex:0 0 38px;color:var(--accent);background:var(--soft)}
+.write-copy{min-width:0;display:flex;flex-direction:column;gap:3px;line-height:1.35}
+.write-kicker{font-size:.65rem;letter-spacing:.045em;text-transform:uppercase;font-weight:750;color:var(--accent)}
+.write-copy strong{font-size:1rem;font-weight:780;letter-spacing:-.025em}
+.write-copy small{font-size:.74rem;color:var(--muted)}
+.write-arrow{margin-left:auto;color:var(--accent);font-weight:750;flex:none}
+@media(max-width:800px){.bento-community-stack .bento-stat{padding:16px}.bento-community-stack .hero-count{font-size:3.7rem}.bento-write{gap:8px;padding:13px}.write-icon{width:30px;height:30px;flex-basis:30px}.write-icon svg{width:17px;height:17px}}
+@media(max-width:520px){nav .memorial-nav{padding:6px 8px}.bento-community-stack{grid-column:1/-1;grid-row:auto;gap:9px}.bento-community-stack .bento-stat{padding:17px;border-radius:15px}.bento-community-stack .hero-count{font-size:3.5rem}.bento-community-stack .hero-count-label{margin:0}.bento-community-stack .bento-note{margin-top:4px}.bento-write{padding:14px;border-radius:15px}}

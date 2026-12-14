@@ -37,7 +37,7 @@ try{
  await p.locator("#result-count").waitFor();
  assert.equal(await p.locator("#cards .discount-card").count(),active.length);
  assert.equal(await p.locator('nav a[aria-current="page"]').innerText(),"Discounts");
- assert.equal(await p.locator("#memorial-tribute").count(),0);
+ assert.equal(await p.locator("#memorial-tribute").count(),1);assert.equal(await p.locator("#memorial-tribute").evaluate(x=>x.open),false);
  assert.equal(await p.locator("nav .subscribe-nav").getAttribute("href"),"index.html#email-updates");
  if(active.length){const provider=active[0].provider;await p.selectOption("#provider",provider);assert.equal(await p.locator("#cards .discount-card").count(),active.filter(o=>o.provider===provider).length);}
  await p.fill("#search","xyz-unmatched-test");
@@ -60,7 +60,12 @@ try{
  await p.selectOption("#theme","dark");assert.equal(await p.locator("html").getAttribute("data-theme"),"dark");
  await p.selectOption("#theme","light");assert.equal(await p.locator("html").getAttribute("data-theme"),"light");
  const overflow=await p.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2);assert.equal(overflow,false,"Discount page horizontal overflow at "+width);
- for(const file of ["index.html","archive.html"]){await p.goto(origin+"/"+file);assert.equal(await p.locator('nav a[href="discounts.html"]').count(),1);await p.locator("#hero-count").waitFor();}
+ for(const file of ["index.html","archive.html","discounts.html"]){await p.goto(origin+"/"+file);assert.equal(await p.locator('nav a[href="discounts.html"]').count(),1);assert.equal(await p.locator('nav a.external-nav').count(),0);assert.equal(await p.locator("#memorial-tribute").evaluate(x=>x.open),false);await p.locator("nav #memorial-tribute-open").click();assert.equal(await p.locator("#memorial-tribute").evaluate(x=>x.open),true);await p.locator("#memorial-tribute .memorial-cv-link").click();assert.equal(await p.locator("#memorial-cv-dialog").evaluate(x=>x.open),true);await p.click("#memorial-cv-close");await p.click("#memorial-tribute-close");assert.equal(await p.locator("#memorial-tribute").evaluate(x=>x.open),false);assert.equal(await p.locator("#memorial-tribute-open").evaluate(x=>x===document.activeElement),true);if(file==="index.html"){await p.locator("#hero-count").waitFor();assert.equal(await p.locator(".bento-community-stack .bento-write").getAttribute("href"),"https://medium.com/munchy-bytes/write-for-tech-blog-9f2c3293421e");assert.equal(await p.locator(".bento-community-stack #hero-count").count(),1);}assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2),false,"Page overflow "+file);}
+ // Fresh session: non-home pages must not auto-open; homepage opens once, explicit opt-out persists.
+ const fresh=await browser.newContext({viewport:{width,height:900}});await fresh.addInitScript(()=>localStorage.setItem("fdc-analytics-consent-v1","denied"));await fresh.route("**/*",route=>route.request().url().startsWith(origin)?route.continue():route.abort());const q=await fresh.newPage();
+ await q.goto(origin+"/archive.html");assert.equal(await q.locator("#memorial-tribute").evaluate(x=>x.open),false);
+ await q.goto(origin+"/discounts.html");assert.equal(await q.locator("#memorial-tribute").evaluate(x=>x.open),false);
+ await q.goto(origin+"/index.html");assert.equal(await q.locator("#memorial-tribute").evaluate(x=>x.open),true);await q.click("#memorial-tribute-continue");await q.reload();assert.equal(await q.locator("#memorial-tribute").evaluate(x=>x.open),false);await q.click("#memorial-tribute-open");await q.click("#memorial-tribute-dismiss");await q.evaluate(()=>sessionStorage.clear());await q.reload();assert.equal(await q.locator("#memorial-tribute").evaluate(x=>x.open),false);await fresh.close();
  assert.deepEqual(errors,[],"Browser errors at width "+width);
  await context.close();
  console.log("Browser checks passed at "+width+"px");

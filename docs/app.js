@@ -134,11 +134,11 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   dialog.addEventListener("close",function(){if(opener)opener.focus();opener=null});
 })();
 
-// Permanent memorial: once per tab session, on the main directory only.
+// Permanent memorial: manual access on all pages; automatic display on the homepage only.
 (function(){
-  // Fail closed on any future page, even if it reuses the directory markup.
+  // Only the automatic opening is restricted to the main directory.
   const pathname=window.location.pathname;
-  if(document.body.dataset.page!=="directory"||!["/FreeDevCertifications/","/FreeDevCertifications","/FreeDevCertifications/index.html","/","/index.html"].includes(pathname))return;
+  const autoHomepage=document.body.dataset.page==="directory"&&["/FreeDevCertifications/","/FreeDevCertifications","/FreeDevCertifications/index.html","/","/index.html"].includes(pathname);
   const dialog=document.getElementById("memorial-tribute"),trigger=document.getElementById("memorial-tribute-open"),close=document.getElementById("memorial-tribute-close"),continueButton=document.getElementById("memorial-tribute-continue"),dismiss=document.getElementById("memorial-tribute-dismiss");
   if(!dialog||!close||!continueButton||!dismiss||typeof dialog.showModal!=="function")return;
   // Deliberately use a new key: previous automatic impressions were not explicit opt-outs.
@@ -149,14 +149,14 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   function markDismissed(){try{localStorage.setItem(key,"1")}catch(e){}try{sessionStorage.setItem(key,"1")}catch(e){}}
   function seenThisSession(){try{return sessionStorage.getItem(sessionKey)==="1"}catch(e){return false}}
   function markSeen(){try{sessionStorage.setItem(sessionKey,"1")}catch(e){}}
-  function open(manual){if(dialog.open)return;openedManually=manual;dialog.showModal();markSeen()}
+  function open(manual){if(dialog.open)return;openedManually=manual;dialog.showModal();if(autoHomepage)markSeen()}
   if(trigger){trigger.hidden=false;trigger.addEventListener("click",()=>open(true))}
   close.addEventListener("click",()=>dialog.close());
   continueButton.addEventListener("click",()=>dialog.close());
   dismiss.addEventListener("click",()=>{markDismissed();dialog.close()});
   dialog.addEventListener("click",event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close()}});
   dialog.addEventListener("close",()=>{if(openedManually&&trigger)trigger.focus();openedManually=false});
-  if(!isDismissed()&&!seenThisSession())open(false);
+  if(autoHomepage&&!isDismissed()&&!seenThisSession())open(false);
 })();
 
 
