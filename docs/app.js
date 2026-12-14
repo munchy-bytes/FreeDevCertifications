@@ -38,14 +38,7 @@ if(!archived){
     const icon=el("span","spotlight-icon",d.glyph);icon.setAttribute("aria-hidden","true");
     const copy=el("span","spotlight-copy"),title=el("strong","",d.title),summary=el("small","spotlight-summary",d.desc),count=el("span","spotlight-count","0");
     copy.append(title,summary);button.append(icon,copy,count);
-    if(d.mode==="new"){
-      const group=el("div","spotlight-new-group"),rss=el("a","rss-link spotlight-rss");
-      rss.href="feed.xml";rss.type="application/rss+xml";rss.title="Subscribe in your RSS reader";
-      rss.innerHTML="<svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"5\" cy=\"19\" r=\"1\" fill=\"currentColor\"/><path d=\"M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16\"/></svg><span>Subscribe</span>";
-      const email=el("a","rss-link spotlight-email");email.href="#email-updates";email.title="Get new opportunities by email";email.innerHTML="<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"m3 7 9 6 9-6\"/></svg><span>Email updates</span>";
-      const subscriptions=el("div","spotlight-subscriptions");rss.querySelector("span").textContent="RSS";subscriptions.append(email,rss);
-      group.append(button,subscriptions);strip.append(group);
-    }else strip.append(button);
+    strip.append(button);
     button.addEventListener("click",()=>{state.spotlight=state.spotlight===d.mode?"All":d.mode;render()});
     spotlightNodes.set(d.mode,{button,count,summary,def:d});
   }

@@ -227,17 +227,17 @@ header{position:relative}
 body.analytics-consent-open{padding-bottom:96px}
 @media(max-width:520px){.analytics-consent{left:10px;right:10px;bottom:10px;max-width:none;flex-wrap:wrap;gap:6px 10px;padding:9px 10px}.analytics-consent-copy{flex:1 1 170px}.analytics-consent-actions{margin-left:auto}.analytics-choice{min-height:40px}body.analytics-consent-open{padding-bottom:128px}}
 
-/* RSS links are part of the existing highlights and footer, not new cards. */
+/* RSS links in the footer. */
 .rss-link{display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:.73rem;font-weight:600;text-decoration:none;white-space:nowrap}
 .rss-link svg{color:var(--accent);flex-shrink:0}.rss-link:hover{color:var(--accent);text-decoration:underline}
-.spotlight-new-group{min-width:0;display:flex;align-items:stretch;border-right:1px solid var(--line)}
-.spotlight-new-group .spotlight-button{flex:1;min-width:0}
-.spotlight-rss{align-self:center;margin:0 9px 0 2px;padding:5px 2px;line-height:1.3}
+
+
+
 .footer-meta{align-items:center;flex-wrap:wrap}
 .footer-rss-group{display:inline-flex;align-items:center;gap:9px;margin-left:9px}
 .footer-rss-separator{color:var(--muted);font-size:.8rem;line-height:1}
-@media(max-width:900px){.spotlight-rss{font-size:.69rem;margin-right:6px;gap:3px}}
-@media(max-width:700px){.spotlight-new-group{border-right:0;border-bottom:1px solid var(--line)}}
+
+
 
 
 /* Optional public GA4 aggregate metrics, separate from the catalog timestamp. */
@@ -277,14 +277,13 @@ body.analytics-consent-open{padding-bottom:96px}
 .email-updates-form button:hover{filter:brightness(.93)}
 .email-updates-note{font-size:.69rem;color:var(--muted);margin:5px 0 0;line-height:1.5}
 .footer-email-group{display:inline-flex;align-items:center;gap:9px;margin-left:9px}
-.spotlight-subscriptions{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:2px;padding:3px 9px 3px 2px;flex-shrink:0}
-.spotlight-subscriptions .spotlight-rss,.spotlight-subscriptions .spotlight-email{padding:2px 0;margin:0;line-height:1.2;font-size:.69rem}
-.spotlight-email svg{width:13px;height:13px}
-@media(max-width:850px){.email-updates{align-items:flex-start;flex-direction:column;gap:10px}.email-updates-controls{flex:auto;width:100%}}
-@media(max-width:400px){.email-updates-form button{padding-inline:10px}.spotlight-subscriptions{padding-right:5px}.spotlight-subscriptions .rss-link{font-size:.65rem}}
 
-/* Official follow.it publisher button in the main navigation. */
-nav a.followit-nav{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:36px;padding:3px 4px;line-height:1;text-decoration:none}
-nav a.followit-nav img{display:block;height:28px;width:auto;max-width:126px;object-fit:contain;font-size:.72rem;color:var(--ink)}
-nav a.followit-nav:hover{background:var(--soft);border-radius:8px}
-@media(max-width:520px){nav a.followit-nav img{height:25px;max-width:110px}}
+
+
+@media(max-width:850px){.email-updates{align-items:flex-start;flex-direction:column;gap:10px}.email-updates-controls{flex:auto;width:100%}}
+@media(max-width:400px){.email-updates-form button{padding-inline:10px}}
+
+
+
+
+
