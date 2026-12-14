@@ -492,6 +492,18 @@ window.CATALOG = {
       "Credential catalog",
       "Verified university students and faculty can access the free student edition with two SAP certification exam attempts, including enterprise systems and ERP pathways. Twelve months of access; free renewal while eligible. Verify current academic status with university-linked email or documentation; additional attempts outside the included allowance may cost money.",
       "https://learning.sap.com/free-student-edition"
+    ],
+    [
+      "Nammiskills",
+      "Certification Sponsorship Program",
+      "Education & AI literacy",
+      "Conditional voucher",
+      "Lebanese citizens and refugees residing in Lebanon, aged 17–32 at registration. Submit the eligibility form and await confirmation; eligible learners may enter a sponsorship lottery after starting or completing their first learning path. Selection is random and not guaranteed. Vouchers may cover all or part of certificate fees; specific eligible professional credentials, coverage and deadlines are not confirmed.",
+      "https://www.nammiskills.org/faq?iseq1=false&lng=en",
+      null,
+      {
+        "terms": "https://www.nammiskills.org/faq?iseq1=false&lng=en"
+      }
     ]
   ],
   "archive": [
@@ -622,6 +634,7 @@ window.CATALOG = {
     "CertiProf|AI Foundation Microcredential (AIFM™)": "2026-12-13",
     "Cisco|12 Days of Learning – Cisco Associate exam voucher giveaway": "2026-12-14",
     "6sigmastudy|Six Sigma Yellow Belt (SSYB™)": "2026-12-14",
-    "SAP|SAP Learning Hub, student edition": "2026-12-14"
+    "SAP|SAP Learning Hub, student edition": "2026-12-14",
+    "Nammiskills|Certification Sponsorship Program": "2026-12-15"
   }
 };
