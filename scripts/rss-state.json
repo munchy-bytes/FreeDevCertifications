@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 26,
+  "serial": 27,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -347,6 +347,11 @@
       "fingerprint": "[\"Credential catalog\",\"\",\"\",\"\",null,\"free renewal while eligible|verified university students and faculty can access the free student edition with two sap certification exam attempts including enterprise systems and erp pathways\"]",
       "relevant": true
     },
+    "Nammiskills|Certification Sponsorship Program": {
+      "active": true,
+      "fingerprint": "[\"Conditional voucher\",\"\",\"\",\"\",null,\"eligible learners may enter a sponsorship lottery after starting or completing their first learning path|lebanese citizens and refugees residing in lebanon aged 17 32 at registration|specific eligible professional credentials coverage and deadlines are not confirmed|submit the eligibility form and await confirmation\"]",
+      "relevant": true
+    },
     "IBM SkillsBuild|Cybersecurity Fundamentals": {
       "active": false,
       "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
@@ -379,6 +384,15 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:27",
+      "title": "[Free] New opportunity: Certification Sponsorship Program (Nammiskills)",
+      "link": "https://www.nammiskills.org/faq?iseq1=false&lng=en",
+      "description": "Lebanese citizens and refugees residing in Lebanon, aged 17–32 at registration. Submit the eligibility form and await confirmation; eligible learners may enter a sponsorship lottery after starting or completing their first learning path. Selection is random and not guaranteed. Vouchers may cover all or part of certificate fees; specific eligible professional credentials, coverage and deadlines are not confirmed. Credential type: Conditional voucher. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "Education & AI literacy",
+      "provider": "Nammiskills",
+      "date": "2026-12-14T22:32:52.572Z"
+    },
     {
       "id": "urn:freedevcertifications:event:26",
       "title": "[Discount] Discount available: Machine Learning Specialization — student discount (ZAKA)",
