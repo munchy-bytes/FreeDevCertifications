@@ -7,7 +7,7 @@ const tones={"Free exam":["green","✓"],"Occasional free exam":["amber","⚡"],
 function providerIcon(provider){const box=el("span","provider-icon"),domain=library.providers[provider];const fallback=el("span","provider-initial",provider.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase());box.append(fallback);if(domain){const img=el("img");img.alt="";img.loading="lazy";img.width=24;img.height=24;img.referrerPolicy="no-referrer";img.addEventListener("load",()=>{fallback.hidden=true});img.addEventListener("error",()=>img.remove());img.src="https://www.google.com/s2/favicons?domain="+encodeURIComponent(domain)+"&sz=64";box.append(img)}return box}
 function cover(provider,name,category,type){const figure=el("figure","credential-cover"),visual=el("div","cover-visual"),caption=el("figcaption","media-label"),asset=library.credentials[name];const placeholder=()=>{visual.replaceChildren();visual.className="cover-visual editorial-cover";visual.append(el("span","cover-kicker",provider),el("span","cover-glyph",categoryGlyph[category]||"▤"),el("span","cover-title",name));caption.replaceChildren(document.createTextNode("Preview unavailable · illustrative cover"))};if(asset){visual.classList.add(asset.kind==="artwork"?"program-art":"badge-art");const image=el("img");image.alt=(asset.kind==="badge"?"Badge artwork: ":"Program illustration: ")+name;image.loading="lazy";image.decoding="async";image.addEventListener("error",placeholder,{once:true});image.src=asset.url;visual.append(image);caption.textContent=asset.label;if(asset.source){const a=el("a","media-source","Source ↗");a.href=asset.source;a.target="_blank";a.rel="noopener noreferrer";caption.append(" · ",a)}}else placeholder();figure.append(visual,caption);return figure}
 // Brand colors are fixed to the original Munchy Bytes logo in style.css.
-const view=$("view");let layout="grid";try{if(localStorage.getItem("library-view-v2")==="list")layout="list"}catch(e){}function setView(v){layout=v;$("cards").classList.toggle("list-view",v==="list");view.value=v;try{localStorage.setItem("library-view-v2",v)}catch(e){}}view.addEventListener("change",()=>setView(view.value));setView(layout);
+
 
 const state={category:"All",search:"",provider:"All",type:"All",sort:"default",spotlight:"All"};
 // Editorial shortcuts into the existing catalog (no duplicate cards).
@@ -57,7 +57,7 @@ function syncSpotlights(){
   }
 }
 const counts=items.reduce((a,r)=>(a[r[2]]=(a[r[2]]||0)+1,a),Object.create(null));
-const theme=$("theme");let themeChoice="system";try{const t=localStorage.getItem("cert-theme-v2");if(["dark","light","system"].includes(t))themeChoice=t}catch(e){}function applyTheme(value){if(value==="system")delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=value;theme.value=value;}applyTheme(themeChoice);theme.addEventListener("change",()=>{applyTheme(theme.value);try{localStorage.setItem("cert-theme-v2",theme.value)}catch(e){}});
+
 $("reviewed").textContent=data.reviewed;
 const updated=$("last-updated");if(updated&&data.updatedAt){const date=new Date(data.updatedAt);if(Number.isFinite(date.getTime())){updated.dateTime=data.updatedAt;updated.textContent=new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit",hourCycle:"h23",timeZone:"UTC"}).format(date)+" UTC";updated.title=data.updatedAt;}}
 const n=t=>items.filter(r=>r[3]===t).length;
@@ -256,4 +256,21 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
     // Never transmit user-entered search text.
     searchTimer=setTimeout(()=>send("catalog_search",{search_used:true}),800);
   });
+})();
+
+// Shared portfolio-style controls: keep existing preference keys and system default.
+(function(){
+  "use strict";
+  const root=document.documentElement,theme=document.getElementById("theme"),system=document.getElementById("theme-system"),view=document.getElementById("view"),cards=document.getElementById("cards"),expired=document.getElementById("discount-expired");
+  const read=(key,fallback)=>{try{return localStorage.getItem(key)||fallback}catch(e){return fallback}};
+  const save=(key,value)=>{try{localStorage.setItem(key,value)}catch(e){}};
+  const media=window.matchMedia("(prefers-color-scheme: dark)");
+  let choice=read("cert-theme-v2","system");if(!["dark","light","system"].includes(choice))choice="system";
+  const effective=()=>choice==="system"?(media.matches?"dark":"light"):choice;
+  function paintTheme(){if(choice==="system")root.removeAttribute("data-theme");else root.dataset.theme=choice;if(theme){const dark=effective()==="dark",label=dark?"Switch to light mode":"Switch to dark mode";theme.textContent=dark?"☀":"◐";theme.title=label;theme.setAttribute("aria-label",label);theme.setAttribute("aria-pressed",String(dark));}if(system)system.setAttribute("aria-pressed",String(choice==="system"));}
+  function setTheme(next){choice=next;save("cert-theme-v2",next);paintTheme()}
+  if(theme)theme.addEventListener("click",()=>setTheme(effective()==="dark"?"light":"dark"));
+  if(system)system.addEventListener("click",()=>setTheme("system"));
+  if(media.addEventListener)media.addEventListener("change",()=>{if(choice==="system")paintTheme()});else if(media.addListener)media.addListener(()=>{if(choice==="system")paintTheme()});paintTheme();
+  if(view&&cards){const buttons=[...view.querySelectorAll("button[data-view]")];function setView(mode){const list=mode==="list";cards.classList.toggle("list-view",list);if(expired)expired.classList.toggle("list-view",list);for(const b of buttons)b.setAttribute("aria-pressed",String(b.dataset.view===(list?"list":"grid")));save("library-view-v2",list?"list":"grid");}for(const b of buttons)b.addEventListener("click",()=>setView(b.dataset.view));setView(read("library-view-v2","grid"));}
 })();
