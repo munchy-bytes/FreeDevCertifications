@@ -287,3 +287,12 @@ body.analytics-consent-open{padding-bottom:96px}
 
 
 
+
+
+/* Subscribe: follow.it green, using the same padding and radius as the menu links. */
+nav a.subscribe-nav{--followit-brand:#00b04e;--followit-ink:#08743a;--followit-soft:#e3f7ea;--followit-hover:#d3f0dd;display:inline-flex;align-items:center;gap:6px;color:var(--followit-ink);background:var(--followit-soft);white-space:nowrap}
+nav a.subscribe-nav img{display:block;width:16px;height:16px;flex:0 0 16px;object-fit:contain}
+nav a.subscribe-nav:hover{background:var(--followit-hover);color:var(--followit-ink)}
+nav a.subscribe-nav:focus-visible{outline-color:var(--followit-ink)}
+:root[data-theme=dark] nav a.subscribe-nav{--followit-ink:#83e5a9;--followit-soft:#1d3828;--followit-hover:#254a34}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) nav a.subscribe-nav{--followit-ink:#83e5a9;--followit-soft:#1d3828;--followit-hover:#254a34}}
