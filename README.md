@@ -199,3 +199,5 @@ The main directory includes a compact email form that posts directly to the conf
 ### Certification discounts (separate catalog)
 
 Partial exam vouchers and academic pricing are maintained in `docs/discounts.js`, not `docs/catalog.js`, free counts or the free RSS feed. Each record requires an official source, verification date, remaining cost (or explicit variable pricing), eligibility and redemption instructions. Expired offers remain in the discount history. See [discount policy](Contributing.md#certification-discount-policy).
+
+Discount notification policy: the existing RSS feed and follow.it subscription remain free-opportunity-only. Discount alerts are not mixed into that feed. The discount page clearly distinguishes new qualification routes from closed events with still-redeemable vouchers. When a provider does not publish a universal expiry, leave `examBy` absent and check the issued voucher; review these entries in subsequent daily runs. Do not invent expiry dates. Retain confirmed expired rows and set `status: "Expired"` when expiry is confirmed without a fixed date.
