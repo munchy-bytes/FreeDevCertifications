@@ -5,8 +5,26 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers and assessed credentials. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:11:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:41:14 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>New opportunity: SAP Learning Hub, student edition (SAP)</title>
+      <link>https://learning.sap.com/free-student-edition</link>
+      <description>Verified university students and faculty can access the free student edition with two SAP certification exam attempts, including enterprise systems and ERP pathways. Twelve months of access; free renewal while eligible. Verify current academic status with university-linked email or documentation; additional attempts outside the included allowance may cost money. Credential type: Credential catalog. Verify fees, eligibility and deadlines with the official provider.</description>
+      <category>MIS &amp; IT management</category>
+      <category>SAP</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:11</guid>
+      <pubDate>Mon, 14 Dec 2026 15:41:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>New opportunity: Six Sigma Yellow Belt (SSYB™) (6sigmastudy)</title>
+      <link>https://www.6sigmastudy.com/classes/six-sigma-yellow-belt-training</link>
+      <description>Free instructor-led preparation and online certification exam (40 questions, 60 minutes); free retakes and electronic certificate after passing. Check registration and class availability. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.</description>
+      <category>Project management &amp; agile</category>
+      <category>6sigmastudy</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:10</guid>
+      <pubDate>Mon, 14 Dec 2026 15:41:14 GMT</pubDate>
+    </item>
     <item>
       <title>New opportunity: 12 Days of Learning – Cisco Associate exam voucher giveaway (Cisco)</title>
       <link>https://learnwith.cisco.com/12-days-of-learning-giveaway.html</link>

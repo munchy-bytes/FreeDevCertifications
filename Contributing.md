@@ -1,6 +1,6 @@
 # Contributing
 
-We welcome contributions from the community! If you'd like to submit a new professional certification exam **provided by TECH companies**,
+We welcome contributions from the community! If you'd like to submit a professional certification from a technology provider, professional association, standards body, university or other credible credential issuer,
 please make a pull request directly and we'll review it.
 
 If you'd like to suggest a change to the data or the way it's organized here, please one up an issue
@@ -11,6 +11,8 @@ Please note we have a code of conduct. Follow it in all your interactions with t
 ## Credential inclusion policy
 
 FreeDevCertifications is a directory of free professional certifications and substantive professional credentials, not a general online-course directory. Apply this policy to all new entries, including automated maintenance.
+
+**Subject scope:** Scope includes computer science, IT, project/program management, agile and Scrum, management information systems (MIS), business analysis, IT service management, enterprise systems (ERP/CRM), IT governance, audit/risk, process improvement and digital transformation. Professional associations, standards bodies, universities and other credible issuers qualify as well as technology companies; unrelated general management credentials are outside the scope. These subject rules apply equally to the free and discount catalogs. The existing professional-credential and cost rules remain mandatory.
 
 - Include professional certification exams and verified full exam vouchers, including limited-time and eligibility-based offers. Official no-purchase-required exam voucher giveaways may be included as Conditional voucher only when the prize covers the full exam fee; clearly disclose random selection, prize count, eligibility and deadlines. Do not feature giveaways as guaranteed free exams.
 - Include course-based credentials only when the issuing provider explicitly presents the credential itself as a professional certificate or professional certification (for example, a Coursera Professional Certificate, ACM Certified Reviewer, or Elsevier Certified Peer Reviewer). The entire required credential pathway, including any assessment and issuance fee, must be available at no cost under the stated eligibility conditions.

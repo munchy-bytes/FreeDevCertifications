@@ -1,10 +1,10 @@
 # FREE Professional Certification Exams
 
-Professional certification helps demonstrate knowledge and skills, build credibility, and open career opportunities. Exam fees can be a barrier for students and developers. This community-maintained list brings together certification exams and assessed credentials that can be earned at no cost. I hope it helps someone find a better opportunity. Contributions are always welcome!
+Professional certification helps demonstrate knowledge and skills, build credibility, and open career opportunities. Exam fees can be a barrier for students, developers, project managers, business analysts and IT professionals. This community-maintained list brings together certification exams and assessed credentials that can be earned at no cost. I hope it helps someone find a better opportunity. Contributions are always welcome!
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 14, 2026, 11:11 UTC**
+**Last updated: December 14, 2026, 15:41 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Certification discounts](https://munchy-bytes.github.io/FreeDevCertifications/discounts.html)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)** · **[Email updates via follow.it](https://follow.it/freedevcertifications-munchy-bytes?leanpub)**
 
@@ -16,7 +16,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 Credential classifications distinguish exam-based certifications, voucher-dependent exams, lab-based microcredentials, assessed/course-based certificates, and multi-credential catalogs. A listing is not necessarily a single exam. Dates below are as reviewed December 12, 2026; the website automatically moves expired dated offers to its archive.
 
-**Scope:** Include professional certification exams, fully funded vouchers, provider-designated professional certificates and certifications, standalone professional skills assessments and professional microcredentials. Ordinary online-course completion or participation certificates and training-only badges are out of scope, even if the course has an assessment. See [the inclusion policy](Contributing.md#credential-inclusion-policy).
+**Scope:** Scope includes computer science, IT, project/program management, agile and Scrum, management information systems (MIS), business analysis, IT service management, enterprise systems (ERP/CRM), IT governance, audit/risk, process improvement and digital transformation. Professional associations, standards bodies, universities and other credible issuers qualify as well as technology companies; unrelated general management credentials are outside the scope. Include professional certification exams, fully funded vouchers, provider-designated professional certificates and certifications, standalone professional skills assessments and professional microcredentials. Ordinary online-course completion or participation certificates and training-only badges are out of scope, even if the course has an assessment. See [the inclusion policy](Contributing.md#credential-inclusion-policy).
 
 ## Free certification exams
 
@@ -39,8 +39,9 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | Oracle | [Oracle Multicloud Foundations Associate](https://learn.oracle.com/ols/learning-path/become-an-oracle-multicloud-foundations-associate/163512/166469) | AI & cloud | Foundations-level multicloud certification. |
 | Oracle | [Oracle AI Database Foundations Associate](https://learn.oracle.com/ols/learning-path/become-an-oracle-ai-database-foundations-associate/146553/162213) | Data & databases | Foundations-level AI database certification. |
 | Google Skillshop | [Google Analytics Certification](https://skillshop.docebosaas.com/pages/17/certifications) | Business & marketing | Google Analytics measurement certification; distinct from Google Cloud professional exams. |
-| SCRUMstudy | [Scrum Fundamentals Certified (SFC™)](https://www.scrumstudy.com/certification/scrum-fundamentals-certified) | Software development | Free online, unproctored 40-question exam (60 minutes); free retakes and electronic certificate for successful candidates. No prerequisites; lifetime validity. |
+| SCRUMstudy | [Scrum Fundamentals Certified (SFC™)](https://www.scrumstudy.com/certification/scrum-fundamentals-certified) | Project management & agile | Free online, unproctored 40-question exam (60 minutes); free retakes and electronic certificate for successful candidates. No prerequisites; lifetime validity. |
 | Plesk | [Plesk Obsidian Professional Certification](https://university.plesk.com/courses/) | AI & cloud | Professional hosting administration certification. Complete the relevant training and pass the online exam. Plesk publishes a free certification policy; confirm current enrollment terms in the portal. |
+| 6sigmastudy | [Six Sigma Yellow Belt (SSYB™)](https://www.6sigmastudy.com/classes/six-sigma-yellow-belt-training) | Project management & agile | Free instructor-led preparation and online certification exam (40 questions, 60 minutes); free retakes and electronic certificate after passing. Check registration and class availability. |
 
 ## Current occasional free exams
 
@@ -104,6 +105,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | HubSpot Academy | [Certification catalog](https://academy.hubspot.com/certification-overview) | Business & marketing | Digital marketing and sales. Select only credentials whose exercises do not require paid subscriptions. |
 | Google Skillshop | [Google Ads certifications](https://skillshop.docebosaas.com/pages/17/certifications) | Business & marketing | Foundational product-specific Google Ads assessments; advanced professional certifications are not publicly available. |
 | Boomi | [Boomi Training & Certification](https://boomi.com/services/training/) | Data & databases | Free Boomi certification paths, including Associate and Professional Integration Developer. Register with a Boomi Community or Platform account; select certification paths rather than training-only courses. |
+| SAP | [SAP Learning Hub, student edition](https://learning.sap.com/free-student-edition) | MIS & IT management | Verified university students and faculty can access the free student edition with two SAP certification exam attempts, including enterprise systems and ERP pathways. Twelve months of access; free renewal while eligible. Verify current academic status with university-linked email or documentation; additional attempts outside the included allowance may cost money. |
 
 ## Existing vouchers only
 

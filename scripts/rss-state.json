@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "serial": 9,
+  "serial": 11,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -337,6 +337,16 @@
       "fingerprint": "[\"Conditional voucher\",\"2026-12-01\",\"2027-02-01\",\"2028-01-31\",100,\"free entry age 18 one entry per person 12 randomly selected winners only geographic government cisco affiliation and employer restrictions subject to official rules\",\"2027-02-02T08:00:00Z\"]",
       "relevant": true
     },
+    "6sigmastudy|Six Sigma Yellow Belt (SSYB™)": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "SAP|SAP Learning Hub, student edition": {
+      "active": true,
+      "fingerprint": "[\"Credential catalog\",\"\",\"\",\"\",null,\"free renewal while eligible|verified university students and faculty can access the free student edition with two sap certification exam attempts including enterprise systems and erp pathways\"]",
+      "relevant": true
+    },
     "IBM SkillsBuild|Cybersecurity Fundamentals": {
       "active": false,
       "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"\"]",
@@ -369,6 +379,24 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:11",
+      "title": "New opportunity: SAP Learning Hub, student edition (SAP)",
+      "link": "https://learning.sap.com/free-student-edition",
+      "description": "Verified university students and faculty can access the free student edition with two SAP certification exam attempts, including enterprise systems and ERP pathways. Twelve months of access; free renewal while eligible. Verify current academic status with university-linked email or documentation; additional attempts outside the included allowance may cost money. Credential type: Credential catalog. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "MIS & IT management",
+      "provider": "SAP",
+      "date": "2026-12-14T15:41:14.031Z"
+    },
+    {
+      "id": "urn:freedevcertifications:event:10",
+      "title": "New opportunity: Six Sigma Yellow Belt (SSYB™) (6sigmastudy)",
+      "link": "https://www.6sigmastudy.com/classes/six-sigma-yellow-belt-training",
+      "description": "Free instructor-led preparation and online certification exam (40 questions, 60 minutes); free retakes and electronic certificate after passing. Check registration and class availability. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "Project management & agile",
+      "provider": "6sigmastudy",
+      "date": "2026-12-14T15:41:14.031Z"
+    },
     {
       "id": "urn:freedevcertifications:event:9",
       "title": "New opportunity: 12 Days of Learning – Cisco Associate exam voucher giveaway (Cisco)",

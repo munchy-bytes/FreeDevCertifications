@@ -431,7 +431,7 @@ window.CATALOG = {
     [
       "SCRUMstudy",
       "Scrum Fundamentals Certified (SFC™)",
-      "Software development",
+      "Project management & agile",
       "Free exam",
       "Free online, unproctored 40-question exam (60 minutes); free retakes and electronic certificate for successful candidates. No prerequisites; lifetime validity.",
       "https://www.scrumstudy.com/certification/scrum-fundamentals-certified"
@@ -476,6 +476,22 @@ window.CATALOG = {
         "terms": "https://learnwith.cisco.com/rs/564-WHV-323/images/12-days-of-learning-terms-and-conditions.pdf?version=0",
         "eligibility": "Free entry; age 18+; one entry per person; 12 randomly selected winners only; geographic, government, Cisco-affiliation and employer restrictions; subject to official rules"
       }
+    ],
+    [
+      "6sigmastudy",
+      "Six Sigma Yellow Belt (SSYB™)",
+      "Project management & agile",
+      "Free exam",
+      "Free instructor-led preparation and online certification exam (40 questions, 60 minutes); free retakes and electronic certificate after passing. Check registration and class availability.",
+      "https://www.6sigmastudy.com/classes/six-sigma-yellow-belt-training"
+    ],
+    [
+      "SAP",
+      "SAP Learning Hub, student edition",
+      "MIS & IT management",
+      "Credential catalog",
+      "Verified university students and faculty can access the free student edition with two SAP certification exam attempts, including enterprise systems and ERP pathways. Twelve months of access; free renewal while eligible. Verify current academic status with university-linked email or documentation; additional attempts outside the included allowance may cost money.",
+      "https://learning.sap.com/free-student-edition"
     ]
   ],
   "archive": [
@@ -597,13 +613,15 @@ window.CATALOG = {
       "2026"
     ]
   ],
-  "updatedAt": "2026-12-14T11:11:02.599Z",
+  "updatedAt": "2026-12-14T15:41:14.031Z",
   "addedOn": {
     "UK Government Digital Service|Get Tech Certified 2026": "2026-12-12",
     "Boomi|Boomi Training & Certification": "2026-12-13",
     "SCRUMstudy|Scrum Fundamentals Certified (SFC™)": "2026-12-13",
     "Plesk|Plesk Obsidian Professional Certification": "2026-12-13",
     "CertiProf|AI Foundation Microcredential (AIFM™)": "2026-12-13",
-    "Cisco|12 Days of Learning – Cisco Associate exam voucher giveaway": "2026-12-14"
+    "Cisco|12 Days of Learning – Cisco Associate exam voucher giveaway": "2026-12-14",
+    "6sigmastudy|Six Sigma Yellow Belt (SSYB™)": "2026-12-14",
+    "SAP|SAP Learning Hub, student edition": "2026-12-14"
   }
 };

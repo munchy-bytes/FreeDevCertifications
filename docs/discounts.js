@@ -219,6 +219,63 @@ window.DISCOUNT_CATALOG = {
       "sources": [
         "https://www.sap.com/events/teched/virtual.html?url_id=ctabutton-glo-sap-splash"
       ]
+    },
+    {
+      "id": "pmi-member-pricing",
+      "provider": "PMI",
+      "domain": "pmi.org",
+      "title": "PMI certification member pricing",
+      "category": "Project management & agile",
+      "kind": "Membership benefit",
+      "percent": null,
+      "savings": "Member pricing",
+      "cost": "Varies by exam and location; membership dues are separate",
+      "eligibility": "PMI members meeting the selected credential prerequisites (e.g. PMP, CAPM or PMI-ACP).",
+      "redeem": "Sign in with active membership and compare member versus non-member exam pricing at checkout; PMI advertises up to 30% on eligible certification, renewal and eLearning benefits.",
+      "url": "https://www.pmi.org/shop/us/p-/membership/pmi-membership/101010-101662",
+      "sources": [
+        "https://www.pmi.org/certifications/certified-associate-capm/",
+        "https://www.pmi.org/certifications/project-management-pmp/"
+      ],
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "iiba-year-end-2026",
+      "provider": "IIBA",
+      "domain": "iiba.org",
+      "title": "Year-end certification exam promotion",
+      "category": "MIS & IT management",
+      "kind": "Limited-time promotion",
+      "percent": 20,
+      "savings": "20% off",
+      "cost": "80% of eligible exam price; application fees not discounted",
+      "eligibility": "Individual members and non-members buying eligible exams (ECBA, CCBA, CBAP, AAC, CBDA, CCA, CPOA), qualifying packages or rewrites; excludes application fees and bulk purchases.",
+      "redeem": "Automatic checkout discount, no code required. Purchase by December 31, 2026, 11:59 PM Eastern Time; schedule according to purchased exam eligibility window.",
+      "opens": "2026-10-29",
+      "claimBy": "2026-12-31",
+      "url": "https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/",
+      "sources": [
+        "https://www.iiba.org/business-analysis-certifications/iiba-certifications/"
+      ],
+      "verified": "2026-12-14"
+    },
+    {
+      "id": "isaca-member-exams",
+      "provider": "ISACA",
+      "domain": "isaca.org",
+      "title": "CISA, CISM, CGEIT and CRISC member exam pricing",
+      "category": "MIS & IT management",
+      "kind": "Membership benefit",
+      "percent": null,
+      "savings": "$185 exam savings",
+      "cost": "US$575 member vs US$760 non-member exam; application US$50, membership dues and maintenance fees separate",
+      "eligibility": "ISACA members; individual certification experience and application requirements still apply.",
+      "redeem": "Register at the member price while membership is active. Compare all costs, including dues and required maintenance, before enrolling.",
+      "url": "https://support.isaca.org/s/article/What-are-all-of-the-possible-costs-associated-with-becoming-CISA-CISM-CGEIT-CRISC-certified-1597877239642",
+      "sources": [
+        "https://www.isaca.org/credentialing/cism"
+      ],
+      "verified": "2026-12-14"
     }
   ]
 };

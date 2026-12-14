@@ -35,7 +35,8 @@ window.LIBRARY_MEDIA = {
     "Boomi": "boomi.com",
     "SCRUMstudy": "scrumstudy.com",
     "Plesk": "plesk.com",
-    "CertiProf": "certiprof.com"
+    "CertiProf": "certiprof.com",
+    "6sigmastudy": "6sigmastudy.com"
   },
   "credentials": {
     "Neo4j Certified Professional": {
