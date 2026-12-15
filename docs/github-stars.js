@@ -17,7 +17,7 @@
       const title="GitHub stars · Cached count recorded "+stamp+" UTC";
       for(const node of nodes){node.textContent=count;node.title=title;node.hidden=false;}
       if(metric)metric.title=title;
-      if(ribbon){ribbon.setAttribute("aria-label","Star FreeDevCertifications on GitHub ("+count+" stars)");ribbon.title=title+" · Star this project";}
+      if(ribbon){ribbon.setAttribute("aria-label","Star Free Dev Certifications on GitHub ("+count+" stars)");ribbon.title=title+" · Star this project";}
     })
     .catch(()=>{if(metric)metric.title="GitHub star count temporarily unavailable";});
 })();
