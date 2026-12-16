@@ -495,3 +495,7 @@ nav .memorial-nav:focus-visible{outline-color:var(--memorial-rose-ink)}
 @media(max-width:800px){.secondary-hero{grid-template-columns:1fr}.secondary-hero-stat{grid-template-columns:minmax(85px,40%) minmax(0,1fr);align-items:center;padding:14px 16px;gap:12px}.secondary-hero-art{max-height:120px}.secondary-stat-copy strong{font-size:2.8rem}.secondary-stat-copy>span{font-size:.9rem}}
 @media(max-width:420px){.secondary-hero-stat{grid-template-columns:minmax(70px,35%) minmax(0,1fr);gap:10px;padding:12px}.secondary-stat-copy strong{font-size:2.3rem}.secondary-stat-copy>small{font-size:.7rem}}
 @media print{.fdc-motion{display:none!important}}
+
+/* One brief tulip sway on entry; follows the site's effective motion preference. */
+@keyframes mb-memorial-flower-sway{0%,100%{transform:rotate(0)}20%{transform:rotate(-10deg)}40%{transform:rotate(8deg)}60%{transform:rotate(-5deg)}80%{transform:rotate(3deg)}}
+:root[data-motion="on"] .memorial-nav>svg{transform-origin:50% 88%;animation:mb-memorial-flower-sway .85s ease-in-out .45s 1 both}
