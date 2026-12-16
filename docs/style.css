@@ -496,6 +496,8 @@ nav .memorial-nav:focus-visible{outline-color:var(--memorial-rose-ink)}
 @media(max-width:420px){.secondary-hero-stat{grid-template-columns:minmax(70px,35%) minmax(0,1fr);gap:10px;padding:12px}.secondary-stat-copy strong{font-size:2.3rem}.secondary-stat-copy>small{font-size:.7rem}}
 @media print{.fdc-motion{display:none!important}}
 
-/* One brief tulip sway on entry; follows the site's effective motion preference. */
-@keyframes mb-memorial-flower-sway{0%,100%{transform:rotate(0)}20%{transform:rotate(-10deg)}40%{transform:rotate(8deg)}60%{transform:rotate(-5deg)}80%{transform:rotate(3deg)}}
-:root[data-motion="on"] .memorial-nav>svg{transform-origin:50% 88%;animation:mb-memorial-flower-sway .85s ease-in-out .45s 1 both}
+/* Two noticeable, finite tulip gestures and a soft halo; honors the site's effective motion preference. */
+@keyframes mb-memorial-flower-sway{0%,42%,58%,100%{transform:rotate(0) scale(1)}7%,65%{transform:rotate(-22deg) scale(1.13)}14%,72%{transform:rotate(20deg) scale(1.15)}21%,79%{transform:rotate(-15deg) scale(1.1)}28%,86%{transform:rotate(11deg) scale(1.06)}35%,93%{transform:rotate(-5deg) scale(1.02)}}
+@keyframes mb-memorial-flower-halo{0%,42%,58%,100%{box-shadow:0 0 0 0 rgba(193,103,75,0)}10%,68%{box-shadow:0 0 0 3px rgba(193,103,75,.42),0 0 9px rgba(193,103,75,.25)}32%,90%{box-shadow:0 0 0 8px rgba(193,103,75,0),0 0 15px rgba(193,103,75,0)}}
+:root[data-motion="on"] .memorial-nav{animation:mb-memorial-flower-halo 2.6s ease-out .65s 1}
+:root[data-motion="on"] .memorial-nav>svg{transform-origin:50% 78%;animation:mb-memorial-flower-sway 2.6s ease-in-out .65s 1}
