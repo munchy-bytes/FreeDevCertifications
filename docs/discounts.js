@@ -204,19 +204,20 @@ window.DISCOUNT_CATALOG = {
       "id": "sap-teched-2026",
       "provider": "SAP",
       "domain": "sap.com",
-      "title": "SAP TechEd 2026 certification promotion",
+      "title": "SAP TechEd and SAP Connect 2026 certification codes",
       "category": "Enterprise software",
-      "kind": "Event benefit",
+      "kind": "Existing vouchers only",
       "percent": 25,
       "savings": "25% off",
       "cost": "75% of price of eligible two-attempt certification booking",
-      "eligibility": "SAP TechEd or Tour stop registrants/attendees; qualifying registration required.",
-      "redeem": "Use the official attendee benefit to purchase a two-attempt certification booking by December 31, 2026. Exam redemption follows purchase terms.",
+      "eligibility": "For SAP TechEd, TechEd Tour or SAP Connect participants who received a promotional code in their registration confirmation email. No new code claims are listed.",
+      "redeem": "Use your event code by December 31, 2026 to save 25% on a two-attempt SAP Certification booking. Check your confirmation email for terms and your booking for the exam deadline.",
       "url": "https://learning.sap.com/teched?url_id=text-sapcommunity-prdteng-TechEd-LSC",
-      "claimBy": "2026-12-31",
-      "verified": "2026-12-14",
+      "redeemBy": "2026-12-31",
+      "verified": "2026-12-17",
       "sources": [
-        "https://www.sap.com/events/teched/virtual.html?url_id=ctabutton-glo-sap-splash"
+        "https://www.sap.com/events/teched/virtual.html?url_id=ctabutton-glo-sap-splash",
+        "https://learning.sap.com/connect"
       ]
     },
     {

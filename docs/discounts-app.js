@@ -1,7 +1,7 @@
 (()=>{"use strict";
 const data=window.DISCOUNT_CATALOG,$=id=>document.getElementById(id),now=new Date(),today=now.toISOString().slice(0,10);
 const el=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x};
-const expired=(o,day)=>Boolean(o.status==="Expired"||o.examBy&&o.examBy<day||o.claimBy&&o.claimBy<day&&!o.examBy&&o.kind!=="Existing vouchers only");
+const expired=(o,day)=>Boolean(o.status==="Expired"||o.redeemBy&&o.redeemBy<day||o.examBy&&o.examBy<day||o.claimBy&&o.claimBy<day&&!o.examBy&&o.kind!=="Existing vouchers only");
 const effective=(o,day)=>o.claimBy&&o.claimBy<day&&!expired(o,day)&&o.kind!=="Existing vouchers only"?{...o,kind:"Existing vouchers only"}:o;
 const active=data.offers.filter(o=>!expired(o,today)&&(!o.opens||o.opens<=today)).map(o=>effective(o,today)),past=data.offers.filter(o=>expired(o,today));
 const dayNum=s=>/^\d{4}-\d{2}-\d{2}$/.test(s||"")?Date.parse(s+"T00:00:00Z")/86400000:NaN;
@@ -10,7 +10,7 @@ const date=s=>new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"short",year:
 const shortDate=s=>new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"short",timeZone:"UTC"}).format(new Date(s+"T00:00:00Z"));
 const added=o=>(data.addedOn||{})[o.id];
 const isNew=o=>o.kind!=="Existing vouchers only"&&Number.isFinite(days(added(o)))&&days(added(o))<=0&&days(added(o))>-14;
-function deadline(o){if(o.kind!=="Existing vouchers only"&&o.claimBy&&days(o.claimBy)>=0)return {date:o.claimBy,label:"Claim by"};if(o.examBy&&days(o.examBy)>=0)return {date:o.examBy,label:"Exam by"};return null}
+function deadline(o){if(o.redeemBy&&days(o.redeemBy)>=0)return {date:o.redeemBy,label:"Redeem by"};if(o.kind!=="Existing vouchers only"&&o.claimBy&&days(o.claimBy)>=0)return {date:o.claimBy,label:"Claim by"};if(o.examBy&&days(o.examBy)>=0)return {date:o.examBy,label:"Exam by"};return null}
 const ending=o=>{const d=deadline(o);return !!d&&days(d.date)<=30};
 const categoryTone={"Networking":"teal","Cloud & AI":"violet","Cloud & systems":"violet","AI & cloud":"violet","Data & AI":"blue","Data & databases":"blue","Enterprise software":"amber","Project management & agile":"teal","MIS & IT management":"blue","Cybersecurity":"rose","Software development":"green","Education & AI literacy":"teal","Business & marketing":"amber","All":"slate"};
 const glyph={"Networking":"◇","Cloud & AI":"✳","Cloud & systems":"✳","AI & cloud":"✳","Data & AI":"▤","Data & databases":"▤","Enterprise software":"▦","Project management & agile":"✓","MIS & IT management":"▦","Cybersecurity":"◇","Software development":"‹/›","Education & AI literacy":"▰","Business & marketing":"↗","All":"▦"};
@@ -35,7 +35,7 @@ function card(o,historical=false){
   const cost=el("p","discount-cost");cost.append(el("strong","","Pay: "),document.createTextNode(o.cost));
   body.append(top,el("h3","",o.title),cost);
   const timing=el("dl","discount-timing");
-  const dates=[...(o.claimBy?[[o.kind==="Partial scholarship"?"Apply by":"Claim / qualify by",date(o.claimBy)]]:[]),...(o.examBy?[["Exam by",date(o.examBy)]]:[]),...(!o.examBy&&o.kind==="Existing vouchers only"?[["Exam by","Check your issued voucher"]]:[]),...(!o.examBy&&!o.claimBy&&o.kind!=="Existing vouchers only"?[["Deadline","No fixed date published"]]:[])];
+  const dates=[...(o.redeemBy?[["Redeem by",date(o.redeemBy)]]:[]),...(o.claimBy?[[o.kind==="Partial scholarship"?"Apply by":"Claim / qualify by",date(o.claimBy)]]:[]),...(o.examBy?[["Exam by",date(o.examBy)]]:[]),...(!o.examBy&&o.kind==="Existing vouchers only"?[["Exam by","Check your issued voucher"]]:[]),...(!o.examBy&&!o.claimBy&&o.kind!=="Existing vouchers only"?[["Deadline","No fixed date published"]]:[])];
   for(const [label,value] of dates){const row=el("div","discount-timing-row");row.append(el("dt","",label),el("dd","",value));timing.append(row)}
   body.append(timing);
   if(!historical){const d=deadline(o);if(ending(o)&&d){const n=days(d.date);body.append(el("p","catalog-deadline",d.label+" · "+(n===0?"Today":n===1?"1 day left":n+" days left")+(o.kind==="Existing vouchers only"?" · Existing vouchers only":"")))}}

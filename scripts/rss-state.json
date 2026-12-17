@@ -679,8 +679,8 @@
     },
     "sap-teched-2026": {
       "active": true,
-      "relevant": true,
-      "fingerprint": "[\"Event benefit\",25,\"25 off\",\"75 of price of eligible two attempt certification booking\",\"sap teched or tour stop registrants attendees qualifying registration required\",\"use the official attendee benefit to purchase a two attempt certification booking by december 31 2026 exam redemption follows purchase terms\",\"\",\"2026-12-31\",\"\",\"\"]"
+      "relevant": false,
+      "fingerprint": "[\"Existing vouchers only\",25,\"25 off\",\"75 of price of eligible two attempt certification booking\",\"for sap teched teched tour or sap connect participants who received a promotional code in their registration confirmation email no new code claims are listed\",\"use your event code by december 31 2026 to save 25 on a two attempt sap certification booking check your confirmation email for terms and your booking for the exam deadline\",\"\",\"\",\"\",\"\"]"
     },
     "pmi-member-pricing": {
       "active": true,

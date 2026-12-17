@@ -13,10 +13,10 @@ for(const o of catalog.offers){
   assert.ok(o.percent===null||Number.isFinite(o.percent)&&o.percent>0&&o.percent<100,o.id);
   for(const k of ["id","provider","domain","title","category","kind","savings","cost","eligibility","redeem","url","verified"])assert.ok(typeof o[k]==="string"&&o[k].trim(),o.id+" "+k);
   assert.equal(new URL(o.url).protocol,"https:");
-  for(const k of ["opens","claimBy","examBy","verified"])if(o[k])assert.match(o[k],/^\d{4}-\d{2}-\d{2}$/);
+  for(const k of ["opens","claimBy","redeemBy","examBy","verified"])if(o[k])assert.match(o[k],/^\d{4}-\d{2}-\d{2}$/);
 }
 const day=new Date().toISOString().slice(0,10);
-const active=catalog.offers.filter(o=>!(o.status==="Expired"||o.examBy&&o.examBy<day||o.claimBy&&o.claimBy<day&&!o.examBy&&o.kind!=="Existing vouchers only")&&(!o.opens||o.opens<=day));
+const active=catalog.offers.filter(o=>!(o.status==="Expired"||o.redeemBy&&o.redeemBy<day||o.examBy&&o.examBy<day||o.claimBy&&o.claimBy<day&&!o.examBy&&o.kind!=="Existing vouchers only")&&(!o.opens||o.opens<=day));
 const server=createServer((req,res)=>{
   const pathname=new URL(req.url,"http://localhost").pathname;
   const file=path.resolve(root,"."+ (pathname==="/"?"/index.html":pathname));
@@ -66,7 +66,7 @@ try{
  assert.equal(await p.locator("#cards .discount-card").count(),active.filter(o=>o.kind!=="Existing vouchers only"&&(!o.claimBy||o.claimBy>=day)&&diff(added(o))>=0&&diff(added(o))<14).length);
  await p.locator('.spotlight-button[data-mode="new"]').click();
  await p.locator('.spotlight-button[data-mode="ending"]').click();
- const deadline=o=>o.kind!=="Existing vouchers only"&&o.claimBy&&o.claimBy>=day?o.claimBy:o.examBy&&o.examBy>=day?o.examBy:null;
+ const deadline=o=>o.redeemBy&&o.redeemBy>=day?o.redeemBy:o.kind!=="Existing vouchers only"&&o.claimBy&&o.claimBy>=day?o.claimBy:o.examBy&&o.examBy>=day?o.examBy:null;
  assert.equal(await p.locator("#cards .discount-card").count(),active.filter(o=>deadline(o)&&diff(deadline(o))>=-30).length);
  await p.click("#reset");
  await p.locator('#view button[data-view="list"]').click();assert.equal(await p.locator("#cards").evaluate(x=>x.classList.contains("list-view")),true);
