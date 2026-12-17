@@ -549,7 +549,7 @@ window.CATALOG = {
       "Data & databases",
       "Discontinued",
       "Registration ended June 10, 2024; program ended June 30, 2024; badges expired December 31, 2024.",
-      "https://redis.io/university/certification/",
+      "https://redis.io/tutorials/university/",
       "2024"
     ],
     [
