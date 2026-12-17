@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 27,
+  "serial": 28,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -385,6 +385,16 @@
   },
   "events": [
     {
+      "id": "urn:freedevcertifications:event:28",
+      "title": "[Discount] Discount available: Year-end certification exam discount (GLIDE26) (Linux Foundation)",
+      "link": "https://training.linuxfoundation.org/blog/glide-into-a-season-of-learning-save-40-sitewide/",
+      "description": "Discounted professional credential — not free. 40% off. Remaining cost: 60% of the eligible certification price. Eligibility: Individual buyers making new purchases only. No retroactive discounts, transfers, resale or combined offers. Orders of five or more units of the same product using the same payment method are cancelled. How to claim / redeem: Enter GLIDE26 at checkout by December 18, 2026 at 23:59 UTC. Confirm the discount on your chosen certification before paying. This is a purchase cutoff, not an exam deadline. Claim deadline: 2026-12-18. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "Linux Foundation",
+      "date": "2026-12-17T13:55:19.983Z",
+      "opportunityType": "Discount"
+    },
+    {
       "id": "urn:freedevcertifications:event:27",
       "title": "[Free] New opportunity: Certification Sponsorship Program (Nammiskills)",
       "link": "https://www.nammiskills.org/faq?iseq1=false&lng=en",
@@ -701,6 +711,11 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Academic pricing\",null,\"student discount\",\"standard tuition us 2 967 student discount amount and final payable price not published confirm any additional fees\",\"students applying to the machine learning specialization python fundamentals and familiarity with python data libraries expected confirm student eligibility and cohort availability directly\",\"apply through the official program page and request a written student price before payment program includes capstone projects and a zaka issued certification external certnexus certification is a separate opportunity and exam fees are not confirmed as included\",\"\",\"\",\"\",\"\"]"
+    },
+    "lf-glide26": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Promotion code\",40,\"40 off\",\"60 of the eligible certification price\",\"individual buyers making new purchases only no retroactive discounts transfers resale or combined offers orders of five or more units of the same product using the same payment method are cancelled\",\"enter glide26 at checkout by december 18 2026 at 23 59 utc confirm the discount on your chosen certification before paying this is a purchase cutoff not an exam deadline\",\"2026-12-15\",\"2026-12-18\",\"\",\"\"]"
     }
   }
 }

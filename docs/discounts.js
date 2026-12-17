@@ -291,6 +291,23 @@ window.DISCOUNT_CATALOG = {
       "redeem": "Apply through the official program page and request a written student price before payment. Program includes capstone projects and a ZAKA-issued certification; external CertNexus certification is a separate opportunity and exam fees are not confirmed as included.",
       "url": "https://zaka.ai/machine-learning/",
       "verified": "2026-12-14"
+    },
+    {
+      "id": "lf-glide26",
+      "provider": "Linux Foundation",
+      "domain": "linuxfoundation.org",
+      "title": "Year-end certification exam discount (GLIDE26)",
+      "category": "Cloud & systems",
+      "kind": "Promotion code",
+      "percent": 40,
+      "savings": "40% off",
+      "cost": "60% of the eligible certification price",
+      "eligibility": "Individual buyers making new purchases only. No retroactive discounts, transfers, resale or combined offers. Orders of five or more units of the same product using the same payment method are cancelled.",
+      "redeem": "Enter GLIDE26 at checkout by December 18, 2026 at 23:59 UTC. Confirm the discount on your chosen certification before paying. This is a purchase cutoff, not an exam deadline.",
+      "url": "https://training.linuxfoundation.org/blog/glide-into-a-season-of-learning-save-40-sitewide/",
+      "opens": "2026-12-15",
+      "claimBy": "2026-12-18",
+      "verified": "2026-12-17"
     }
   ],
   "addedOn": {
@@ -310,6 +327,7 @@ window.DISCOUNT_CATALOG = {
     "pmi-member-pricing": "2026-12-14",
     "iiba-year-end-2026": "2026-12-14",
     "isaca-member-exams": "2026-12-14",
-    "zaka-ml-student": "2026-12-14"
+    "zaka-ml-student": "2026-12-14",
+    "lf-glide26": "2026-12-17"
   }
 };
