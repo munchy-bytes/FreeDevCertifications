@@ -149,77 +149,11 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   dialog.addEventListener("close",()=>trigger.focus());
 })();
 
-// Optional first-party consent for GA4 usage measurement. Shared by Discover and Archive.
-// No analytics tracking library or tracking events are sent before opt-in.
+// Catalog interaction analytics use the shared community consent and tag.
 (function(){
   "use strict";
-  const id="G-KPLMJVE136",key="fdc-analytics-consent-v1",page=document.body.dataset.page||"directory";
-  const disableKey="ga-disable-"+id;
-  let choice=null,started=false,searchTimer;
-  try{choice=localStorage.getItem(key)}catch(e){}
-  const footer=document.querySelector(".footer-meta");
-  if(!footer)return;
-  const panel=document.createElement("section");
-  panel.className="analytics-consent";
-  panel.id="analytics-consent";
-  panel.hidden=true;
-  panel.setAttribute("aria-label","Optional analytics");
-  const copy=document.createElement("div");
-  copy.className="analytics-consent-copy";
-  const description=document.createElement("span");
-  description.textContent="Allow optional Google Analytics cookies to measure visits and catalog interactions? Public statistics remain visible if you decline; your own visit will not be included in GA4.";
-  const info=document.createElement("a");
-  info.href="https://policies.google.com/technologies/partner-sites";
-  info.target="_blank";info.rel="noopener noreferrer";
-  info.textContent="Privacy details ↗";
-  copy.append(description,info);
-  const controls=document.createElement("div");
-  controls.className="analytics-consent-actions";
-  const button=(label,cls)=>{const b=document.createElement("button");b.type="button";b.className=cls;b.textContent=label;return b};
-  const accept=button("Allow","analytics-choice"),decline=button("Decline","analytics-choice");
-  controls.append(accept,decline);panel.append(copy,controls);document.body.append(panel);
-  const settings=button("Privacy settings","analytics-settings");
-  settings.setAttribute("aria-expanded","false");
-  settings.setAttribute("aria-controls",panel.id);
-  const rssGroup=footer.querySelector(".footer-rss-group");
-  const privacyIcon=document.createElementNS("http://www.w3.org/2000/svg","svg");
-  for(const [k,v] of Object.entries({viewBox:"0 0 24 24",width:"16",height:"16",fill:"none",stroke:"currentColor","stroke-width":"1.7","stroke-linecap":"round","stroke-linejoin":"round","aria-hidden":"true"}))privacyIcon.setAttribute(k,v);
-  const shield=document.createElementNS("http://www.w3.org/2000/svg","path");shield.setAttribute("d","M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z");privacyIcon.append(shield);settings.prepend(privacyIcon);
-  footer.insertBefore(settings,rssGroup);
-  function show(open){panel.hidden=!open;settings.setAttribute("aria-expanded",String(open));document.body.classList.toggle("analytics-consent-open",open)}
-  function persist(value){choice=value;try{localStorage.setItem(key,value)}catch(e){}}
-  function start(){
-    if(started||choice!=="granted")return;
-    started=true;window[disableKey]=false;
-    window.dataLayer=window.dataLayer||[];
-    window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};
-    window.gtag("consent","default",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
-    window.gtag("js",new Date());
-    window.gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false,cookie_prefix:"fdc",cookie_path:"/FreeDevCertifications/"});
-    const script=document.createElement("script");script.async=true;script.src="https://www.googletagmanager.com/gtag/js?id="+encodeURIComponent(id);document.head.append(script);
-  }
-  function stop(){
-    window[disableKey]=true;
-    clearTimeout(searchTimer);
-    if(started&&window.gtag)window.gtag("consent","update",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
-    for(const cookie of document.cookie.split(";")){
-      const name=cookie.trim().split("=")[0];
-      if(/^fdc_ga(?:_|$)/.test(name)){
-        for(const path of ["/","/FreeDevCertifications/"]){
-          document.cookie=name+"=; Max-Age=0; path="+path;
-          document.cookie=name+"=; Max-Age=0; path="+path+"; domain="+location.hostname;
-        }
-      }
-    }
-  }
-  function send(event,params={}){
-    if(choice==="granted"&&started&&window.gtag)window.gtag("event",event,{...params,catalog_page:page,send_to:id});
-  }
-  accept.addEventListener("click",()=>{const reload=started&&choice==="denied";persist("granted");show(false);if(reload){location.reload();return}start()});
-  decline.addEventListener("click",()=>{persist("denied");stop();show(false)});
-  settings.addEventListener("click",()=>{show(panel.hidden);if(!panel.hidden)accept.focus()});
-  show(choice!=="granted"&&choice!=="denied");
-  if(choice==="granted")start();else window[disableKey]=true;
+  let searchTimer;
+  function send(event,params={}){window.MBAnalytics?.trackCatalog(event,params);}
   document.addEventListener("click",event=>{
     const target=event.target instanceof Element?event.target:null;if(!target)return;
     const cat=target.closest("#categories .cat");
@@ -239,7 +173,7 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   }
   document.getElementById("search")?.addEventListener("input",e=>{
     clearTimeout(searchTimer);
-    if(choice!=="granted"||!e.target.value.trim())return;
+    if(!window.MBAnalytics?.hasConsent()||!e.target.value.trim())return;
     // Never transmit user-entered search text.
     searchTimer=setTimeout(()=>send("catalog_search",{search_used:true}),800);
   });

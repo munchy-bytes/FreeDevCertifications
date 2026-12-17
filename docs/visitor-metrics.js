@@ -29,8 +29,8 @@ const SHOW_VISITOR_METRICS = true;
     }
     for(const key of keys)section.querySelector('[data-metric="'+key+'"]').textContent=data[key].toLocaleString("en-US");
     const stamp=new Date(data.updated_at).toISOString().slice(0,16).replace("T"," ");
-    status.textContent="Google Analytics · Recorded (consenting) traffic · Since 12 Dec 2026 · Updated "+stamp+" UTC";
-    status.title="Recorded GA4 users and page views through yesterday, not a count of all visits. Unknown countries excluded. Public totals are visible regardless of local consent; visits without analytics consent and blocked tracking are not included.";
+    status.textContent="Google Analytics · Reported property traffic (consenting visits) · Since 12 Dec 2026 · Updated "+stamp+" UTC";
+    status.title="GA4 figures reported by the existing aggregate endpoint through yesterday. The property now covers the Munchy Bytes community; totals may include other community websites depending on endpoint filters. Unknown countries excluded. Public totals are visible regardless of local consent; visits without analytics consent and blocked tracking are not included.";
     section.hidden=false;
   }
   const controller=new AbortController();
