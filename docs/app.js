@@ -135,32 +135,19 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   dialog.addEventListener("close",function(){if(opener)opener.focus();opener=null});
 })();
 
-// Permanent memorial: manual access on all pages; automatic display on the homepage only.
+// The tribute opens only when the visitor selects the flower.
 (function(){
-  // Only the automatic opening is restricted to the main directory.
-  const pathname=window.location.pathname;
-  const autoHomepage=document.body.dataset.page==="directory"&&["/FreeDevCertifications/","/FreeDevCertifications","/FreeDevCertifications/index.html","/","/index.html"].includes(pathname);
-  const dialog=document.getElementById("memorial-tribute"),trigger=document.getElementById("memorial-tribute-open"),close=document.getElementById("memorial-tribute-close"),continueButton=document.getElementById("memorial-tribute-continue"),dismiss=document.getElementById("memorial-tribute-dismiss");
-  if(!dialog||!close||!continueButton||!dismiss||typeof dialog.showModal!=="function")return;
-  // Deliberately use a new key: previous automatic impressions were not explicit opt-outs.
-  const key="munchy-bytes-memorial-dismissed-v1";
-  const sessionKey="munchy-bytes-memorial-seen-v1";
-  let openedManually=false;
-  function isDismissed(){try{if(localStorage.getItem(key)==="1")return true}catch(e){}try{return sessionStorage.getItem(key)==="1"}catch(e){return false}}
-  function markDismissed(){try{localStorage.setItem(key,"1")}catch(e){}try{sessionStorage.setItem(key,"1")}catch(e){}}
-  function seenThisSession(){try{return sessionStorage.getItem(sessionKey)==="1"}catch(e){return false}}
-  function markSeen(){try{sessionStorage.setItem(sessionKey,"1")}catch(e){}}
-  function open(manual){if(dialog.open)return;openedManually=manual;dialog.showModal();if(autoHomepage)markSeen()}
-  if(trigger){trigger.hidden=false;trigger.addEventListener("click",()=>open(true))}
-  close.addEventListener("click",()=>dialog.close());
-  continueButton.addEventListener("click",()=>dialog.close());
-  dismiss.addEventListener("click",()=>{markDismissed();dialog.close()});
+  const dialog=document.getElementById("memorial-tribute");
+  const trigger=document.getElementById("memorial-tribute-open");
+  if(!dialog || !trigger || typeof dialog.showModal!=="function")return;
+  trigger.hidden=false;
+  trigger.addEventListener("click",()=>{if(!dialog.open)dialog.showModal()});
+  for(const id of ["memorial-tribute-close","memorial-tribute-continue"]){
+    document.getElementById(id)?.addEventListener("click",()=>dialog.close());
+  }
   dialog.addEventListener("click",event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close()}});
-  dialog.addEventListener("close",()=>{if(openedManually&&trigger)trigger.focus();openedManually=false});
-  if(autoHomepage&&!isDismissed()&&!seenThisSession())open(false);
+  dialog.addEventListener("close",()=>trigger.focus());
 })();
-
-
 
 // Optional first-party consent for GA4 usage measurement. Shared by Discover and Archive.
 // No analytics tracking library or tracking events are sent before opt-in.
