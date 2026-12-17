@@ -265,10 +265,10 @@ $("search").addEventListener("input",e=>{state.search=e.target.value;render()});
   const read=(key,fallback)=>{try{return localStorage.getItem(key)||fallback}catch(e){return fallback}};
   const save=(key,value)=>{try{localStorage.setItem(key,value)}catch(e){}};
   const media=window.matchMedia("(prefers-color-scheme: dark)");
-  let choice=read("cert-theme-v2","system");if(!["dark","light","system"].includes(choice))choice="system";
+  let choice=read("mb-hub-theme","system");if(!["dark","light","system"].includes(choice))choice="system";
   const effective=()=>choice==="system"?(media.matches?"dark":"light"):choice;
   function paintTheme(){if(choice==="system")root.removeAttribute("data-theme");else root.dataset.theme=choice;if(theme){const dark=effective()==="dark",label=dark?"Switch to light mode":"Switch to dark mode";theme.textContent=dark?"☀":"◐";theme.title=label;theme.setAttribute("aria-label",label);theme.setAttribute("aria-pressed",String(dark));}if(system)system.setAttribute("aria-pressed",String(choice==="system"));}
-  function setTheme(next){choice=next;save("cert-theme-v2",next);paintTheme()}
+  function setTheme(next){choice=next;save("mb-hub-theme",next);paintTheme()}
   if(theme)theme.addEventListener("click",()=>setTheme(effective()==="dark"?"light":"dark"));
   if(system)system.addEventListener("click",()=>setTheme("system"));
   if(media.addEventListener)media.addEventListener("change",()=>{if(choice==="system")paintTheme()});else if(media.addListener)media.addListener(()=>{if(choice==="system")paintTheme()});paintTheme();
