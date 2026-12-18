@@ -308,6 +308,41 @@ window.DISCOUNT_CATALOG = {
       "opens": "2026-12-15",
       "claimBy": "2026-12-18",
       "verified": "2026-12-17"
+    },
+    {
+      "id": "red-hat-individual-exam",
+      "provider": "Red Hat",
+      "domain": "redhat.com",
+      "title": "Individual Exam referral discount",
+      "category": "Cloud & systems",
+      "kind": "Promotion code",
+      "percent": 15,
+      "savings": "15% off",
+      "cost": "85% of the local exam list price. A qualifying prior purchase is required to earn the code.",
+      "eligibility": "Buy and complete an eligible Red Hat Individual Exam, open enrollment course or individual Learning Subscription, or receive a shared code from a qualifying customer. Enterprise subscriptions do not qualify. Available globally where permitted.",
+      "redeem": "Apply the code to a future eligible Individual Exam purchase within 90 days of issue. Up to three uses in total, including shared uses. Cannot be combined with other discounts.",
+      "url": "https://www.redhat.com/en/services/training/specials",
+      "verified": "2026-12-18"
+    },
+    {
+      "id": "scrum-org-advanced-assessments",
+      "provider": "Scrum.org",
+      "domain": "scrum.org",
+      "title": "PSM II, PSM III and PSPO II assessment discounts",
+      "category": "Project management & agile",
+      "kind": "Earned voucher",
+      "percent": 40,
+      "savings": "40% off",
+      "cost": "60% of the applicable assessment fee, plus prior class costs",
+      "eligibility": "Attend the official PSM class and pass PSM I for the PSM II discount, or attend the official PSPO class and pass PSPO I for PSPO II. Completing the official PSM Advanced (PSM II) class qualifies you for the PSM III discount.",
+      "redeem": "Follow the instructions from your qualifying class. Confirm the reduced price for the next assessment before paying. This is not a general retake discount.",
+      "url": "https://www.scrum.org/support/can-i-get-discount-professional-level-assessment-purchases",
+      "sources": [
+        "https://www.scrum.org/courses/professional-scrum-master-training",
+        "https://www.scrum.org/courses/professional-scrum-product-owner-training",
+        "https://www.scrum.org/courses/professional-scrum-master-advanced-training"
+      ],
+      "verified": "2026-12-18"
     }
   ],
   "addedOn": {
@@ -328,6 +363,8 @@ window.DISCOUNT_CATALOG = {
     "iiba-year-end-2026": "2026-12-14",
     "isaca-member-exams": "2026-12-14",
     "zaka-ml-student": "2026-12-14",
-    "lf-glide26": "2026-12-17"
+    "lf-glide26": "2026-12-17",
+    "red-hat-individual-exam": "2026-12-18",
+    "scrum-org-advanced-assessments": "2026-12-18"
   }
 };

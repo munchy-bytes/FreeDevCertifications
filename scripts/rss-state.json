@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 31,
+  "serial": 33,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -385,6 +385,26 @@
   },
   "events": [
     {
+      "id": "urn:freedevcertifications:event:33",
+      "title": "[Discount] Discount available: PSM II, PSM III and PSPO II assessment discounts (Scrum.org)",
+      "link": "https://www.scrum.org/support/can-i-get-discount-professional-level-assessment-purchases",
+      "description": "Discounted professional credential — not free. 40% off. Remaining cost: 60% of the applicable assessment fee, plus prior class costs. Eligibility: Attend the official PSM class and pass PSM I for the PSM II discount, or attend the official PSPO class and pass PSPO I for PSPO II. Completing the official PSM Advanced (PSM II) class qualifies you for the PSM III discount. How to claim / redeem: Follow the instructions from your qualifying class. Confirm the reduced price for the next assessment before paying. This is not a general retake discount. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Project management & agile",
+      "provider": "Scrum.org",
+      "date": "2026-12-18T11:18:32.422Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:32",
+      "title": "[Discount] Discount available: Individual Exam referral discount (Red Hat)",
+      "link": "https://www.redhat.com/en/services/training/specials",
+      "description": "Discounted professional credential — not free. 15% off. Remaining cost: 85% of the local exam list price. A qualifying prior purchase is required to earn the code.. Eligibility: Buy and complete an eligible Red Hat Individual Exam, open enrollment course or individual Learning Subscription, or receive a shared code from a qualifying customer. Enterprise subscriptions do not qualify. Available globally where permitted. How to claim / redeem: Apply the code to a future eligible Individual Exam purchase within 90 days of issue. Up to three uses in total, including shared uses. Cannot be combined with other discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "Red Hat",
+      "date": "2026-12-18T11:18:32.422Z",
+      "opportunityType": "Discount"
+    },
+    {
       "id": "urn:freedevcertifications:event:31",
       "title": "[Discount] Discount updated: Tux Rewards certification coupon (Linux Foundation)",
       "link": "https://training.linuxfoundation.org/tux-rewards/",
@@ -746,6 +766,16 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Promotion code\",40,\"40 off\",\"60 of the eligible certification price\",\"individual buyers making new purchases only no retroactive discounts transfers resale or combined offers orders of five or more units of the same product using the same payment method are cancelled\",\"enter glide26 at checkout by december 18 2026 at 23 59 utc confirm the discount on your chosen certification before paying this is a purchase cutoff not an exam deadline\",\"2026-12-15\",\"2026-12-18\",\"\",\"\"]"
+    },
+    "red-hat-individual-exam": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Promotion code\",15,\"15 off\",\"85 of the local exam list price a qualifying prior purchase is required to earn the code\",\"buy and complete an eligible red hat individual exam open enrollment course or individual learning subscription or receive a shared code from a qualifying customer enterprise subscriptions do not qualify available globally where permitted\",\"apply the code to a future eligible individual exam purchase within 90 days of issue up to three uses in total including shared uses cannot be combined with other discounts\",\"\",\"\",\"\",\"\"]"
+    },
+    "scrum-org-advanced-assessments": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Earned voucher\",40,\"40 off\",\"60 of the applicable assessment fee plus prior class costs\",\"attend the official psm class and pass psm i for the psm ii discount or attend the official pspo class and pass pspo i for pspo ii completing the official psm advanced psm ii class qualifies you for the psm iii discount\",\"follow the instructions from your qualifying class confirm the reduced price for the next assessment before paying this is not a general retake discount\",\"\",\"\",\"\",\"\"]"
     }
   }
 }

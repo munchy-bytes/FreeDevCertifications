@@ -5,8 +5,28 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:17:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:18:32 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: PSM II, PSM III and PSPO II assessment discounts (Scrum.org)</title>
+      <link>https://www.scrum.org/support/can-i-get-discount-professional-level-assessment-purchases</link>
+      <description>Discounted professional credential — not free. 40% off. Remaining cost: 60% of the applicable assessment fee, plus prior class costs. Eligibility: Attend the official PSM class and pass PSM I for the PSM II discount, or attend the official PSPO class and pass PSPO I for PSPO II. Completing the official PSM Advanced (PSM II) class qualifies you for the PSM III discount. How to claim / redeem: Follow the instructions from your qualifying class. Confirm the reduced price for the next assessment before paying. This is not a general retake discount. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Project management &amp; agile</category>
+      <category>Scrum.org</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:33</guid>
+      <pubDate>Fri, 18 Dec 2026 11:18:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Individual Exam referral discount (Red Hat)</title>
+      <link>https://www.redhat.com/en/services/training/specials</link>
+      <description>Discounted professional credential — not free. 15% off. Remaining cost: 85% of the local exam list price. A qualifying prior purchase is required to earn the code.. Eligibility: Buy and complete an eligible Red Hat Individual Exam, open enrollment course or individual Learning Subscription, or receive a shared code from a qualifying customer. Enterprise subscriptions do not qualify. Available globally where permitted. How to claim / redeem: Apply the code to a future eligible Individual Exam purchase within 90 days of issue. Up to three uses in total, including shared uses. Cannot be combined with other discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>Red Hat</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:32</guid>
+      <pubDate>Fri, 18 Dec 2026 11:18:32 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount updated: Tux Rewards certification coupon (Linux Foundation)</title>
       <link>https://training.linuxfoundation.org/tux-rewards/</link>
