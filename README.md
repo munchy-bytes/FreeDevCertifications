@@ -1,5 +1,7 @@
 # FREE Professional Certification Exams
 
+For shared website changes or new initiatives, use the [Munchy Bytes community hub](https://github.com/munchy-bytes/munchy-bytes.github.io). Keep project-specific reports in this repository.
+
 A community project of [Munchy Bytes](https://munchy-bytes.github.io/), an independent initiative for open knowledge, accessible learning and professional growth.
 
 Professional certification helps demonstrate knowledge and skills, build credibility, and open career opportunities. Exam fees can be a barrier for students, developers, project managers, business analysts and IT professionals. This community-maintained list brings together certification exams, assessed credentials and fully funded professional learning programs that can be earned at no cost by eligible learners. I hope it helps someone find a better opportunity. Contributions are always welcome!
