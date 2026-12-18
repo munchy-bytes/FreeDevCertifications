@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 28,
+  "serial": 29,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -385,6 +385,16 @@
   },
   "events": [
     {
+      "id": "urn:freedevcertifications:event:29",
+      "title": "[Discount] Discount updated: Year-end certification exam promotion (IIBA)",
+      "link": "https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/",
+      "description": "Discounted professional credential — not free. 20% off. Remaining cost: 80% of eligible exam price; application fees not discounted. Eligibility: Individual members and non-members buying eligible ECBA, CCBA, CBAP, AAC, CBDA, CCA or CPOA exams, qualifying packages or rewrites. Partner, Academic and Training Partner program terms exclude participants. No bulk purchases, standalone learning materials or combined offers. How to claim / redeem: Automatic at checkout through December 31, 2026, 11:59 PM Eastern Time. Non-member exam purchases include one year of membership. Take the exam within its eligibility window. The discount cannot be transferred or exchanged for cash or credit. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "MIS & IT management",
+      "provider": "IIBA",
+      "date": "2026-12-18T11:15:44.823Z",
+      "opportunityType": "Discount"
+    },
+    {
       "id": "urn:freedevcertifications:event:28",
       "title": "[Discount] Discount available: Year-end certification exam discount (GLIDE26) (Linux Foundation)",
       "link": "https://training.linuxfoundation.org/blog/glide-into-a-season-of-learning-save-40-sitewide/",
@@ -700,7 +710,7 @@
     "iiba-year-end-2026": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Limited-time promotion\",20,\"20 off\",\"80 of eligible exam price application fees not discounted\",\"individual members and non members buying eligible exams ecba ccba cbap aac cbda cca cpoa qualifying packages or rewrites excludes application fees and bulk purchases\",\"automatic checkout discount no code required purchase by december 31 2026 11 59 pm eastern time schedule according to purchased exam eligibility window\",\"2026-10-29\",\"2026-12-31\",\"\",\"\"]"
+      "fingerprint": "[\"Limited-time promotion\",20,\"20 off\",\"80 of eligible exam price application fees not discounted\",\"individual members and non members buying eligible ecba ccba cbap aac cbda cca or cpoa exams qualifying packages or rewrites partner academic and training partner program terms exclude participants no bulk purchases standalone learning materials or combined offers\",\"automatic at checkout through december 31 2026 11 59 pm eastern time non member exam purchases include one year of membership take the exam within its eligibility window the discount cannot be transferred or exchanged for cash or credit\",\"2026-10-29\",\"2026-12-31\",\"\",\"\"]"
     },
     "isaca-member-exams": {
       "active": true,
