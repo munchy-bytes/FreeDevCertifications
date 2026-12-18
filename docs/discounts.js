@@ -1,5 +1,5 @@
 window.DISCOUNT_CATALOG = {
-  "reviewed": "2026-12-14",
+  "reviewed": "2026-12-18",
   "offers": [
     {
       "id": "juniper",
