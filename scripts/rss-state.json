@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 33,
+  "serial": 34,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -385,6 +385,16 @@
   },
   "events": [
     {
+      "id": "urn:freedevcertifications:event:34",
+      "title": "[Discount] Discount updated: Kubestronaut certification coupons (CNCF)",
+      "link": "https://www.cncf.io/training/kubestronaut/",
+      "description": "Discounted professional credential — not free. 50% off. Remaining cost: 50% of eligible exam fee; prior certifications required. Eligibility: To earn Kubestronaut status, hold active CKA, CKAD, CKS, KCNA and KCSA certifications together. Starting February 15, 2027, CKNE is also required. Approved Kubestronauts get five coupons per year to use or share. How to claim / redeem: Use each coupon for one CNCF exam, excluding bundles. Check the issued expiry. Renew expired certifications by year-end to retain status and receive the next annual coupons in January. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "CNCF",
+      "date": "2026-12-18T11:19:49.609Z",
+      "opportunityType": "Discount"
+    },
+    {
       "id": "urn:freedevcertifications:event:33",
       "title": "[Discount] Discount available: PSM II, PSM III and PSPO II assessment discounts (Scrum.org)",
       "link": "https://www.scrum.org/support/can-i-get-discount-professional-level-assessment-purchases",
@@ -735,7 +745,7 @@
     "cncf-kubestronaut": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Existing credential\",50,\"50 off\",\"50 of eligible exam fee prior certifications required\",\"approved kubestronauts with the required kubernetes certifications five coupons each year for themselves or to share\",\"apply program coupons to individual cncf exams not training or multi exam bundles check coupon expiry\",\"\",\"\",\"\",\"\"]"
+      "fingerprint": "[\"Existing credential\",50,\"50 off\",\"50 of eligible exam fee prior certifications required\",\"to earn kubestronaut status hold active cka ckad cks kcna and kcsa certifications together starting february 15 2027 ckne is also required approved kubestronauts get five coupons per year to use or share\",\"use each coupon for one cncf exam excluding bundles check the issued expiry renew expired certifications by year end to retain status and receive the next annual coupons in january\",\"\",\"\",\"\",\"\"]"
     },
     "sap-teched-2026": {
       "active": true,

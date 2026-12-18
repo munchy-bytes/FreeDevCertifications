@@ -192,10 +192,10 @@ window.DISCOUNT_CATALOG = {
       "percent": 50,
       "savings": "50% off",
       "cost": "50% of eligible exam fee; prior certifications required",
-      "eligibility": "Approved Kubestronauts with the required Kubernetes certifications; five coupons each year for themselves or to share.",
-      "redeem": "Apply program coupons to individual CNCF exams, not training or multi-exam bundles. Check coupon expiry.",
+      "eligibility": "To earn Kubestronaut status, hold active CKA, CKAD, CKS, KCNA and KCSA certifications together. Starting February 15, 2027, CKNE is also required. Approved Kubestronauts get five coupons per year to use or share.",
+      "redeem": "Use each coupon for one CNCF exam, excluding bundles. Check the issued expiry. Renew expired certifications by year-end to retain status and receive the next annual coupons in January.",
       "url": "https://www.cncf.io/training/kubestronaut/",
-      "verified": "2026-12-14",
+      "verified": "2026-12-18",
       "sources": [
         "https://www.cncf.io/training/kubestronaut/kubestronaut-faq/"
       ]
@@ -271,11 +271,14 @@ window.DISCOUNT_CATALOG = {
       "cost": "US$575 member vs US$760 non-member exam; application US$50, membership dues and maintenance fees separate",
       "eligibility": "ISACA members; individual certification experience and application requirements still apply.",
       "redeem": "Register at the member price while membership is active. Compare all costs, including dues and required maintenance, before enrolling.",
-      "url": "https://support.isaca.org/s/article/What-are-all-of-the-possible-costs-associated-with-becoming-CISA-CISM-CGEIT-CRISC-certified-1597877239642",
+      "url": "https://www.isaca.org/credentialing/cisa",
       "sources": [
-        "https://www.isaca.org/credentialing/cism"
+        "https://www.isaca.org/credentialing/cism",
+        "https://www.isaca.org/credentialing/cgeit",
+        "https://www.isaca.org/credentialing/crisc",
+        "https://support.isaca.org/s/article/What-are-all-of-the-possible-costs-associated-with-becoming-CISA-CISM-CGEIT-CRISC-certified-1597877239642"
       ],
-      "verified": "2026-12-14"
+      "verified": "2026-12-18"
     },
     {
       "id": "zaka-ml-student",
