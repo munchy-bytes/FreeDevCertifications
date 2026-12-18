@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 29,
+  "serial": 31,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -385,6 +385,26 @@
   },
   "events": [
     {
+      "id": "urn:freedevcertifications:event:31",
+      "title": "[Discount] Discount updated: Tux Rewards certification coupon (Linux Foundation)",
+      "link": "https://training.linuxfoundation.org/tux-rewards/",
+      "description": "Discounted professional credential — not free. 50% off. Remaining cost: 50% of one eligible exam fee after earning 500 points from prior purchases. Eligibility: Earn one point per US dollar or euro spent, up to 500 points a day. Local payments convert to USD or EUR before points accrue. Excludes FinOps Certified Practitioner, THRIVE subscriptions and bundles containing THRIVE. Invoice and redemption-code purchases earn no points. How to claim / redeem: In your LF profile, open Education → Training & Certifications → Rewards → My Coupons. Generate and use the code within one year of your last eligible purchase. Make a purchase each year to stay enrolled. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "Linux Foundation",
+      "date": "2026-12-18T11:17:12.641Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:30",
+      "title": "[Discount] Discount updated: Associate-level certification voucher (Juniper Networks)",
+      "link": "https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12612",
+      "description": "Discounted professional credential — not free. 75% off. Remaining cost: 25% of standard exam fee. Eligibility: Score at least 70% on the voucher assessment for an eligible associate exam after preparation. How to claim / redeem: Use the emailed code or retrieve it from your learning profile. Enter it at Pearson VUE checkout within 30 days. Only online exams taken by the voucher expiry date qualify. No extensions. One voucher per certification exam. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Networking",
+      "provider": "Juniper Networks",
+      "date": "2026-12-18T11:17:12.641Z",
+      "opportunityType": "Discount"
+    },
+    {
       "id": "urn:freedevcertifications:event:29",
       "title": "[Discount] Discount updated: Year-end certification exam promotion (IIBA)",
       "link": "https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/",
@@ -640,7 +660,7 @@
     "juniper": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Earned voucher\",75,\"75 off\",\"25 of standard exam fee\",\"score at least 70 on the voucher assessment for an eligible associate exam after preparation\",\"complete the voucher assessment and check the validity period in the issued voucher and learning portal before booking\",\"\",\"\",\"\",\"\"]"
+      "fingerprint": "[\"Earned voucher\",75,\"75 off\",\"25 of standard exam fee\",\"score at least 70 on the voucher assessment for an eligible associate exam after preparation\",\"use the emailed code or retrieve it from your learning profile enter it at pearson vue checkout within 30 days only online exams taken by the voucher expiry date qualify no extensions one voucher per certification exam\",\"\",\"\",\"\",\"\"]"
     },
     "aws-certified": {
       "active": true,
@@ -660,7 +680,7 @@
     "aws-reinvent": {
       "active": true,
       "relevant": false,
-      "fingerprint": "[\"Existing vouchers only\",50,\"50 off\",\"50 of standard exam fee event costs excluded\",\"eligible in person registrants only event ended december 4 virtual registrants excluded\",\"access the attendee portal book testing before january 31 2027 as stated in the faq voucher expires january 31 confirm cutoff\",\"\",\"\",\"2027-01-31\",\"\"]"
+      "fingerprint": "[\"Existing vouchers only\",50,\"50 off\",\"50 of standard exam fee event costs excluded\",\"eligible in person registrants only event ended december 4 virtual registrants excluded\",\"no new claims retrieve your code in the attendee portal aws requires the exam appointment before january 31 2027 even though the voucher expires january 31 one voucher per person cannot be combined with other offers\",\"\",\"\",\"2027-01-30\",\"\"]"
     },
     "cisco-netacad": {
       "active": true,
@@ -675,7 +695,7 @@
     "lf-tux": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Loyalty benefit\",50,\"50 off\",\"50 of eligible exam fee prior 500 qualifying spend required\",\"accumulate 500 points through qualifying purchases 1 per point maximum 500 points per day excludes finops certified practitioner and thrive subscriptions bundles\",\"generate the coupon in lf profile purchases coupons use within one year of last eligible purchase annual purchase required to retain membership\",\"\",\"\",\"\",\"\"]"
+      "fingerprint": "[\"Loyalty benefit\",50,\"50 off\",\"50 of one eligible exam fee after earning 500 points from prior purchases\",\"earn one point per us dollar or euro spent up to 500 points a day local payments convert to usd or eur before points accrue excludes finops certified practitioner thrive subscriptions and bundles containing thrive invoice and redemption code purchases earn no points\",\"in your lf profile open education training certifications rewards my coupons generate and use the code within one year of your last eligible purchase make a purchase each year to stay enrolled\",\"\",\"\",\"\",\"\"]"
     },
     "snowflake-india": {
       "active": true,

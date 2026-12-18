@@ -5,8 +5,28 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:15:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:17:12 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount updated: Tux Rewards certification coupon (Linux Foundation)</title>
+      <link>https://training.linuxfoundation.org/tux-rewards/</link>
+      <description>Discounted professional credential — not free. 50% off. Remaining cost: 50% of one eligible exam fee after earning 500 points from prior purchases. Eligibility: Earn one point per US dollar or euro spent, up to 500 points a day. Local payments convert to USD or EUR before points accrue. Excludes FinOps Certified Practitioner, THRIVE subscriptions and bundles containing THRIVE. Invoice and redemption-code purchases earn no points. How to claim / redeem: In your LF profile, open Education → Training &amp; Certifications → Rewards → My Coupons. Generate and use the code within one year of your last eligible purchase. Make a purchase each year to stay enrolled. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>Linux Foundation</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:31</guid>
+      <pubDate>Fri, 18 Dec 2026 11:17:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount updated: Associate-level certification voucher (Juniper Networks)</title>
+      <link>https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12612</link>
+      <description>Discounted professional credential — not free. 75% off. Remaining cost: 25% of standard exam fee. Eligibility: Score at least 70% on the voucher assessment for an eligible associate exam after preparation. How to claim / redeem: Use the emailed code or retrieve it from your learning profile. Enter it at Pearson VUE checkout within 30 days. Only online exams taken by the voucher expiry date qualify. No extensions. One voucher per certification exam. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Networking</category>
+      <category>Juniper Networks</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:30</guid>
+      <pubDate>Fri, 18 Dec 2026 11:17:12 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount updated: Year-end certification exam promotion (IIBA)</title>
       <link>https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/</link>

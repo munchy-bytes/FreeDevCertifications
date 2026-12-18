@@ -12,10 +12,10 @@ window.DISCOUNT_CATALOG = {
       "savings": "75% off",
       "cost": "25% of standard exam fee",
       "eligibility": "Score at least 70% on the voucher assessment for an eligible associate exam after preparation.",
-      "redeem": "Complete the voucher assessment and check the validity period in the issued voucher and learning portal before booking.",
+      "redeem": "Use the emailed code or retrieve it from your learning profile. Enter it at Pearson VUE checkout within 30 days. Only online exams taken by the voucher expiry date qualify. No extensions. One voucher per certification exam.",
       "examBy": "",
       "url": "https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12612",
-      "verified": "2026-12-14"
+      "verified": "2026-12-18"
     },
     {
       "id": "aws-certified",
@@ -76,10 +76,10 @@ window.DISCOUNT_CATALOG = {
       "savings": "50% off",
       "cost": "50% of standard exam fee; event costs excluded",
       "eligibility": "Eligible in-person registrants only. Event ended December 4; virtual registrants excluded.",
-      "redeem": "Access the attendee portal. Book testing before January 31, 2027 as stated in the FAQ; voucher expires January 31. Confirm cutoff.",
-      "examBy": "2027-01-31",
+      "redeem": "No new claims. Retrieve your code in the attendee portal. AWS requires the exam appointment before January 31, 2027, even though the voucher expires January 31. One voucher per person. Cannot be combined with other offers.",
+      "examBy": "2027-01-30",
       "url": "https://aws.amazon.com/events/reinvent/faqs/",
-      "verified": "2026-12-14"
+      "verified": "2026-12-18"
     },
     {
       "id": "cisco-netacad",
@@ -124,11 +124,11 @@ window.DISCOUNT_CATALOG = {
       "kind": "Loyalty benefit",
       "percent": 50,
       "savings": "50% off",
-      "cost": "50% of eligible exam fee; prior $500 qualifying spend required",
-      "eligibility": "Accumulate 500 points through qualifying purchases ($1 per point, maximum 500 points per day); excludes FinOps Certified Practitioner and THRIVE subscriptions/bundles.",
-      "redeem": "Generate the coupon in LF Profile > Purchases > Coupons; use within one year of last eligible purchase. Annual purchase required to retain membership.",
+      "cost": "50% of one eligible exam fee after earning 500 points from prior purchases",
+      "eligibility": "Earn one point per US dollar or euro spent, up to 500 points a day. Local payments convert to USD or EUR before points accrue. Excludes FinOps Certified Practitioner, THRIVE subscriptions and bundles containing THRIVE. Invoice and redemption-code purchases earn no points.",
+      "redeem": "In your LF profile, open Education → Training & Certifications → Rewards → My Coupons. Generate and use the code within one year of your last eligible purchase. Make a purchase each year to stay enrolled.",
       "url": "https://training.linuxfoundation.org/tux-rewards/",
-      "verified": "2026-12-14"
+      "verified": "2026-12-18"
     },
     {
       "id": "snowflake-india",
