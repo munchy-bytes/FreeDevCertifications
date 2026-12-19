@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 39,
+  "serial": 41,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -384,6 +384,26 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:41",
+      "title": "[Discount] Discount available: Authorized Training Partner certification discounts (6sigmastudy)",
+      "link": "https://www.6sigmastudy.com/partners/why-partner-with-us",
+      "description": "Discounted professional credential — not free. Up to 60% off. Remaining cost: Variable remaining exam price offered through the authorized partner; partner training or service fees are separate. Eligibility: Learners purchasing an eligible 6sigmastudy certification exam through a current Authorized Training Partner. The partner determines which exams and discount level are offered. How to claim / redeem: Verify the provider in 6sigmastudy's official partner network, request an itemized exam price and voucher terms, and confirm any recurring preparatory-course charge before payment. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "MIS & IT management",
+      "provider": "6sigmastudy",
+      "date": "2026-12-19T07:09:03.615Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:40",
+      "title": "[Discount] Discount available: University partner certification exam discounts (SCRUMstudy)",
+      "link": "https://www.scrumstudy.com/partners/atp-universities",
+      "description": "Discounted professional credential — not free. Up to 75% off. Remaining cost: Variable remaining exam price set through the participating university; any associated course or institutional fees are separate. Eligibility: Students or faculty receiving certification access through a current SCRUMstudy V.A.T.P. university partner. Availability, eligible exams and the discount percentage depend on the institution. How to claim / redeem: Ask the participating university for its current SCRUMstudy certification offering and written voucher terms before enrolling or paying. Use the institution-issued voucher within its stated validity. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Project management & agile",
+      "provider": "SCRUMstudy",
+      "date": "2026-12-19T07:09:03.615Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:39",
       "title": "[Discount] Discount available: VMUG Advantage VMware certification voucher (VMUG / Broadcom)",
@@ -861,6 +881,16 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Membership benefit\",50,\"125 off\",\"125 remaining exam fee for the eligible 250 exam plus a 210 year vmug advantage membership unless already held\",\"current vmug advantage members vmug describes the current benefit as 125 off vmware certification testing fees and as 50 off a certification exam fee broadcom specifically confirms vcp and vcap exams\",\"sign in with an active vmug advantage membership and submit the official certification voucher request form before registration confirm the chosen vcp or vcap exam is eligible and check the issued voucher s validity and regional terms before paying\",\"\",\"\",\"\",\"\"]"
+    },
+    "scrumstudy-university-partner": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Institutional program\",null,\"up to 75 off\",\"variable remaining exam price set through the participating university any associated course or institutional fees are separate\",\"students or faculty receiving certification access through a current scrumstudy v a t p university partner availability eligible exams and the discount percentage depend on the institution\",\"ask the participating university for its current scrumstudy certification offering and written voucher terms before enrolling or paying use the institution issued voucher within its stated validity\",\"\",\"\",\"\",\"\"]"
+    },
+    "6sigmastudy-atp-discount": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Institutional program\",null,\"up to 60 off\",\"variable remaining exam price offered through the authorized partner partner training or service fees are separate\",\"learners purchasing an eligible 6sigmastudy certification exam through a current authorized training partner the partner determines which exams and discount level are offered\",\"verify the provider in 6sigmastudy s official partner network request an itemized exam price and voucher terms and confirm any recurring preparatory course charge before payment\",\"\",\"\",\"\",\"\"]"
     }
   }
 }

@@ -434,6 +434,39 @@ window.DISCOUNT_CATALOG = {
         "https://investors.broadcom.com/node/62671/pdf"
       ],
       "verified": "2026-12-19"
+    },
+    {
+      "id": "scrumstudy-university-partner",
+      "provider": "SCRUMstudy",
+      "domain": "scrumstudy.com",
+      "title": "University partner certification exam discounts",
+      "category": "Project management & agile",
+      "kind": "Institutional program",
+      "percent": null,
+      "savings": "Up to 75% off",
+      "cost": "Variable remaining exam price set through the participating university; any associated course or institutional fees are separate",
+      "eligibility": "Students or faculty receiving certification access through a current SCRUMstudy V.A.T.P. university partner. Availability, eligible exams and the discount percentage depend on the institution.",
+      "redeem": "Ask the participating university for its current SCRUMstudy certification offering and written voucher terms before enrolling or paying. Use the institution-issued voucher within its stated validity.",
+      "url": "https://www.scrumstudy.com/partners/atp-universities",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "6sigmastudy-atp-discount",
+      "provider": "6sigmastudy",
+      "domain": "6sigmastudy.com",
+      "title": "Authorized Training Partner certification discounts",
+      "category": "MIS & IT management",
+      "kind": "Institutional program",
+      "percent": null,
+      "savings": "Up to 60% off",
+      "cost": "Variable remaining exam price offered through the authorized partner; partner training or service fees are separate",
+      "eligibility": "Learners purchasing an eligible 6sigmastudy certification exam through a current Authorized Training Partner. The partner determines which exams and discount level are offered.",
+      "redeem": "Verify the provider in 6sigmastudy's official partner network, request an itemized exam price and voucher terms, and confirm any recurring preparatory-course charge before payment.",
+      "url": "https://www.6sigmastudy.com/partners/why-partner-with-us",
+      "sources": [
+        "https://www.6sigmastudy.com/classes/certification-enrollment"
+      ],
+      "verified": "2026-12-19"
     }
   ],
   "addedOn": {
@@ -461,6 +494,8 @@ window.DISCOUNT_CATALOG = {
     "salesforce-success-nonprofit": "2026-12-19",
     "salesforce-partner-vouchers": "2026-12-19",
     "hashicorp-terraform-associate-professional": "2026-12-19",
-    "vmug-advantage-certification": "2026-12-19"
+    "vmug-advantage-certification": "2026-12-19",
+    "scrumstudy-university-partner": "2026-12-19",
+    "6sigmastudy-atp-discount": "2026-12-19"
   }
 };
