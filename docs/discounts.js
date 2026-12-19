@@ -346,6 +346,57 @@ window.DISCOUNT_CATALOG = {
         "https://www.scrum.org/courses/professional-scrum-master-advanced-training"
       ],
       "verified": "2026-12-18"
+    },
+    {
+      "id": "sas-academic",
+      "provider": "SAS",
+      "domain": "sas.com",
+      "title": "Academic certification exam pricing",
+      "category": "Data & databases",
+      "kind": "Academic pricing",
+      "percent": null,
+      "savings": "US$75 exam price",
+      "cost": "US$75 per eligible SAS certification exam, plus applicable taxes",
+      "eligibility": "Current students, educators, faculty and staff at degree-granting institutions, and school-district employees. An academic email address is required. The offer is not available in India; candidates in Japan must contact their local SAS office.",
+      "redeem": "Students and institutional staff join SAS Skill Builder for Students; educators use the SAS Educator Portal; school-district staff contact SAS Customer Service. Request the voucher before registration. Each voucher is valid for 90 days, covers one attempt and is nontransferable.",
+      "url": "https://www.sas.com/en_us/learn/academic-programs/resources/academic-discounts.geo.html",
+      "sources": [
+        "https://www.sas.com/en_us/certification.html"
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "salesforce-success-nonprofit",
+      "provider": "Salesforce",
+      "domain": "salesforce.com",
+      "title": "Success Plan and nonprofit certification exam discounts",
+      "category": "Enterprise software",
+      "kind": "Institutional program",
+      "percent": null,
+      "savings": "25%–50% off",
+      "cost": "Eligible Premier Success Plan customers pay 75% of the applicable exam price; approved nonprofits pay 50%. Plan, licensing or organizational costs are separate",
+      "eligibility": "Premier Success Plan customers receive 25% off. Eligible employees need a valid Salesforce production license and a work email that matches their Trailblazer account. Nonprofit organizations may qualify for 50% off on request. Signature benefits depend on the customer contract. Certified Technical Architect and Architect Review Board exams are excluded.",
+      "redeem": "Request a code through Salesforce Help or the nonprofit support team, then use it and sit the exam by the expiry stated with the code. Codes cannot be combined, transferred, refunded or resold. Confirm regional availability and the final exam price before registering.",
+      "url": "https://help.salesforce.com/s/articleView?id=005461883&language=en_US&type=1",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "salesforce-partner-vouchers",
+      "provider": "Salesforce",
+      "domain": "salesforce.com",
+      "title": "Partner certification voucher purchase discounts",
+      "category": "Enterprise software",
+      "kind": "Institutional program",
+      "percent": null,
+      "savings": "25%–30% off",
+      "cost": "Eligible partners pay 70%–75% of the applicable certification voucher purchase price. Partner program costs are separate",
+      "eligibility": "Eligible Salesforce partners at qualifying tiers: AppExchange ISV Exploration, Build, Select or Summit; Consulting Select or Summit; and Cloud Reseller Base, Ridge or Crest. The percentage is 25% or 30% depending on tier, and regional availability may vary.",
+      "redeem": "An eligible partner user or Key Contact requests the code through the Partner Community support process. One discount code per individual is available per calendar month and applies to the entire voucher purchase. Check the issued code and exam expiry; codes cannot be combined, transferred, refunded or resold.",
+      "url": "https://help.salesforce.com/s/articleView?id=000391154&language=en_US&type=1",
+      "sources": [
+        "https://help.salesforce.com/s/articleView?id=005461883&language=en_US&type=1"
+      ],
+      "verified": "2026-12-19"
     }
   ],
   "addedOn": {
@@ -368,6 +419,9 @@ window.DISCOUNT_CATALOG = {
     "zaka-ml-student": "2026-12-14",
     "lf-glide26": "2026-12-17",
     "red-hat-individual-exam": "2026-12-18",
-    "scrum-org-advanced-assessments": "2026-12-18"
+    "scrum-org-advanced-assessments": "2026-12-18",
+    "sas-academic": "2026-12-19",
+    "salesforce-success-nonprofit": "2026-12-19",
+    "salesforce-partner-vouchers": "2026-12-19"
   }
 };

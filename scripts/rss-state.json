@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 34,
+  "serial": 37,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -384,6 +384,36 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:37",
+      "title": "[Discount] Discount available: Partner certification voucher purchase discounts (Salesforce)",
+      "link": "https://help.salesforce.com/s/articleView?id=000391154&language=en_US&type=1",
+      "description": "Discounted professional credential — not free. 25%–30% off. Remaining cost: Eligible partners pay 70%–75% of the applicable certification voucher purchase price. Partner program costs are separate. Eligibility: Eligible Salesforce partners at qualifying tiers: AppExchange ISV Exploration, Build, Select or Summit; Consulting Select or Summit; and Cloud Reseller Base, Ridge or Crest. The percentage is 25% or 30% depending on tier, and regional availability may vary. How to claim / redeem: An eligible partner user or Key Contact requests the code through the Partner Community support process. One discount code per individual is available per calendar month and applies to the entire voucher purchase. Check the issued code and exam expiry; codes cannot be combined, transferred, refunded or resold. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Enterprise software",
+      "provider": "Salesforce",
+      "date": "2026-12-19T07:05:24.730Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:36",
+      "title": "[Discount] Discount available: Success Plan and nonprofit certification exam discounts (Salesforce)",
+      "link": "https://help.salesforce.com/s/articleView?id=005461883&language=en_US&type=1",
+      "description": "Discounted professional credential — not free. 25%–50% off. Remaining cost: Eligible Premier Success Plan customers pay 75% of the applicable exam price; approved nonprofits pay 50%. Plan, licensing or organizational costs are separate. Eligibility: Premier Success Plan customers receive 25% off. Eligible employees need a valid Salesforce production license and a work email that matches their Trailblazer account. Nonprofit organizations may qualify for 50% off on request. Signature benefits depend on the customer contract. Certified Technical Architect and Architect Review Board exams are excluded. How to claim / redeem: Request a code through Salesforce Help or the nonprofit support team, then use it and sit the exam by the expiry stated with the code. Codes cannot be combined, transferred, refunded or resold. Confirm regional availability and the final exam price before registering. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Enterprise software",
+      "provider": "Salesforce",
+      "date": "2026-12-19T07:05:24.730Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:35",
+      "title": "[Discount] Discount available: Academic certification exam pricing (SAS)",
+      "link": "https://www.sas.com/en_us/learn/academic-programs/resources/academic-discounts.geo.html",
+      "description": "Discounted professional credential — not free. US$75 exam price. Remaining cost: US$75 per eligible SAS certification exam, plus applicable taxes. Eligibility: Current students, educators, faculty and staff at degree-granting institutions, and school-district employees. An academic email address is required. The offer is not available in India; candidates in Japan must contact their local SAS office. How to claim / redeem: Students and institutional staff join SAS Skill Builder for Students; educators use the SAS Educator Portal; school-district staff contact SAS Customer Service. Request the voucher before registration. Each voucher is valid for 90 days, covers one attempt and is nontransferable. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Data & databases",
+      "provider": "SAS",
+      "date": "2026-12-19T07:05:24.730Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:34",
       "title": "[Discount] Discount updated: Kubestronaut certification coupons (CNCF)",
@@ -774,7 +804,7 @@
     },
     "lf-glide26": {
       "active": true,
-      "relevant": true,
+      "relevant": false,
       "fingerprint": "[\"Promotion code\",40,\"40 off\",\"60 of the eligible certification price\",\"individual buyers making new purchases only no retroactive discounts transfers resale or combined offers orders of five or more units of the same product using the same payment method are cancelled\",\"enter glide26 at checkout by december 18 2026 at 23 59 utc confirm the discount on your chosen certification before paying this is a purchase cutoff not an exam deadline\",\"2026-12-15\",\"2026-12-18\",\"\",\"\"]"
     },
     "red-hat-individual-exam": {
@@ -786,6 +816,21 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Earned voucher\",40,\"40 off\",\"60 of the applicable assessment fee plus prior class costs\",\"attend the official psm class and pass psm i for the psm ii discount or attend the official pspo class and pass pspo i for pspo ii completing the official psm advanced psm ii class qualifies you for the psm iii discount\",\"follow the instructions from your qualifying class confirm the reduced price for the next assessment before paying this is not a general retake discount\",\"\",\"\",\"\",\"\"]"
+    },
+    "sas-academic": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Academic pricing\",null,\"us 75 exam price\",\"us 75 per eligible sas certification exam plus applicable taxes\",\"current students educators faculty and staff at degree granting institutions and school district employees an academic email address is required the offer is not available in india candidates in japan must contact their local sas office\",\"students and institutional staff join sas skill builder for students educators use the sas educator portal school district staff contact sas customer service request the voucher before registration each voucher is valid for 90 days covers one attempt and is nontransferable\",\"\",\"\",\"\",\"\"]"
+    },
+    "salesforce-success-nonprofit": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Institutional program\",null,\"25 50 off\",\"eligible premier success plan customers pay 75 of the applicable exam price approved nonprofits pay 50 plan licensing or organizational costs are separate\",\"premier success plan customers receive 25 off eligible employees need a valid salesforce production license and a work email that matches their trailblazer account nonprofit organizations may qualify for 50 off on request signature benefits depend on the customer contract certified technical architect and architect review board exams are excluded\",\"request a code through salesforce help or the nonprofit support team then use it and sit the exam by the expiry stated with the code codes cannot be combined transferred refunded or resold confirm regional availability and the final exam price before registering\",\"\",\"\",\"\",\"\"]"
+    },
+    "salesforce-partner-vouchers": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Institutional program\",null,\"25 30 off\",\"eligible partners pay 70 75 of the applicable certification voucher purchase price partner program costs are separate\",\"eligible salesforce partners at qualifying tiers appexchange isv exploration build select or summit consulting select or summit and cloud reseller base ridge or crest the percentage is 25 or 30 depending on tier and regional availability may vary\",\"an eligible partner user or key contact requests the code through the partner community support process one discount code per individual is available per calendar month and applies to the entire voucher purchase check the issued code and exam expiry codes cannot be combined transferred refunded or resold\",\"\",\"\",\"\",\"\"]"
     }
   }
 }

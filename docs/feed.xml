@@ -5,8 +5,38 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:19:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:05:24 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: Partner certification voucher purchase discounts (Salesforce)</title>
+      <link>https://help.salesforce.com/s/articleView?id=000391154&amp;language=en_US&amp;type=1</link>
+      <description>Discounted professional credential — not free. 25%–30% off. Remaining cost: Eligible partners pay 70%–75% of the applicable certification voucher purchase price. Partner program costs are separate. Eligibility: Eligible Salesforce partners at qualifying tiers: AppExchange ISV Exploration, Build, Select or Summit; Consulting Select or Summit; and Cloud Reseller Base, Ridge or Crest. The percentage is 25% or 30% depending on tier, and regional availability may vary. How to claim / redeem: An eligible partner user or Key Contact requests the code through the Partner Community support process. One discount code per individual is available per calendar month and applies to the entire voucher purchase. Check the issued code and exam expiry; codes cannot be combined, transferred, refunded or resold. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Enterprise software</category>
+      <category>Salesforce</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:37</guid>
+      <pubDate>Sat, 19 Dec 2026 07:05:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Success Plan and nonprofit certification exam discounts (Salesforce)</title>
+      <link>https://help.salesforce.com/s/articleView?id=005461883&amp;language=en_US&amp;type=1</link>
+      <description>Discounted professional credential — not free. 25%–50% off. Remaining cost: Eligible Premier Success Plan customers pay 75% of the applicable exam price; approved nonprofits pay 50%. Plan, licensing or organizational costs are separate. Eligibility: Premier Success Plan customers receive 25% off. Eligible employees need a valid Salesforce production license and a work email that matches their Trailblazer account. Nonprofit organizations may qualify for 50% off on request. Signature benefits depend on the customer contract. Certified Technical Architect and Architect Review Board exams are excluded. How to claim / redeem: Request a code through Salesforce Help or the nonprofit support team, then use it and sit the exam by the expiry stated with the code. Codes cannot be combined, transferred, refunded or resold. Confirm regional availability and the final exam price before registering. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Enterprise software</category>
+      <category>Salesforce</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:36</guid>
+      <pubDate>Sat, 19 Dec 2026 07:05:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Academic certification exam pricing (SAS)</title>
+      <link>https://www.sas.com/en_us/learn/academic-programs/resources/academic-discounts.geo.html</link>
+      <description>Discounted professional credential — not free. US$75 exam price. Remaining cost: US$75 per eligible SAS certification exam, plus applicable taxes. Eligibility: Current students, educators, faculty and staff at degree-granting institutions, and school-district employees. An academic email address is required. The offer is not available in India; candidates in Japan must contact their local SAS office. How to claim / redeem: Students and institutional staff join SAS Skill Builder for Students; educators use the SAS Educator Portal; school-district staff contact SAS Customer Service. Request the voucher before registration. Each voucher is valid for 90 days, covers one attempt and is nontransferable. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Data &amp; databases</category>
+      <category>SAS</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:35</guid>
+      <pubDate>Sat, 19 Dec 2026 07:05:24 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount updated: Kubestronaut certification coupons (CNCF)</title>
       <link>https://www.cncf.io/training/kubestronaut/</link>
