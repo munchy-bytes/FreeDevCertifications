@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 41,
+  "serial": 44,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -384,6 +384,36 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:44",
+      "title": "[Discount] Discount updated: Individual Exam referral discount (Red Hat)",
+      "link": "https://www.redhat.com/en/services/training/specials",
+      "description": "Discounted professional credential — not free. 15% off. Remaining cost: US$425 based on the US$500 standard exam list price; regional prices vary. A qualifying prior purchase is required to earn the code. Eligibility: Buy and complete an eligible Red Hat Individual Exam, open enrollment course or individual Learning Subscription, or receive a shared code from a qualifying customer. Enterprise subscriptions do not qualify. Available globally where permitted. How to claim / redeem: Apply the code to a future eligible Individual Exam purchase within 90 days of issue. Up to three uses in total, including shared uses. Cannot be combined with other discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "Red Hat",
+      "date": "2026-12-19T07:10:04.691Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:43",
+      "title": "[Discount] Discount updated: PMI certification member pricing (PMI)",
+      "link": "https://www.pmi.org/shop/us/p-/membership/pmi-membership/101010-101662",
+      "description": "Discounted professional credential — not free. Member pricing. Remaining cost: Varies by exam and location; regular membership dues are separate. Verified student membership is US$32/year. Eligibility: PMI members meeting the selected credential prerequisites (e.g. PMP, CAPM or PMI-ACP). Student membership requires annual student-status verification. How to claim / redeem: Sign in with active membership and compare member versus non-member exam pricing at checkout; PMI advertises up to 30% on eligible certification, renewal and eLearning benefits. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Project management & agile",
+      "provider": "PMI",
+      "date": "2026-12-19T07:10:04.691Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:42",
+      "title": "[Discount] Discount updated: Microsoft Certification academic pricing (Microsoft)",
+      "link": "https://learn.microsoft.com/en-us/credentials/certifications/student-discounts",
+      "description": "Discounted professional credential — not free. Academic price. Remaining cost: Varies by exam and country. Eligibility: Verified students and educators in eligible countries; India and China are excluded from the general academic pricing policy. How to claim / redeem: Verify academic status before paying and check final pricing during registration. Verification is valid for 12 months and must then be repeated. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & AI",
+      "provider": "Microsoft",
+      "date": "2026-12-19T07:10:04.691Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:41",
       "title": "[Discount] Discount available: Authorized Training Partner certification discounts (6sigmastudy)",
@@ -770,7 +800,7 @@
     "microsoft-academic": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Academic pricing\",null,\"academic price\",\"varies by exam and country\",\"verified students in eligible countries india and china excluded from the general academic pricing policy\",\"verify academic status before paying check final pricing during registration\",\"\",\"\",\"\",\"\"]"
+      "fingerprint": "[\"Academic pricing\",null,\"academic price\",\"varies by exam and country\",\"verified students and educators in eligible countries india and china are excluded from the general academic pricing policy\",\"verify academic status before paying and check final pricing during registration verification is valid for 12 months and must then be repeated\",\"\",\"\",\"\",\"\"]"
     },
     "google-launchpad": {
       "active": true,
@@ -825,7 +855,7 @@
     "pmi-member-pricing": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Membership benefit\",null,\"member pricing\",\"varies by exam and location membership dues are separate\",\"pmi members meeting the selected credential prerequisites e g pmp capm or pmi acp\",\"sign in with active membership and compare member versus non member exam pricing at checkout pmi advertises up to 30 on eligible certification renewal and elearning benefits\",\"\",\"\",\"\",\"\"]"
+      "fingerprint": "[\"Membership benefit\",null,\"member pricing\",\"varies by exam and location regular membership dues are separate verified student membership is us 32 year\",\"pmi members meeting the selected credential prerequisites e g pmp capm or pmi acp student membership requires annual student status verification\",\"sign in with active membership and compare member versus non member exam pricing at checkout pmi advertises up to 30 on eligible certification renewal and elearning benefits\",\"\",\"\",\"\",\"\"]"
     },
     "iiba-year-end-2026": {
       "active": true,
@@ -850,7 +880,7 @@
     "red-hat-individual-exam": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Promotion code\",15,\"15 off\",\"85 of the local exam list price a qualifying prior purchase is required to earn the code\",\"buy and complete an eligible red hat individual exam open enrollment course or individual learning subscription or receive a shared code from a qualifying customer enterprise subscriptions do not qualify available globally where permitted\",\"apply the code to a future eligible individual exam purchase within 90 days of issue up to three uses in total including shared uses cannot be combined with other discounts\",\"\",\"\",\"\",\"\"]"
+      "fingerprint": "[\"Promotion code\",15,\"15 off\",\"us 425 based on the us 500 standard exam list price regional prices vary a qualifying prior purchase is required to earn the code\",\"buy and complete an eligible red hat individual exam open enrollment course or individual learning subscription or receive a shared code from a qualifying customer enterprise subscriptions do not qualify available globally where permitted\",\"apply the code to a future eligible individual exam purchase within 90 days of issue up to three uses in total including shared uses cannot be combined with other discounts\",\"\",\"\",\"\",\"\"]"
     },
     "scrum-org-advanced-assessments": {
       "active": true,

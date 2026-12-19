@@ -15,7 +15,7 @@ window.DISCOUNT_CATALOG = {
       "redeem": "Use the emailed code or retrieve it from your learning profile. Enter it at Pearson VUE checkout within 30 days. Only online exams taken by the voucher expiry date qualify. No extensions. One voucher per certification exam.",
       "examBy": "",
       "url": "https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12612",
-      "verified": "2026-12-18"
+      "verified": "2026-12-19"
     },
     {
       "id": "aws-certified",
@@ -31,7 +31,7 @@ window.DISCOUNT_CATALOG = {
       "redeem": "Find the voucher in your certification account; apply to an eligible future exam or recertification. Check your voucher expiry.",
       "examBy": "",
       "url": "https://aws.amazon.com/certification/benefits/",
-      "verified": "2026-12-14"
+      "verified": "2026-12-19"
     },
     {
       "id": "microsoft-academic",
@@ -43,11 +43,11 @@ window.DISCOUNT_CATALOG = {
       "percent": null,
       "savings": "Academic price",
       "cost": "Varies by exam and country",
-      "eligibility": "Verified students in eligible countries; India and China excluded from the general academic pricing policy.",
-      "redeem": "Verify academic status before paying; check final pricing during registration.",
+      "eligibility": "Verified students and educators in eligible countries; India and China are excluded from the general academic pricing policy.",
+      "redeem": "Verify academic status before paying and check final pricing during registration. Verification is valid for 12 months and must then be repeated.",
       "examBy": "",
       "url": "https://learn.microsoft.com/en-us/credentials/certifications/student-discounts",
-      "verified": "2026-12-14"
+      "verified": "2026-12-19"
     },
     {
       "id": "google-launchpad",
@@ -63,7 +63,7 @@ window.DISCOUNT_CATALOG = {
       "redeem": "Associate Cloud Engineer, Cloud Digital Leader, Generative AI Leader or Associate Data Practitioner (also requires introductory data engineering course).",
       "examBy": "",
       "url": "https://cloud.google.com/edu/faculty/career-launchpad",
-      "verified": "2026-12-14"
+      "verified": "2026-12-19"
     },
     {
       "id": "aws-reinvent",
@@ -79,7 +79,7 @@ window.DISCOUNT_CATALOG = {
       "redeem": "No new claims. Retrieve your code in the attendee portal. AWS requires the exam appointment before January 31, 2027, even though the voucher expires January 31. One voucher per person. Cannot be combined with other offers.",
       "examBy": "2027-01-30",
       "url": "https://aws.amazon.com/events/reinvent/faqs/",
-      "verified": "2026-12-18"
+      "verified": "2026-12-19"
     },
     {
       "id": "cisco-netacad",
@@ -94,7 +94,7 @@ window.DISCOUNT_CATALOG = {
       "eligibility": "Qualifying Networking Academy learners who meet course and assessment requirements; not automatically available to all self-paced learners.",
       "redeem": "Check certification discount eligibility in your NetAcad profile and ask your academy about the qualifying course, amount and expiry.",
       "url": "https://www.netacad.com/resources/program-info/certification-discount-information",
-      "verified": "2026-12-14",
+      "verified": "2026-12-19",
       "sources": [
         "https://www.netacad.com/articles/news/s-receive-a-discount-for-your-certification-exam?courseLang=es-XL",
         "https://info.ihitc.net/program-info/2026.01/certification-info"
@@ -113,7 +113,7 @@ window.DISCOUNT_CATALOG = {
       "eligibility": "Employees of a qualifying 2026 Linux Foundation Silver member organization; ten coupons allocated per member organization.",
       "redeem": "Contact the organization’s designated membership representative for a coupon; apply to an eligible certification. Review renewed member terms in 2027.",
       "url": "https://training.linuxfoundation.org/about/member-benefits/",
-      "verified": "2026-12-14"
+      "verified": "2026-12-19"
     },
     {
       "id": "lf-tux",
@@ -128,7 +128,7 @@ window.DISCOUNT_CATALOG = {
       "eligibility": "Earn one point per US dollar or euro spent, up to 500 points a day. Local payments convert to USD or EUR before points accrue. Excludes FinOps Certified Practitioner, THRIVE subscriptions and bundles containing THRIVE. Invoice and redemption-code purchases earn no points.",
       "redeem": "In your LF profile, open Education → Training & Certifications → Rewards → My Coupons. Generate and use the code within one year of your last eligible purchase. Make a purchase each year to stay enrolled.",
       "url": "https://training.linuxfoundation.org/tux-rewards/",
-      "verified": "2026-12-18"
+      "verified": "2026-12-19"
     },
     {
       "id": "snowflake-india",
@@ -143,7 +143,7 @@ window.DISCOUNT_CATALOG = {
       "eligibility": "Exam delivered in India; no worldwide offer is implied.",
       "redeem": "Schedule through the Snowflake Certification Portal and verify regional pricing at checkout.",
       "url": "https://learn.snowflake.com/en/certifications/",
-      "verified": "2026-12-14"
+      "verified": "2026-12-19"
     },
     {
       "id": "databricks-university",
@@ -158,7 +158,7 @@ window.DISCOUNT_CATALOG = {
       "eligibility": "University Alliance students who successfully complete a Databricks course.",
       "redeem": "Join the University Alliance Student program through the official page and follow its instructions for eligible certification discounts.",
       "url": "https://www.databricks.com/university",
-      "verified": "2026-12-14",
+      "verified": "2026-12-19",
       "sources": [
         "https://www.databricks.com/es/university"
       ]
@@ -177,7 +177,7 @@ window.DISCOUNT_CATALOG = {
       "redeem": "Official distribution scheduled December 14. Redeem with your Customer Academy email in WebAssessor. Check your issued voucher for its actual expiration date; a universal exam deadline was not confirmed.",
       "url": "https://community.databricks.com/t5/learning-events/databricks-advanced-learning-festival-november-10-december-08/ec-p/179618",
       "claimBy": "2026-12-08",
-      "verified": "2026-12-14",
+      "verified": "2026-12-19",
       "sources": [
         "https://kb.databricks.com/en_US/training/how-do-i-request-a-certification-voucher"
       ]
@@ -195,7 +195,7 @@ window.DISCOUNT_CATALOG = {
       "eligibility": "To earn Kubestronaut status, hold active CKA, CKAD, CKS, KCNA and KCSA certifications together. Starting February 15, 2027, CKNE is also required. Approved Kubestronauts get five coupons per year to use or share.",
       "redeem": "Use each coupon for one CNCF exam, excluding bundles. Check the issued expiry. Renew expired certifications by year-end to retain status and receive the next annual coupons in January.",
       "url": "https://www.cncf.io/training/kubestronaut/",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "sources": [
         "https://www.cncf.io/training/kubestronaut/kubestronaut-faq/"
       ]
@@ -214,7 +214,7 @@ window.DISCOUNT_CATALOG = {
       "redeem": "Use your event code by December 31, 2026 to save 25% on a two-attempt SAP Certification booking. Check your confirmation email for terms and your booking for the exam deadline.",
       "url": "https://learning.sap.com/teched?url_id=text-sapcommunity-prdteng-TechEd-LSC",
       "redeemBy": "2026-12-31",
-      "verified": "2026-12-17",
+      "verified": "2026-12-19",
       "sources": [
         "https://www.sap.com/events/teched/virtual.html?url_id=ctabutton-glo-sap-splash",
         "https://learning.sap.com/connect"
@@ -229,15 +229,16 @@ window.DISCOUNT_CATALOG = {
       "kind": "Membership benefit",
       "percent": null,
       "savings": "Member pricing",
-      "cost": "Varies by exam and location; membership dues are separate",
-      "eligibility": "PMI members meeting the selected credential prerequisites (e.g. PMP, CAPM or PMI-ACP).",
+      "cost": "Varies by exam and location; regular membership dues are separate. Verified student membership is US$32/year",
+      "eligibility": "PMI members meeting the selected credential prerequisites (e.g. PMP, CAPM or PMI-ACP). Student membership requires annual student-status verification.",
       "redeem": "Sign in with active membership and compare member versus non-member exam pricing at checkout; PMI advertises up to 30% on eligible certification, renewal and eLearning benefits.",
       "url": "https://www.pmi.org/shop/us/p-/membership/pmi-membership/101010-101662",
       "sources": [
         "https://www.pmi.org/certifications/certified-associate-capm/",
-        "https://www.pmi.org/certifications/project-management-pmp/"
+        "https://www.pmi.org/certifications/project-management-pmp/",
+        "https://www.pmi.org/shop/us/p-/membership/pmi-student-membership/memb-b-02"
       ],
-      "verified": "2026-12-14"
+      "verified": "2026-12-19"
     },
     {
       "id": "iiba-year-end-2026",
@@ -257,7 +258,7 @@ window.DISCOUNT_CATALOG = {
       "sources": [
         "https://www.iiba.org/business-analysis-certifications/iiba-certifications/"
       ],
-      "verified": "2026-12-18"
+      "verified": "2026-12-19"
     },
     {
       "id": "isaca-member-exams",
@@ -278,7 +279,7 @@ window.DISCOUNT_CATALOG = {
         "https://www.isaca.org/credentialing/crisc",
         "https://support.isaca.org/s/article/What-are-all-of-the-possible-costs-associated-with-becoming-CISA-CISM-CGEIT-CRISC-certified-1597877239642"
       ],
-      "verified": "2026-12-18"
+      "verified": "2026-12-19"
     },
     {
       "id": "zaka-ml-student",
@@ -293,7 +294,7 @@ window.DISCOUNT_CATALOG = {
       "eligibility": "Students applying to the Machine Learning Specialization; Python fundamentals and familiarity with Python data libraries expected. Confirm student eligibility and cohort availability directly.",
       "redeem": "Apply through the official program page and request a written student price before payment. Program includes capstone projects and a ZAKA-issued certification; external CertNexus certification is a separate opportunity and exam fees are not confirmed as included.",
       "url": "https://zaka.ai/machine-learning/",
-      "verified": "2026-12-14"
+      "verified": "2026-12-19"
     },
     {
       "id": "lf-glide26",
@@ -310,7 +311,7 @@ window.DISCOUNT_CATALOG = {
       "url": "https://training.linuxfoundation.org/blog/glide-into-a-season-of-learning-save-40-sitewide/",
       "opens": "2026-12-15",
       "claimBy": "2026-12-18",
-      "verified": "2026-12-17"
+      "verified": "2026-12-19"
     },
     {
       "id": "red-hat-individual-exam",
@@ -321,11 +322,11 @@ window.DISCOUNT_CATALOG = {
       "kind": "Promotion code",
       "percent": 15,
       "savings": "15% off",
-      "cost": "85% of the local exam list price. A qualifying prior purchase is required to earn the code.",
+      "cost": "US$425 based on the US$500 standard exam list price; regional prices vary. A qualifying prior purchase is required to earn the code",
       "eligibility": "Buy and complete an eligible Red Hat Individual Exam, open enrollment course or individual Learning Subscription, or receive a shared code from a qualifying customer. Enterprise subscriptions do not qualify. Available globally where permitted.",
       "redeem": "Apply the code to a future eligible Individual Exam purchase within 90 days of issue. Up to three uses in total, including shared uses. Cannot be combined with other discounts.",
       "url": "https://www.redhat.com/en/services/training/specials",
-      "verified": "2026-12-18"
+      "verified": "2026-12-19"
     },
     {
       "id": "scrum-org-advanced-assessments",
@@ -345,7 +346,7 @@ window.DISCOUNT_CATALOG = {
         "https://www.scrum.org/courses/professional-scrum-product-owner-training",
         "https://www.scrum.org/courses/professional-scrum-master-advanced-training"
       ],
-      "verified": "2026-12-18"
+      "verified": "2026-12-19"
     },
     {
       "id": "sas-academic",

@@ -5,8 +5,38 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:09:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:10:04 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount updated: Individual Exam referral discount (Red Hat)</title>
+      <link>https://www.redhat.com/en/services/training/specials</link>
+      <description>Discounted professional credential — not free. 15% off. Remaining cost: US$425 based on the US$500 standard exam list price; regional prices vary. A qualifying prior purchase is required to earn the code. Eligibility: Buy and complete an eligible Red Hat Individual Exam, open enrollment course or individual Learning Subscription, or receive a shared code from a qualifying customer. Enterprise subscriptions do not qualify. Available globally where permitted. How to claim / redeem: Apply the code to a future eligible Individual Exam purchase within 90 days of issue. Up to three uses in total, including shared uses. Cannot be combined with other discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>Red Hat</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:44</guid>
+      <pubDate>Sat, 19 Dec 2026 07:10:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount updated: PMI certification member pricing (PMI)</title>
+      <link>https://www.pmi.org/shop/us/p-/membership/pmi-membership/101010-101662</link>
+      <description>Discounted professional credential — not free. Member pricing. Remaining cost: Varies by exam and location; regular membership dues are separate. Verified student membership is US$32/year. Eligibility: PMI members meeting the selected credential prerequisites (e.g. PMP, CAPM or PMI-ACP). Student membership requires annual student-status verification. How to claim / redeem: Sign in with active membership and compare member versus non-member exam pricing at checkout; PMI advertises up to 30% on eligible certification, renewal and eLearning benefits. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Project management &amp; agile</category>
+      <category>PMI</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:43</guid>
+      <pubDate>Sat, 19 Dec 2026 07:10:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount updated: Microsoft Certification academic pricing (Microsoft)</title>
+      <link>https://learn.microsoft.com/en-us/credentials/certifications/student-discounts</link>
+      <description>Discounted professional credential — not free. Academic price. Remaining cost: Varies by exam and country. Eligibility: Verified students and educators in eligible countries; India and China are excluded from the general academic pricing policy. How to claim / redeem: Verify academic status before paying and check final pricing during registration. Verification is valid for 12 months and must then be repeated. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; AI</category>
+      <category>Microsoft</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:42</guid>
+      <pubDate>Sat, 19 Dec 2026 07:10:04 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Authorized Training Partner certification discounts (6sigmastudy)</title>
       <link>https://www.6sigmastudy.com/partners/why-partner-with-us</link>
