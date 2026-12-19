@@ -5,8 +5,28 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:05:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:07:28 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: VMUG Advantage VMware certification voucher (VMUG / Broadcom)</title>
+      <link>https://vmug.com/vmug-advantage-benefits</link>
+      <description>Discounted professional credential — not free. $125 off. Remaining cost: $125 remaining exam fee for the eligible $250 exam, plus a $210/year VMUG Advantage membership unless already held. Eligibility: Current VMUG Advantage members. VMUG describes the current benefit as $125 off VMware certification testing fees and as 50% off a certification exam fee; Broadcom specifically confirms VCP and VCAP exams. How to claim / redeem: Sign in with an active VMUG Advantage membership and submit the official certification voucher request form before registration. Confirm the chosen VCP or VCAP exam is eligible and check the issued voucher&apos;s validity and regional terms before paying. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>VMUG / Broadcom</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:39</guid>
+      <pubDate>Sat, 19 Dec 2026 07:07:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Terraform Associate holder — Professional exam discount (HashiCorp)</title>
+      <link>https://developer.hashicorp.com/certifications/terraform-infrastructure-engineer-professional</link>
+      <description>Discounted professional credential — not free. Limited-time discount; amount not published. Remaining cost: Discounted share of the US$200 Terraform Infrastructure Engineer Professional exam price, plus applicable taxes and fees; exact payable amount is provided by HashiCorp. Eligibility: Holders of an unexpired HashiCorp Certified: Terraform Associate credential. The official page describes this as a limited-time offer but does not publish an end date or discount amount. How to claim / redeem: Email certifications@hashicorp.com before registering and request the Associate-holder discount. Obtain the exact price, validity and redemption instructions in writing before payment. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>HashiCorp</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:38</guid>
+      <pubDate>Sat, 19 Dec 2026 07:07:28 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Partner certification voucher purchase discounts (Salesforce)</title>
       <link>https://help.salesforce.com/s/articleView?id=000391154&amp;language=en_US&amp;type=1</link>

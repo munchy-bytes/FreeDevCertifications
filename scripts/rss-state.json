@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 37,
+  "serial": 39,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -384,6 +384,26 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:39",
+      "title": "[Discount] Discount available: VMUG Advantage VMware certification voucher (VMUG / Broadcom)",
+      "link": "https://vmug.com/vmug-advantage-benefits",
+      "description": "Discounted professional credential — not free. $125 off. Remaining cost: $125 remaining exam fee for the eligible $250 exam, plus a $210/year VMUG Advantage membership unless already held. Eligibility: Current VMUG Advantage members. VMUG describes the current benefit as $125 off VMware certification testing fees and as 50% off a certification exam fee; Broadcom specifically confirms VCP and VCAP exams. How to claim / redeem: Sign in with an active VMUG Advantage membership and submit the official certification voucher request form before registration. Confirm the chosen VCP or VCAP exam is eligible and check the issued voucher's validity and regional terms before paying. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "VMUG / Broadcom",
+      "date": "2026-12-19T07:07:28.258Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:38",
+      "title": "[Discount] Discount available: Terraform Associate holder — Professional exam discount (HashiCorp)",
+      "link": "https://developer.hashicorp.com/certifications/terraform-infrastructure-engineer-professional",
+      "description": "Discounted professional credential — not free. Limited-time discount; amount not published. Remaining cost: Discounted share of the US$200 Terraform Infrastructure Engineer Professional exam price, plus applicable taxes and fees; exact payable amount is provided by HashiCorp. Eligibility: Holders of an unexpired HashiCorp Certified: Terraform Associate credential. The official page describes this as a limited-time offer but does not publish an end date or discount amount. How to claim / redeem: Email certifications@hashicorp.com before registering and request the Associate-holder discount. Obtain the exact price, validity and redemption instructions in writing before payment. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "HashiCorp",
+      "date": "2026-12-19T07:07:28.258Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:37",
       "title": "[Discount] Discount available: Partner certification voucher purchase discounts (Salesforce)",
@@ -831,6 +851,16 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Institutional program\",null,\"25 30 off\",\"eligible partners pay 70 75 of the applicable certification voucher purchase price partner program costs are separate\",\"eligible salesforce partners at qualifying tiers appexchange isv exploration build select or summit consulting select or summit and cloud reseller base ridge or crest the percentage is 25 or 30 depending on tier and regional availability may vary\",\"an eligible partner user or key contact requests the code through the partner community support process one discount code per individual is available per calendar month and applies to the entire voucher purchase check the issued code and exam expiry codes cannot be combined transferred refunded or resold\",\"\",\"\",\"\",\"\"]"
+    },
+    "hashicorp-terraform-associate-professional": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Loyalty benefit\",null,\"limited time discount amount not published\",\"discounted share of the us 200 terraform infrastructure engineer professional exam price plus applicable taxes and fees exact payable amount is provided by hashicorp\",\"holders of an unexpired hashicorp certified terraform associate credential the official page describes this as a limited time offer but does not publish an end date or discount amount\",\"email certifications hashicorp com before registering and request the associate holder discount obtain the exact price validity and redemption instructions in writing before payment\",\"\",\"\",\"\",\"\"]"
+    },
+    "vmug-advantage-certification": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Membership benefit\",50,\"125 off\",\"125 remaining exam fee for the eligible 250 exam plus a 210 year vmug advantage membership unless already held\",\"current vmug advantage members vmug describes the current benefit as 125 off vmware certification testing fees and as 50 off a certification exam fee broadcom specifically confirms vcp and vcap exams\",\"sign in with an active vmug advantage membership and submit the official certification voucher request form before registration confirm the chosen vcp or vcap exam is eligible and check the issued voucher s validity and regional terms before paying\",\"\",\"\",\"\",\"\"]"
     }
   }
 }

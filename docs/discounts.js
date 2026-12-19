@@ -397,6 +397,43 @@ window.DISCOUNT_CATALOG = {
         "https://help.salesforce.com/s/articleView?id=005461883&language=en_US&type=1"
       ],
       "verified": "2026-12-19"
+    },
+    {
+      "id": "hashicorp-terraform-associate-professional",
+      "provider": "HashiCorp",
+      "domain": "hashicorp.com",
+      "title": "Terraform Associate holder — Professional exam discount",
+      "category": "Cloud & systems",
+      "kind": "Loyalty benefit",
+      "percent": null,
+      "savings": "Limited-time discount; amount not published",
+      "cost": "Discounted share of the US$200 Terraform Infrastructure Engineer Professional exam price, plus applicable taxes and fees; exact payable amount is provided by HashiCorp",
+      "eligibility": "Holders of an unexpired HashiCorp Certified: Terraform Associate credential. The official page describes this as a limited-time offer but does not publish an end date or discount amount.",
+      "redeem": "Email certifications@hashicorp.com before registering and request the Associate-holder discount. Obtain the exact price, validity and redemption instructions in writing before payment.",
+      "url": "https://developer.hashicorp.com/certifications/terraform-infrastructure-engineer-professional",
+      "sources": [
+        "https://developer.hashicorp.com/certifications/terraform-associate"
+      ],
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "vmug-advantage-certification",
+      "provider": "VMUG / Broadcom",
+      "domain": "vmug.com",
+      "title": "VMUG Advantage VMware certification voucher",
+      "category": "Cloud & systems",
+      "kind": "Membership benefit",
+      "percent": 50,
+      "savings": "$125 off",
+      "cost": "$125 remaining exam fee for the eligible $250 exam, plus a $210/year VMUG Advantage membership unless already held",
+      "eligibility": "Current VMUG Advantage members. VMUG describes the current benefit as $125 off VMware certification testing fees and as 50% off a certification exam fee; Broadcom specifically confirms VCP and VCAP exams.",
+      "redeem": "Sign in with an active VMUG Advantage membership and submit the official certification voucher request form before registration. Confirm the chosen VCP or VCAP exam is eligible and check the issued voucher's validity and regional terms before paying.",
+      "url": "https://vmug.com/vmug-advantage-benefits",
+      "sources": [
+        "https://vmug.com/memberships",
+        "https://investors.broadcom.com/node/62671/pdf"
+      ],
+      "verified": "2026-12-19"
     }
   ],
   "addedOn": {
@@ -422,6 +459,8 @@ window.DISCOUNT_CATALOG = {
     "scrum-org-advanced-assessments": "2026-12-18",
     "sas-academic": "2026-12-19",
     "salesforce-success-nonprofit": "2026-12-19",
-    "salesforce-partner-vouchers": "2026-12-19"
+    "salesforce-partner-vouchers": "2026-12-19",
+    "hashicorp-terraform-associate-professional": "2026-12-19",
+    "vmug-advantage-certification": "2026-12-19"
   }
 };
