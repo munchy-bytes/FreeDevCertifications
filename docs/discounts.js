@@ -468,6 +468,24 @@ window.DISCOUNT_CATALOG = {
         "https://www.6sigmastudy.com/classes/certification-enrollment"
       ],
       "verified": "2026-12-19"
+    },
+    {
+      "id": "lf-thrive-one-certification",
+      "provider": "Linux Foundation",
+      "domain": "linuxfoundation.org",
+      "title": "THRIVE-ONE Annual certification coupon",
+      "category": "Cloud & systems",
+      "kind": "Membership benefit",
+      "percent": 40,
+      "savings": "40% off",
+      "cost": "60% of the eligible certification price, plus the US$360/year THRIVE-ONE Annual subscription unless already held",
+      "eligibility": "THRIVE-ONE Annual subscribers. The monthly plan does not list this certification coupon. Certifications are not included in the subscription itself; the annual benefit supplies a separate 40% savings coupon.",
+      "redeem": "Use the annual subscriber coupon for an eligible certification purchase, or choose the official certification-plus-annual-subscription bundle. Confirm the selected certification, final price and coupon validity before payment. Discount coupons cannot be applied to promotional pricing.",
+      "url": "https://training.linuxfoundation.org/subscriptions/",
+      "sources": [
+        "https://training.linuxfoundation.org/about/faqs/promotions-faq/"
+      ],
+      "verified": "2026-12-20"
     }
   ],
   "addedOn": {
@@ -497,6 +515,7 @@ window.DISCOUNT_CATALOG = {
     "hashicorp-terraform-associate-professional": "2026-12-19",
     "vmug-advantage-certification": "2026-12-19",
     "scrumstudy-university-partner": "2026-12-19",
-    "6sigmastudy-atp-discount": "2026-12-19"
+    "6sigmastudy-atp-discount": "2026-12-19",
+    "lf-thrive-one-certification": "2026-12-20"
   }
 };

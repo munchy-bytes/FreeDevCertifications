@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 44,
+  "serial": 45,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -384,6 +384,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:45",
+      "title": "[Discount] Discount available: THRIVE-ONE Annual certification coupon (Linux Foundation)",
+      "link": "https://training.linuxfoundation.org/subscriptions/",
+      "description": "Discounted professional credential — not free. 40% off. Remaining cost: 60% of the eligible certification price, plus the US$360/year THRIVE-ONE Annual subscription unless already held. Eligibility: THRIVE-ONE Annual subscribers. The monthly plan does not list this certification coupon. Certifications are not included in the subscription itself; the annual benefit supplies a separate 40% savings coupon. How to claim / redeem: Use the annual subscriber coupon for an eligible certification purchase, or choose the official certification-plus-annual-subscription bundle. Confirm the selected certification, final price and coupon validity before payment. Discount coupons cannot be applied to promotional pricing. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "Linux Foundation",
+      "date": "2026-12-20T06:58:26.018Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:44",
       "title": "[Discount] Discount updated: Individual Exam referral discount (Red Hat)",
@@ -921,6 +931,11 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Institutional program\",null,\"up to 60 off\",\"variable remaining exam price offered through the authorized partner partner training or service fees are separate\",\"learners purchasing an eligible 6sigmastudy certification exam through a current authorized training partner the partner determines which exams and discount level are offered\",\"verify the provider in 6sigmastudy s official partner network request an itemized exam price and voucher terms and confirm any recurring preparatory course charge before payment\",\"\",\"\",\"\",\"\"]"
+    },
+    "lf-thrive-one-certification": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Membership benefit\",40,\"40 off\",\"60 of the eligible certification price plus the us 360 year thrive one annual subscription unless already held\",\"thrive one annual subscribers the monthly plan does not list this certification coupon certifications are not included in the subscription itself the annual benefit supplies a separate 40 savings coupon\",\"use the annual subscriber coupon for an eligible certification purchase or choose the official certification plus annual subscription bundle confirm the selected certification final price and coupon validity before payment discount coupons cannot be applied to promotional pricing\",\"\",\"\",\"\",\"\"]"
     }
   }
 }
