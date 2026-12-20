@@ -2,6 +2,20 @@ window.CATALOG = {
   "reviewed": "December 12, 2026",
   "active": [
     [
+      "TechXtramile",
+      "Google Career Certificate Scholarship – January 2027",
+      "MIS & IT management",
+      "Full scholarship",
+      "Apply once by December 21, 2026. TechXtramile and Google are selecting 500 recipients on a rolling basis. Choose one Google certificate on Coursera: AI Professional, IT Support, Data Analytics, UX Design, Project Management, Digital Marketing & E-commerce or Cybersecurity. All required coursework, assessments and certificate issuance are free for recipients. Applicants must be 18 or older. Priority goes to people aged 18–33 from underrepresented, vulnerable or marginalized communities. No degree or experience required. No country restriction is stated. You need a computer, internet, ID and the ability to study independently in English. Allow 3–6 months for self-paced study. No fixed funding end date or completion deadline is published.",
+      "https://techxtramile.org/gccsp-applications-re-opening-november-2026/",
+      null,
+      {
+        "opens": "2026-11-23",
+        "claimBy": "2026-12-21",
+        "terms": "https://techxtramile.org/gccsp-faq/"
+      }
+    ],
+    [
       "Neo4j",
       "Neo4j Certified Professional",
       "Data & databases",
@@ -627,6 +641,7 @@ window.CATALOG = {
   ],
   "updatedAt": "2026-12-14T15:41:14.031Z",
   "addedOn": {
+    "TechXtramile|Google Career Certificate Scholarship – January 2027": "2026-12-20",
     "UK Government Digital Service|Get Tech Certified 2026": "2026-12-12",
     "Boomi|Boomi Training & Certification": "2026-12-13",
     "SCRUMstudy|Scrum Fundamentals Certified (SFC™)": "2026-12-13",

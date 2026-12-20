@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 45,
+  "serial": 46,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -66,6 +66,11 @@
       "active": false,
       "fingerprint": "[\"Expired offer\",\"\",\"\",\"\",null,\"\"]",
       "relevant": false
+    },
+    "TechXtramile|Google Career Certificate Scholarship – January 2027": {
+      "active": true,
+      "fingerprint": "[\"Full scholarship\",\"2026-11-23\",\"2026-12-21\",\"\",null,\"applicants must be 18 or older\"]",
+      "relevant": true
     },
     "Neo4j|Neo4j Certified Professional": {
       "active": true,
@@ -384,6 +389,15 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:46",
+      "title": "[Free] New opportunity: Google Career Certificate Scholarship – January 2027 (TechXtramile)",
+      "link": "https://techxtramile.org/gccsp-applications-re-opening-november-2026/",
+      "description": "Apply once by December 21, 2026. TechXtramile and Google are selecting 500 recipients on a rolling basis. Choose one Google certificate on Coursera: AI Professional, IT Support, Data Analytics, UX Design, Project Management, Digital Marketing & E-commerce or Cybersecurity. All required coursework, assessments and certificate issuance are free for recipients. Applicants must be 18 or older. Priority goes to people aged 18–33 from underrepresented, vulnerable or marginalized communities. No degree or experience required. No country restriction is stated. You need a computer, internet, ID and the ability to study independently in English. Allow 3–6 months for self-paced study. No fixed funding end date or completion deadline is published. Credential type: Full scholarship. Application deadline: 2026-12-21. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "MIS & IT management",
+      "provider": "TechXtramile",
+      "date": "2026-12-20T21:27:57.406Z"
+    },
     {
       "id": "urn:freedevcertifications:event:45",
       "title": "[Discount] Discount available: THRIVE-ONE Annual certification coupon (Linux Foundation)",
