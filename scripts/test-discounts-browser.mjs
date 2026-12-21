@@ -82,6 +82,22 @@ try{
    const adjacent=await p.locator(".bento-community-stack").boundingBox();
    assert.ok(Math.abs(adjacent.height-height)<2,"Community tiles align with hero");
  }}if(file==="index.html"){await p.locator("#hero-count").waitFor();assert.equal(await p.locator(".hero-main").count(),1);assert.equal(await p.locator(".bento-community-stack .bento-stat").count(),1);assert.equal(await p.locator(".bento-community-stack .bento-write").count(),1);assert.equal(await p.locator(".bento-community-stack .bento-write").getAttribute("href"),"https://medium.com/munchy-bytes/write-for-tech-blog-9f2c3293421e");assert.equal(await p.locator(".bento-community-stack #hero-count").count(),1);}assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2),false,"Page overflow "+file);}
+ // Use a future month so the check survives changes to the real scholarship cycle.
+ const preview=await context.newPage();
+ const catalogJs=readFileSync(path.join(root,"catalog.js"),"utf8");
+ await preview.route("**/catalog.js*",route=>route.fulfill({contentType:"application/javascript",
+   body:catalogJs+'\nwindow.CATALOG.upcoming=[["Test Foundation","Preview scholarship","Software development","Full scholarship","Prepare now","https://example.org/",null,{"opensMonth":"2099-04"}]];'}));
+ await preview.goto(origin+"/?view=upcoming#workspace");
+ assert.equal(await preview.locator("#collection-heading").textContent(),"Upcoming opportunities");
+ await preview.locator("#provider").selectOption("Test Foundation");
+ await preview.locator("#search").fill("preview");
+ assert.equal(await preview.locator("#cards .cert").count(),1);
+ assert.match(await preview.locator("#cards").innerText(),/April 2099/);
+ assert.ok(await preview.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ await preview.locator("#clear-active-filters").click();
+ assert.equal(await preview.locator("#cards").getByText("Preview scholarship",{exact:true}).count(),0);
+ assert.equal(await preview.locator("#cards .cert").count(),Number(await preview.locator("#hero-count").textContent()));
+ await preview.close();
  // A new session must require explicit activation on every page.
  const fresh=await browser.newContext({viewport:{width,height:900}});await fresh.addInitScript(()=>localStorage.setItem("fdc-analytics-consent-v1","denied"));await fresh.route("**/*",route=>route.request().url().startsWith(origin)?route.continue():route.abort());const q=await fresh.newPage();
  await q.goto(origin+"/archive.html");assert.equal(await q.locator("#memorial-tribute").evaluate(x=>x.open),false);

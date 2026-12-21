@@ -55,6 +55,12 @@ if (!scope || scope === 'free') {
   const path = 'docs/catalog.js';
   const data = catalog(path, 'CATALOG');
   console.log('Free catalog, reviewed', data.reviewed);
+  for (const row of data.upcoming || []) {
+    const month = row[7]?.opensMonth;
+    assert(/^\d{4}-(0[1-9]|1[0-2])$/.test(month), row[1]);
+    assert(!data.active.some(r => r[0] === row[0] && r[1] === row[1]), row[1]);
+    console.log(month <= day.slice(0,7) ? 'Recheck now' : 'Upcoming', month, row[1], row[5]);
+  }
   inventory(data.active.map(row => [row[0] + '|' + row[1], row[7]]));
   if (scope) {
     assert(Date.parse(data.updatedAt) <= +now, 'Check system clock');

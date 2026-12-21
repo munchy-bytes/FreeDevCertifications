@@ -1,5 +1,17 @@
 window.CATALOG = {
   "reviewed": "December 12, 2026",
+  "upcoming": [
+    [
+      "Linux Foundation",
+      "Shubhra Kar Linux Foundation Training (LiFT) Scholarship 2027",
+      "Software development",
+      "Full scholarship",
+      "Selected recipients get open source training and certification exams at no cost. To prepare, identify a skill you want to build and how you would use it in an open source project. Check the official page for the exact opening date, eligibility and deadline.",
+      "https://training.linuxfoundation.org/about/scholarships/",
+      null,
+      { "opensMonth": "2027-04" }
+    ]
+  ],
   "active": [
     [
       "TechXtramile",
@@ -639,7 +651,7 @@ window.CATALOG = {
       "2026"
     ]
   ],
-  "updatedAt": "2026-12-14T15:41:14.031Z",
+  "updatedAt": "2026-12-21T10:01:35Z",
   "addedOn": {
     "TechXtramile|Google Career Certificate Scholarship – January 2027": "2026-12-20",
     "UK Government Digital Service|Get Tech Certified 2026": "2026-12-12",

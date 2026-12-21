@@ -8,7 +8,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 14, 2026, 15:41 UTC**
+**Last updated: December 21, 2026, 10:01 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Certification discounts](https://munchy-bytes.github.io/FreeDevCertifications/discounts.html)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)** · **[Email updates via follow.it](https://follow.it/freedevcertifications-munchy-bytes?leanpub)**
 
@@ -21,6 +21,8 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 Credential classifications distinguish exam-based certifications, voucher-dependent exams, lab-based microcredentials, assessed/course-based certificates, and multi-credential catalogs. A listing is not necessarily a single exam. Dates below are as reviewed December 12, 2026; the website automatically moves expired dated offers to its archive.
 
 **Scope:** Scope includes computer science, IT, project/program management, agile and Scrum, management information systems (MIS), business analysis, IT service management, enterprise systems (ERP/CRM), IT governance, audit/risk, process improvement and digital transformation. Professional associations, standards bodies, universities and other credible issuers qualify as well as technology companies; unrelated general management credentials are outside the scope. Include professional certification exams, fully funded vouchers, provider-designated professional certificates and certifications, standalone professional skills assessments and professional microcredentials. Ordinary online-course completion or participation certificates and training-only badges are out of scope, even if the course has an assessment. See [the inclusion policy](Contributing.md#credential-inclusion-policy).
+
+[Upcoming opportunities](https://munchy-bytes.github.io/FreeDevCertifications/?view=upcoming#workspace) lists announced application windows and preparation tips. The [Linux Foundation LiFT Scholarship](https://training.linuxfoundation.org/about/scholarships/) opens in April 2027.
 
 **Scholarships and financial aid:** The directory also monitors Udacity Nanodegrees, edX Professional Certificate programs, Coursera Professional Certificates and equivalent relevant professional programs. Full scholarships are separately labeled and subject to selection; partial awards and verified financial aid appear in Discounts, not as free credentials. Ordinary course completion certificates, free trials and academic degree scholarships remain excluded. See [funded professional learning programs](Contributing.md#funded-professional-learning-programs) for official monitoring sources and verification requirements.
 
@@ -166,6 +168,8 @@ These historical images illustrate credentials, including retired versions. Use 
 ## Contributing
 
 Open an issue or pull request with the official credential name, provider URL, evidence of free exam or assessment, eligibility, required costs, expiry date and date checked. Distinguish free exams, conditional vouchers, skills credentials and course completion certificates. Clearly mark historical offers.
+
+When a provider announces only an opening month, use `upcoming` with `opensMonth` (YYYY-MM). These previews stay outside active totals and RSS. Verify applications and funding before moving a preview to `active`. Previews disappear after the announced month. Scholarships in `active` with a future `opens` date appear in Upcoming until that day.
 
 The static website lives in `docs/`. For catalog updates, edit `docs/catalog.js` and the README together. Set `updatedAt` to the actual successful update time in ISO 8601 UTC (e.g. `2026-12-12T12:31:48Z`); do not substitute the visitor's page-load time. Advance `reviewed` only when a catalog review is actually performed. Enable GitHub Pages from the `main` branch, `/docs` folder. No build step is required.
 
