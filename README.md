@@ -8,7 +8,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 21, 2026, 10:01 UTC**
+**Last updated: December 21, 2026, 10:09 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Certification discounts](https://munchy-bytes.github.io/FreeDevCertifications/discounts.html)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)** · **[Email updates via follow.it](https://follow.it/freedevcertifications-munchy-bytes?leanpub)**
 
@@ -64,6 +64,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 
 | Provider | Credential | Category | Details |
 | --- | --- | --- | --- |
+| AWS | [Student Rewards – AWS Foundational Certification exam voucher](https://builder.aws.com/content/3I1qkUtKhwU6K1VaGkfYRwtbz3o/introducing-student-rewards-on-aws-builder-center) | AI & cloud | Higher education students must verify enrollment through SheerID, complete their AWS Builder Center profile with a photo and About section, and earn 21 badges to unlock a $100 Foundational exam voucher. Check your reward for eligible exams, redemption instructions and expiry. |
 | MongoDB | [MongoDB Associate Database Administrator](https://www.mongodb.com/students) | Data & databases | Eligible students: verify GitHub Student Developer Pack membership and complete the relevant learning path. |
 | MongoDB | [MongoDB Associate Developer](https://www.mongodb.com/students) | Data & databases | Eligible students: verify GitHub Student Developer Pack membership and complete the relevant learning path. |
 | MongoDB | [MongoDB certifications for educators](https://www.mongodb.com/academia) | Data & databases | Join MongoDB for Educators and complete the Developer or DBA learning path. |

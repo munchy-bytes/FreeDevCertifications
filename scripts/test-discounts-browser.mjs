@@ -16,7 +16,7 @@ for(const o of catalog.offers){
   for(const k of ["opens","claimBy","redeemBy","examBy","verified"])if(o[k])assert.match(o[k],/^\d{4}-\d{2}-\d{2}$/);
 }
 const day=new Date().toISOString().slice(0,10);
-const active=catalog.offers.filter(o=>!(o.status==="Expired"||o.redeemBy&&o.redeemBy<day||o.examBy&&o.examBy<day||o.claimBy&&o.claimBy<day&&!o.examBy&&o.kind!=="Existing vouchers only")&&(!o.opens||o.opens<=day));
+const active=catalog.offers.filter(o=>!(o.status==="Expired"||o.redeemBy&&o.redeemBy<day||o.examBy&&o.examBy<day||(o.claimClosesAt?Date.now()>=Date.parse(o.claimClosesAt):o.claimBy&&o.claimBy<day)&&!o.examBy&&o.kind!=="Existing vouchers only")&&(!o.opens||o.opens<=day));
 const server=createServer((req,res)=>{
   const pathname=new URL(req.url,"http://localhost").pathname;
   const file=path.resolve(root,"."+ (pathname==="/"?"/index.html":pathname));

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 46,
+  "serial": 48,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -66,6 +66,11 @@
       "active": false,
       "fingerprint": "[\"Expired offer\",\"\",\"\",\"\",null,\"\"]",
       "relevant": false
+    },
+    "AWS|Student Rewards – AWS Foundational Certification exam voucher": {
+      "active": true,
+      "fingerprint": "[\"Conditional voucher\",\"\",\"\",\"\",null,\"check your reward for eligible exams redemption instructions and expiry|higher education students must verify enrollment through sheerid complete their aws builder center profile with a photo and about section and earn 21 badges to unlock a 100 foundational exam voucher\"]",
+      "relevant": true
     },
     "TechXtramile|Google Career Certificate Scholarship – January 2027": {
       "active": true,
@@ -389,6 +394,25 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:48",
+      "title": "[Discount] Discount available: EC-Council exam vouchers for UBC and SFU students – Winter 2026 (MattaLabs)",
+      "link": "https://www.mattalabsfoods.com/scholarships",
+      "description": "Discounted professional credential — not free. Up to 10% base award. Remaining cost: At least 90% of the voucher price with the base award alone, plus applicable taxes and fees. Retakes, renewals and membership are excluded. Eligibility: Currently enrolled University of British Columbia or Simon Fraser University students with proof of enrollment. Competitive selection, one application and award per person. MattaLabs lists an extra 5% for an eligible Live Class and 5% for buying at least two eligible vouchers. Confirm the final rate and eligible exam in writing. How to claim / redeem: Verify the partnership with EC-Council before sharing documents. Apply by email using the sponsor’s checklist before 12:00 AM Pacific on December 27, 2026 (the start of the day). If selected in writing, pay only EC-Council directly at the adjusted price by December 29, 2026 unless extended in writing. Check the issued voucher for the exam deadline. Claim deadline: 2026-12-27. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cybersecurity",
+      "provider": "MattaLabs",
+      "date": "2026-12-21T10:10:00.783Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:47",
+      "title": "[Free] New opportunity: Student Rewards – AWS Foundational Certification exam voucher (AWS)",
+      "link": "https://builder.aws.com/content/3I1qkUtKhwU6K1VaGkfYRwtbz3o/introducing-student-rewards-on-aws-builder-center",
+      "description": "Higher education students must verify enrollment through SheerID, complete their AWS Builder Center profile with a photo and About section, and earn 21 badges to unlock a $100 Foundational exam voucher. Check your reward for eligible exams, redemption instructions and expiry. Credential type: Conditional voucher. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "AI & cloud",
+      "provider": "AWS",
+      "date": "2026-12-21T10:10:00.783Z"
+    },
     {
       "id": "urn:freedevcertifications:event:46",
       "title": "[Free] New opportunity: Google Career Certificate Scholarship – January 2027 (TechXtramile)",
@@ -811,6 +835,11 @@
     }
   ],
   "discountEntries": {
+    "mattalabs-ec-council-winter-2026": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Partial scholarship\",null,\"up to 10 base award\",\"at least 90 of the voucher price with the base award alone plus applicable taxes and fees retakes renewals and membership are excluded\",\"currently enrolled university of british columbia or simon fraser university students with proof of enrollment competitive selection one application and award per person mattalabs lists an extra 5 for an eligible live class and 5 for buying at least two eligible vouchers confirm the final rate and eligible exam in writing\",\"verify the partnership with ec council before sharing documents apply by email using the sponsor s checklist before 12 00 am pacific on december 27 2026 the start of the day if selected in writing pay only ec council directly at the adjusted price by december 29 2026 unless extended in writing check the issued voucher for the exam deadline\",\"2026-12-20\",\"2026-12-27\",\"\",\"2026-12-27T00:00:00-08:00\"]"
+    },
     "juniper": {
       "active": true,
       "relevant": true,

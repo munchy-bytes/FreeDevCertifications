@@ -2,6 +2,24 @@ window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-19",
   "offers": [
     {
+      "id": "mattalabs-ec-council-winter-2026",
+      "provider": "MattaLabs",
+      "domain": "mattalabsfoods.com",
+      "title": "EC-Council exam vouchers for UBC and SFU students – Winter 2026",
+      "category": "Cybersecurity",
+      "kind": "Partial scholarship",
+      "percent": null,
+      "savings": "Up to 10% base award",
+      "cost": "At least 90% of the voucher price with the base award alone, plus applicable taxes and fees. Retakes, renewals and membership are excluded",
+      "eligibility": "Currently enrolled University of British Columbia or Simon Fraser University students with proof of enrollment. Competitive selection, one application and award per person. MattaLabs lists an extra 5% for an eligible Live Class and 5% for buying at least two eligible vouchers. Confirm the final rate and eligible exam in writing.",
+      "redeem": "Verify the partnership with EC-Council before sharing documents. Apply by email using the sponsor’s checklist before 12:00 AM Pacific on December 27, 2026 (the start of the day). If selected in writing, pay only EC-Council directly at the adjusted price by December 29, 2026 unless extended in writing. Check the issued voucher for the exam deadline.",
+      "opens": "2026-12-20",
+      "claimBy": "2026-12-27",
+      "claimClosesAt": "2026-12-27T00:00:00-08:00",
+      "url": "https://www.mattalabsfoods.com/scholarships",
+      "verified": "2026-12-21"
+    },
+    {
       "id": "juniper",
       "provider": "Juniper Networks",
       "domain": "juniper.net",
@@ -489,6 +507,7 @@ window.DISCOUNT_CATALOG = {
     }
   ],
   "addedOn": {
+    "mattalabs-ec-council-winter-2026": "2026-12-21",
     "juniper": "2026-12-14",
     "aws-certified": "2026-12-14",
     "microsoft-academic": "2026-12-14",

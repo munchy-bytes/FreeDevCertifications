@@ -14,6 +14,14 @@ window.CATALOG = {
   ],
   "active": [
     [
+      "AWS",
+      "Student Rewards – AWS Foundational Certification exam voucher",
+      "AI & cloud",
+      "Conditional voucher",
+      "Higher education students must verify enrollment through SheerID, complete their AWS Builder Center profile with a photo and About section, and earn 21 badges to unlock a $100 Foundational exam voucher. Check your reward for eligible exams, redemption instructions and expiry.",
+      "https://builder.aws.com/content/3I1qkUtKhwU6K1VaGkfYRwtbz3o/introducing-student-rewards-on-aws-builder-center"
+    ],
+    [
       "TechXtramile",
       "Google Career Certificate Scholarship – January 2027",
       "MIS & IT management",
@@ -651,8 +659,9 @@ window.CATALOG = {
       "2026"
     ]
   ],
-  "updatedAt": "2026-12-21T10:01:35Z",
+  "updatedAt": "2026-12-21T10:09:54Z",
   "addedOn": {
+    "AWS|Student Rewards – AWS Foundational Certification exam voucher": "2026-12-21",
     "TechXtramile|Google Career Certificate Scholarship – January 2027": "2026-12-20",
     "UK Government Digital Service|Get Tech Certified 2026": "2026-12-12",
     "Boomi|Boomi Training & Certification": "2026-12-13",
