@@ -439,20 +439,19 @@ window.DISCOUNT_CATALOG = {
       "id": "vmug-advantage-certification",
       "provider": "VMUG / Broadcom",
       "domain": "vmug.com",
-      "title": "VMUG Advantage VMware certification voucher",
+      "title": "VMUG Advantage VCP-VCF certification voucher",
       "category": "Cloud & systems",
       "kind": "Membership benefit",
       "percent": 50,
       "savings": "$125 off",
       "cost": "$125 remaining exam fee for the eligible $250 exam, plus a $210/year VMUG Advantage membership unless already held",
-      "eligibility": "Current VMUG Advantage members. VMUG describes the current benefit as $125 off VMware certification testing fees and as 50% off a certification exam fee; Broadcom specifically confirms VCP and VCAP exams.",
-      "redeem": "Sign in with an active VMUG Advantage membership and submit the official certification voucher request form before registration. Confirm the chosen VCP or VCAP exam is eligible and check the issued voucher's validity and regional terms before paying.",
+      "eligibility": "Current VMUG Advantage members. VMUG describes the current benefit as $125 off VMware certification testing fees and as 50% off a certification exam fee; its benefits page identifies the VCP-VCF exam.",
+      "redeem": "Sign in with an active VMUG Advantage membership and submit the official certification voucher request form before registration. Confirm VCP-VCF eligibility and check the issued voucher's validity and regional terms before paying.",
       "url": "https://vmug.com/vmug-advantage-benefits",
       "sources": [
-        "https://vmug.com/memberships",
-        "https://investors.broadcom.com/node/62671/pdf"
+        "https://vmug.com/memberships"
       ],
-      "verified": "2026-12-19"
+      "verified": "2026-12-22"
     },
     {
       "id": "scrumstudy-university-partner",

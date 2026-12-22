@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 48,
+  "serial": 49,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -75,7 +75,7 @@
     "TechXtramile|Google Career Certificate Scholarship – January 2027": {
       "active": true,
       "fingerprint": "[\"Full scholarship\",\"2026-11-23\",\"2026-12-21\",\"\",null,\"applicants must be 18 or older\"]",
-      "relevant": true
+      "relevant": false
     },
     "Neo4j|Neo4j Certified Professional": {
       "active": true,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:49",
+      "title": "[Discount] Discount updated: VMUG Advantage VCP-VCF certification voucher (VMUG / Broadcom)",
+      "link": "https://vmug.com/vmug-advantage-benefits",
+      "description": "Discounted professional credential — not free. $125 off. Remaining cost: $125 remaining exam fee for the eligible $250 exam, plus a $210/year VMUG Advantage membership unless already held. Eligibility: Current VMUG Advantage members. VMUG describes the current benefit as $125 off VMware certification testing fees and as 50% off a certification exam fee; its benefits page identifies the VCP-VCF exam. How to claim / redeem: Sign in with an active VMUG Advantage membership and submit the official certification voucher request form before registration. Confirm VCP-VCF eligibility and check the issued voucher's validity and regional terms before paying. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "VMUG / Broadcom",
+      "date": "2026-12-22T07:02:59.456Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:48",
       "title": "[Discount] Discount available: EC-Council exam vouchers for UBC and SFU students – Winter 2026 (MattaLabs)",
@@ -963,7 +973,7 @@
     "vmug-advantage-certification": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Membership benefit\",50,\"125 off\",\"125 remaining exam fee for the eligible 250 exam plus a 210 year vmug advantage membership unless already held\",\"current vmug advantage members vmug describes the current benefit as 125 off vmware certification testing fees and as 50 off a certification exam fee broadcom specifically confirms vcp and vcap exams\",\"sign in with an active vmug advantage membership and submit the official certification voucher request form before registration confirm the chosen vcp or vcap exam is eligible and check the issued voucher s validity and regional terms before paying\",\"\",\"\",\"\",\"\"]"
+      "fingerprint": "[\"Membership benefit\",50,\"125 off\",\"125 remaining exam fee for the eligible 250 exam plus a 210 year vmug advantage membership unless already held\",\"current vmug advantage members vmug describes the current benefit as 125 off vmware certification testing fees and as 50 off a certification exam fee its benefits page identifies the vcp vcf exam\",\"sign in with an active vmug advantage membership and submit the official certification voucher request form before registration confirm vcp vcf eligibility and check the issued voucher s validity and regional terms before paying\",\"\",\"\",\"\",\"\"]"
     },
     "scrumstudy-university-partner": {
       "active": true,
