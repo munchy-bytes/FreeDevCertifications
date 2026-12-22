@@ -520,6 +520,25 @@ window.DISCOUNT_CATALOG = {
       "verified": "2026-12-22"
     },
     {
+      "id": "lau-ace-ai-data-alumni",
+      "provider": "Lebanese American University",
+      "domain": "lau.edu.lb",
+      "title": "Alumni discount on AI and Data Management Associate Diploma",
+      "category": "MIS & IT management",
+      "kind": "Alumni discount",
+      "percent": 20,
+      "savings": "20% off LAU continuing education tuition",
+      "cost": "80% of the current program fee; the 2026–2027 LAU fee schedule lists US$1,260, implying US$1,008 if the alumni benefit is confirmed for this intake",
+      "eligibility": "Lebanese American University alumni presenting their Alumni ID. LAU's official alumni policy states a 20% discount on all continuing education offerings; the 100-hour AI and Data Management for Executives program awards an Associate Diploma after its capstone and completion requirements.",
+      "redeem": "Before enrolling, contact LAU ACE and present the Alumni ID. Confirm the active intake, the current fee, the 20% alumni reduction and the final payable total in writing because the program page and annual fee schedule show different undiscounted amounts.",
+      "url": "https://alumni.lau.edu.lb/relations-office/benefits/discounts.php",
+      "sources": [
+        "https://ace.lau.edu.lb/courses/executive-education-and-entrepreneurship/ai-and-data-management-for-executives-associate-diploma/",
+        "https://www.lau.edu.lb/fees/2026-2027/ace.php"
+      ],
+      "verified": "2026-12-22"
+    },
+    {
       "id": "lf-thrive-one-certification",
       "provider": "Linux Foundation",
       "domain": "linuxfoundation.org",
@@ -569,6 +588,7 @@ window.DISCOUNT_CATALOG = {
     "6sigmastudy-atp-discount": "2026-12-19",
     "peoplecert-education-partner": "2026-12-22",
     "open-group-failed-exam-retake": "2026-12-22",
+    "lau-ace-ai-data-alumni": "2026-12-22",
     "lf-thrive-one-certification": "2026-12-20"
   }
 };

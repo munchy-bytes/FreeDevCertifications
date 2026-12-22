@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 51,
+  "serial": 52,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:52",
+      "title": "[Discount] Discount available: Alumni discount on AI and Data Management Associate Diploma (Lebanese American University)",
+      "link": "https://alumni.lau.edu.lb/relations-office/benefits/discounts.php",
+      "description": "Discounted professional credential — not free. 20% off LAU continuing education tuition. Remaining cost: 80% of the current program fee; the 2026–2027 LAU fee schedule lists US$1,260, implying US$1,008 if the alumni benefit is confirmed for this intake. Eligibility: Lebanese American University alumni presenting their Alumni ID. LAU's official alumni policy states a 20% discount on all continuing education offerings; the 100-hour AI and Data Management for Executives program awards an Associate Diploma after its capstone and completion requirements. How to claim / redeem: Before enrolling, contact LAU ACE and present the Alumni ID. Confirm the active intake, the current fee, the 20% alumni reduction and the final payable total in writing because the program page and annual fee schedule show different undiscounted amounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "MIS & IT management",
+      "provider": "Lebanese American University",
+      "date": "2026-12-22T07:09:04.577Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:51",
       "title": "[Discount] Discount available: Failed-exam retake discount voucher (The Open Group)",
@@ -1014,6 +1024,11 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Earned benefit\",50,\"50 off a retake exam\",\"50 of the applicable exam fee the original failed exam was paid separately\",\"candidates who did not pass a the open group certification exam self study candidates who booked directly with pearson may request the voucher accredited course candidates first ask their training provider for a retake voucher and may contact the open group if the provider cannot issue one\",\"submit the request within two years of the failed exam attach the score report and allow at least 14 days for issuance the retake cannot be taken until at least one month after the failed attempt\",\"\",\"\",\"\",\"\"]"
+    },
+    "lau-ace-ai-data-alumni": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Alumni discount\",20,\"20 off lau continuing education tuition\",\"80 of the current program fee the 2026 2027 lau fee schedule lists us 1 260 implying us 1 008 if the alumni benefit is confirmed for this intake\",\"lebanese american university alumni presenting their alumni id lau s official alumni policy states a 20 discount on all continuing education offerings the 100 hour ai and data management for executives program awards an associate diploma after its capstone and completion requirements\",\"before enrolling contact lau ace and present the alumni id confirm the active intake the current fee the 20 alumni reduction and the final payable total in writing because the program page and annual fee schedule show different undiscounted amounts\",\"\",\"\",\"\",\"\"]"
     },
     "lf-thrive-one-certification": {
       "active": true,
