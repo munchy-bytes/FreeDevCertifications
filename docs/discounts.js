@@ -487,6 +487,21 @@ window.DISCOUNT_CATALOG = {
       "verified": "2026-12-19"
     },
     {
+      "id": "peoplecert-education-partner",
+      "provider": "PeopleCert",
+      "domain": "peoplecert.org",
+      "title": "Education partner student certification pricing",
+      "category": "MIS & IT management",
+      "kind": "Academic pricing",
+      "percent": null,
+      "savings": "Student discount; amount varies by education partner",
+      "cost": "Variable discounted certification price set through the participating institution; training, resit, renewal or other institutional fees may be separate",
+      "eligibility": "Students receiving certification access through a current PeopleCert Education Partner. PeopleCert states that education partners receive partner pricing and student discounts across its certification portfolio; the institution determines availability and the actual student price.",
+      "redeem": "Ask your institution whether it is a current PeopleCert Education Partner and request the eligible certification, final student price, included exam and issuance, resit terms and voucher validity in writing before paying.",
+      "url": "https://www.peoplecert.org/Partners/Education_Partners",
+      "verified": "2026-12-22"
+    },
+    {
       "id": "lf-thrive-one-certification",
       "provider": "Linux Foundation",
       "domain": "linuxfoundation.org",
@@ -534,6 +549,7 @@ window.DISCOUNT_CATALOG = {
     "vmug-advantage-certification": "2026-12-19",
     "scrumstudy-university-partner": "2026-12-19",
     "6sigmastudy-atp-discount": "2026-12-19",
+    "peoplecert-education-partner": "2026-12-22",
     "lf-thrive-one-certification": "2026-12-20"
   }
 };
