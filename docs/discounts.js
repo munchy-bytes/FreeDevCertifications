@@ -585,6 +585,22 @@ window.DISCOUNT_CATALOG = {
       "verified": "2026-12-22"
     },
     {
+      "id": "lf-cyber-week-2026-reward",
+      "provider": "Linux Foundation / CNCF",
+      "domain": "linuxfoundation.org",
+      "title": "Cyber Week 2026 purchase-reward voucher",
+      "category": "Cloud & systems",
+      "kind": "Existing vouchers only",
+      "percent": null,
+      "savings": "US$100 voucher",
+      "cost": "Eligible certification price minus US$100; any remaining balance and taxes are payable",
+      "eligibility": "Existing holders who made an eligible individual Cyber Week purchase from November 27 through December 7, 2026. The promotion is closed to new claims and is limited to one reward per email address.",
+      "redeem": "No new claims. Eligible purchasers should receive redemption instructions by December 31, 2026. Apply the issued voucher to an eligible Linux Foundation or CNCF certification purchase from January 1 through October 31, 2027; check the issued terms before purchase.",
+      "opens": "2027-01-01",
+      "url": "https://training.linuxfoundation.org/cyber-week-2026-cncf/",
+      "verified": "2026-12-22"
+    },
+    {
       "id": "lf-thrive-one-certification",
       "provider": "Linux Foundation",
       "domain": "linuxfoundation.org",
@@ -638,6 +654,7 @@ window.DISCOUNT_CATALOG = {
     "red-hat-academy-exams": "2026-12-22",
     "adobe-certified-professional-student-2026": "2026-12-22",
     "adobe-digital-experience-student": "2026-12-22",
+    "lf-cyber-week-2026-reward": "2026-12-22",
     "lf-thrive-one-certification": "2026-12-20"
   }
 };

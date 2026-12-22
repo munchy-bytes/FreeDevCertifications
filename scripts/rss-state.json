@@ -1057,6 +1057,11 @@
       "relevant": true,
       "fingerprint": "[\"Academic pricing\",33,\"33 off\",\"67 of the applicable adobe certification exam voucher price\",\"students whose status is validated by adobe support for the adobe customer experience certification program\",\"contact adobe certification support to validate student status and receive the discount purchase the matching exam level voucher and take the exam within its 12 month validity vouchers cannot be extended and all sales are final\",\"\",\"\",\"\",\"\"]"
     },
+    "lf-cyber-week-2026-reward": {
+      "active": true,
+      "relevant": false,
+      "fingerprint": "[\"Existing vouchers only\",null,\"us 100 voucher\",\"eligible certification price minus us 100 any remaining balance and taxes are payable\",\"existing holders who made an eligible individual cyber week purchase from november 27 through december 7 2026 the promotion is closed to new claims and is limited to one reward per email address\",\"no new claims eligible purchasers should receive redemption instructions by december 31 2026 apply the issued voucher to an eligible linux foundation or cncf certification purchase from january 1 through october 31 2027 check the issued terms before purchase\",\"2027-01-01\",\"\",\"\",\"\"]"
+    },
     "lf-thrive-one-certification": {
       "active": true,
       "relevant": true,
