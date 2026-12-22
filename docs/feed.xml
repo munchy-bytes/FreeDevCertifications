@@ -5,8 +5,38 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:09:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:10:35 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: Adobe Digital Experience student certification discount (Adobe)</title>
+      <link>https://certification.adobe.com/support/faq</link>
+      <description>Discounted professional credential — not free. 33% off. Remaining cost: 67% of the applicable Adobe certification exam voucher price. Eligibility: Students whose status is validated by Adobe support for the Adobe Customer Experience certification program. How to claim / redeem: Contact Adobe certification support to validate student status and receive the discount. Purchase the matching exam-level voucher and take the exam within its 12-month validity; vouchers cannot be extended and all sales are final. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Enterprise software</category>
+      <category>Adobe</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:55</guid>
+      <pubDate>Tue, 22 Dec 2026 07:10:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Adobe Certified Professional student exam voucher (Adobe / Certiport)</title>
+      <link>https://gocertiport.pearsonvue.com/AdobeStudent2025</link>
+      <description>Discounted professional credential — not free. 60% off one exam. Remaining cost: 40% of the list price for one eligible Adobe Certified Professional exam, plus applicable taxes. Eligibility: Students claiming one English-language Adobe Certified Professional OnVUE exam voucher. Remote exams under this offer are unavailable in Cuba, Iran, Japan, North Korea and Sudan. How to claim / redeem: Complete the official Certiport form, follow the emailed redemption instructions, then schedule and take the remote OnVUE exam by December 31, 2026 at 11:59 PM UK time. Limit one voucher per person. Exam deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Enterprise software</category>
+      <category>Adobe / Certiport</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:54</guid>
+      <pubDate>Tue, 22 Dec 2026 07:10:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Red Hat Academy certification exam discounts (Red Hat)</title>
+      <link>https://www.redhat.com/en/services/red-hat-academy-faq</link>
+      <description>Discounted professional credential — not free. 50% off for eligible students; 75% off for eligible instructors. Remaining cost: 50% of the eligible exam price for students or 25% for instructors; any institutional program costs are separate. Eligibility: Students in a Red Hat Academy Learning Platform class of at least five students who complete at least 50% of the course over four or more weeks. Instructors qualify after delivering at least one active class of five or more students during the prior 12 months. How to claim / redeem: Students wait for the eligibility email and purchase the associated exam in the Academy LMS, where the discount is applied automatically. Instructors request their discount through Get Trained &amp; Certified. Confirm the eligible exam and final price before purchase. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>Red Hat</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:53</guid>
+      <pubDate>Tue, 22 Dec 2026 07:10:35 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Alumni discount on AI and Data Management Associate Diploma (Lebanese American University)</title>
       <link>https://alumni.lau.edu.lb/relations-office/benefits/discounts.php</link>
@@ -467,24 +497,6 @@
       <category>SCRUMstudy</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:6</guid>
       <pubDate>Sat, 12 Dec 2026 22:43:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>New opportunity: Boomi Training &amp; Certification (Boomi)</title>
-      <link>https://boomi.com/services/training/</link>
-      <description>Free Boomi certification paths, including Associate and Professional Integration Developer. Register with a Boomi Community or Platform account; select certification paths rather than training-only courses. Credential type: Credential catalog. Verify fees, eligibility and deadlines with the official provider.</description>
-      <category>Data &amp; databases</category>
-      <category>Boomi</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:5</guid>
-      <pubDate>Sat, 12 Dec 2026 22:43:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>New opportunity: Get Tech Certified 2026 (UK Government Digital Service)</title>
-      <link>https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/</link>
-      <description>UK civil servants and eligible public-sector employees only; contractors excluded. Register with a work email. Claim available free exam vouchers by December 31, 2026; exam redemption deadlines vary by provider. Not every pathway awards a credential. Credential type: Conditional voucher. Voucher discount: 100%. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider.</description>
-      <category>AI &amp; cloud</category>
-      <category>UK Government Digital Service</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:1</guid>
-      <pubDate>Sat, 12 Dec 2026 14:31:16 GMT</pubDate>
     </item>
   </channel>
 </rss>

@@ -539,6 +539,52 @@ window.DISCOUNT_CATALOG = {
       "verified": "2026-12-22"
     },
     {
+      "id": "red-hat-academy-exams",
+      "provider": "Red Hat",
+      "domain": "redhat.com",
+      "title": "Red Hat Academy certification exam discounts",
+      "category": "Cloud & systems",
+      "kind": "Academic pricing",
+      "percent": null,
+      "savings": "50% off for eligible students; 75% off for eligible instructors",
+      "cost": "50% of the eligible exam price for students or 25% for instructors; any institutional program costs are separate",
+      "eligibility": "Students in a Red Hat Academy Learning Platform class of at least five students who complete at least 50% of the course over four or more weeks. Instructors qualify after delivering at least one active class of five or more students during the prior 12 months.",
+      "redeem": "Students wait for the eligibility email and purchase the associated exam in the Academy LMS, where the discount is applied automatically. Instructors request their discount through Get Trained & Certified. Confirm the eligible exam and final price before purchase.",
+      "url": "https://www.redhat.com/en/services/red-hat-academy-faq",
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "adobe-certified-professional-student-2026",
+      "provider": "Adobe / Certiport",
+      "domain": "pearsonvue.com",
+      "title": "Adobe Certified Professional student exam voucher",
+      "category": "Enterprise software",
+      "kind": "Academic promotion",
+      "percent": 60,
+      "savings": "60% off one exam",
+      "cost": "40% of the list price for one eligible Adobe Certified Professional exam, plus applicable taxes",
+      "eligibility": "Students claiming one English-language Adobe Certified Professional OnVUE exam voucher. Remote exams under this offer are unavailable in Cuba, Iran, Japan, North Korea and Sudan.",
+      "redeem": "Complete the official Certiport form, follow the emailed redemption instructions, then schedule and take the remote OnVUE exam by December 31, 2026 at 11:59 PM UK time. Limit one voucher per person.",
+      "examBy": "2026-12-31",
+      "url": "https://gocertiport.pearsonvue.com/AdobeStudent2025",
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "adobe-digital-experience-student",
+      "provider": "Adobe",
+      "domain": "adobe.com",
+      "title": "Adobe Digital Experience student certification discount",
+      "category": "Enterprise software",
+      "kind": "Academic pricing",
+      "percent": 33,
+      "savings": "33% off",
+      "cost": "67% of the applicable Adobe certification exam voucher price",
+      "eligibility": "Students whose status is validated by Adobe support for the Adobe Customer Experience certification program.",
+      "redeem": "Contact Adobe certification support to validate student status and receive the discount. Purchase the matching exam-level voucher and take the exam within its 12-month validity; vouchers cannot be extended and all sales are final.",
+      "url": "https://certification.adobe.com/support/faq",
+      "verified": "2026-12-22"
+    },
+    {
       "id": "lf-thrive-one-certification",
       "provider": "Linux Foundation",
       "domain": "linuxfoundation.org",
@@ -589,6 +635,9 @@ window.DISCOUNT_CATALOG = {
     "peoplecert-education-partner": "2026-12-22",
     "open-group-failed-exam-retake": "2026-12-22",
     "lau-ace-ai-data-alumni": "2026-12-22",
+    "red-hat-academy-exams": "2026-12-22",
+    "adobe-certified-professional-student-2026": "2026-12-22",
+    "adobe-digital-experience-student": "2026-12-22",
     "lf-thrive-one-certification": "2026-12-20"
   }
 };

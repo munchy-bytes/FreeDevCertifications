@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 52,
+  "serial": 55,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,36 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:55",
+      "title": "[Discount] Discount available: Adobe Digital Experience student certification discount (Adobe)",
+      "link": "https://certification.adobe.com/support/faq",
+      "description": "Discounted professional credential — not free. 33% off. Remaining cost: 67% of the applicable Adobe certification exam voucher price. Eligibility: Students whose status is validated by Adobe support for the Adobe Customer Experience certification program. How to claim / redeem: Contact Adobe certification support to validate student status and receive the discount. Purchase the matching exam-level voucher and take the exam within its 12-month validity; vouchers cannot be extended and all sales are final. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Enterprise software",
+      "provider": "Adobe",
+      "date": "2026-12-22T07:10:35.352Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:54",
+      "title": "[Discount] Discount available: Adobe Certified Professional student exam voucher (Adobe / Certiport)",
+      "link": "https://gocertiport.pearsonvue.com/AdobeStudent2025",
+      "description": "Discounted professional credential — not free. 60% off one exam. Remaining cost: 40% of the list price for one eligible Adobe Certified Professional exam, plus applicable taxes. Eligibility: Students claiming one English-language Adobe Certified Professional OnVUE exam voucher. Remote exams under this offer are unavailable in Cuba, Iran, Japan, North Korea and Sudan. How to claim / redeem: Complete the official Certiport form, follow the emailed redemption instructions, then schedule and take the remote OnVUE exam by December 31, 2026 at 11:59 PM UK time. Limit one voucher per person. Exam deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Enterprise software",
+      "provider": "Adobe / Certiport",
+      "date": "2026-12-22T07:10:35.352Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:53",
+      "title": "[Discount] Discount available: Red Hat Academy certification exam discounts (Red Hat)",
+      "link": "https://www.redhat.com/en/services/red-hat-academy-faq",
+      "description": "Discounted professional credential — not free. 50% off for eligible students; 75% off for eligible instructors. Remaining cost: 50% of the eligible exam price for students or 25% for instructors; any institutional program costs are separate. Eligibility: Students in a Red Hat Academy Learning Platform class of at least five students who complete at least 50% of the course over four or more weeks. Instructors qualify after delivering at least one active class of five or more students during the prior 12 months. How to claim / redeem: Students wait for the eligibility email and purchase the associated exam in the Academy LMS, where the discount is applied automatically. Instructors request their discount through Get Trained & Certified. Confirm the eligible exam and final price before purchase. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "Red Hat",
+      "date": "2026-12-22T07:10:35.352Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:52",
       "title": "[Discount] Discount available: Alumni discount on AI and Data Management Associate Diploma (Lebanese American University)",
@@ -854,24 +884,6 @@
       "category": "Software development",
       "provider": "SCRUMstudy",
       "date": "2026-12-12T22:43:52.592Z"
-    },
-    {
-      "id": "urn:freedevcertifications:event:5",
-      "title": "New opportunity: Boomi Training & Certification (Boomi)",
-      "link": "https://boomi.com/services/training/",
-      "description": "Free Boomi certification paths, including Associate and Professional Integration Developer. Register with a Boomi Community or Platform account; select certification paths rather than training-only courses. Credential type: Credential catalog. Verify fees, eligibility and deadlines with the official provider.",
-      "category": "Data & databases",
-      "provider": "Boomi",
-      "date": "2026-12-12T22:43:52.592Z"
-    },
-    {
-      "id": "urn:freedevcertifications:event:1",
-      "title": "New opportunity: Get Tech Certified 2026 (UK Government Digital Service)",
-      "link": "https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/",
-      "description": "UK civil servants and eligible public-sector employees only; contractors excluded. Register with a work email. Claim available free exam vouchers by December 31, 2026; exam redemption deadlines vary by provider. Not every pathway awards a credential. Credential type: Conditional voucher. Voucher discount: 100%. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider.",
-      "category": "AI & cloud",
-      "provider": "UK Government Digital Service",
-      "date": "2026-12-12T14:31:16Z"
     }
   ],
   "discountEntries": {
@@ -1029,6 +1041,21 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Alumni discount\",20,\"20 off lau continuing education tuition\",\"80 of the current program fee the 2026 2027 lau fee schedule lists us 1 260 implying us 1 008 if the alumni benefit is confirmed for this intake\",\"lebanese american university alumni presenting their alumni id lau s official alumni policy states a 20 discount on all continuing education offerings the 100 hour ai and data management for executives program awards an associate diploma after its capstone and completion requirements\",\"before enrolling contact lau ace and present the alumni id confirm the active intake the current fee the 20 alumni reduction and the final payable total in writing because the program page and annual fee schedule show different undiscounted amounts\",\"\",\"\",\"\",\"\"]"
+    },
+    "red-hat-academy-exams": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Academic pricing\",null,\"50 off for eligible students 75 off for eligible instructors\",\"50 of the eligible exam price for students or 25 for instructors any institutional program costs are separate\",\"students in a red hat academy learning platform class of at least five students who complete at least 50 of the course over four or more weeks instructors qualify after delivering at least one active class of five or more students during the prior 12 months\",\"students wait for the eligibility email and purchase the associated exam in the academy lms where the discount is applied automatically instructors request their discount through get trained certified confirm the eligible exam and final price before purchase\",\"\",\"\",\"\",\"\"]"
+    },
+    "adobe-certified-professional-student-2026": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Academic promotion\",60,\"60 off one exam\",\"40 of the list price for one eligible adobe certified professional exam plus applicable taxes\",\"students claiming one english language adobe certified professional onvue exam voucher remote exams under this offer are unavailable in cuba iran japan north korea and sudan\",\"complete the official certiport form follow the emailed redemption instructions then schedule and take the remote onvue exam by december 31 2026 at 11 59 pm uk time limit one voucher per person\",\"\",\"\",\"2026-12-31\",\"\"]"
+    },
+    "adobe-digital-experience-student": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Academic pricing\",33,\"33 off\",\"67 of the applicable adobe certification exam voucher price\",\"students whose status is validated by adobe support for the adobe customer experience certification program\",\"contact adobe certification support to validate student status and receive the discount purchase the matching exam level voucher and take the exam within its 12 month validity vouchers cannot be extended and all sales are final\",\"\",\"\",\"\",\"\"]"
     },
     "lf-thrive-one-certification": {
       "active": true,
