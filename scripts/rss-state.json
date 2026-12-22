@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 50,
+  "serial": 51,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:51",
+      "title": "[Discount] Discount available: Failed-exam retake discount voucher (The Open Group)",
+      "link": "https://help.opengroup.org/hc/en-us/articles/32274617790610-Can-I-Have-a-Discounted-Exam-Voucher",
+      "description": "Discounted professional credential — not free. 50% off a retake exam. Remaining cost: 50% of the applicable exam fee; the original failed exam was paid separately. Eligibility: Candidates who did not pass a The Open Group certification exam. Self-study candidates who booked directly with Pearson may request the voucher; accredited-course candidates first ask their training provider for a retake voucher and may contact The Open Group if the provider cannot issue one. How to claim / redeem: Submit the request within two years of the failed exam, attach the score report and allow at least 14 days for issuance. The retake cannot be taken until at least one month after the failed attempt. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "MIS & IT management",
+      "provider": "The Open Group",
+      "date": "2026-12-22T07:07:22.456Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:50",
       "title": "[Discount] Discount available: Education partner student certification pricing (PeopleCert)",
@@ -883,7 +893,7 @@
     "aws-reinvent": {
       "active": true,
       "relevant": false,
-      "fingerprint": "[\"Existing vouchers only\",50,\"50 off\",\"50 of standard exam fee event costs excluded\",\"eligible in person registrants only event ended december 4 virtual registrants excluded\",\"no new claims retrieve your code in the attendee portal aws requires the exam appointment before january 31 2027 even though the voucher expires january 31 one voucher per person cannot be combined with other offers\",\"\",\"\",\"2027-01-30\",\"\"]"
+      "fingerprint": "[\"Existing vouchers only\",50,\"50 off\",\"50 of standard exam fee event costs excluded\",\"eligible in person registrants only event ended december 4 virtual registrants excluded\",\"no new claims retrieve your code in the attendee portal and complete the online proctored or test center exam by january 31 2027 one voucher per person cannot be combined with other offers\",\"\",\"\",\"2027-01-31\",\"\"]"
     },
     "cisco-netacad": {
       "active": true,
@@ -999,6 +1009,11 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Academic pricing\",null,\"student discount amount varies by education partner\",\"variable discounted certification price set through the participating institution training resit renewal or other institutional fees may be separate\",\"students receiving certification access through a current peoplecert education partner peoplecert states that education partners receive partner pricing and student discounts across its certification portfolio the institution determines availability and the actual student price\",\"ask your institution whether it is a current peoplecert education partner and request the eligible certification final student price included exam and issuance resit terms and voucher validity in writing before paying\",\"\",\"\",\"\",\"\"]"
+    },
+    "open-group-failed-exam-retake": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Earned benefit\",50,\"50 off a retake exam\",\"50 of the applicable exam fee the original failed exam was paid separately\",\"candidates who did not pass a the open group certification exam self study candidates who booked directly with pearson may request the voucher accredited course candidates first ask their training provider for a retake voucher and may contact the open group if the provider cannot issue one\",\"submit the request within two years of the failed exam attach the score report and allow at least 14 days for issuance the retake cannot be taken until at least one month after the failed attempt\",\"\",\"\",\"\",\"\"]"
     },
     "lf-thrive-one-certification": {
       "active": true,

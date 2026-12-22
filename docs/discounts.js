@@ -94,10 +94,13 @@ window.DISCOUNT_CATALOG = {
       "savings": "50% off",
       "cost": "50% of standard exam fee; event costs excluded",
       "eligibility": "Eligible in-person registrants only. Event ended December 4; virtual registrants excluded.",
-      "redeem": "No new claims. Retrieve your code in the attendee portal. AWS requires the exam appointment before January 31, 2027, even though the voucher expires January 31. One voucher per person. Cannot be combined with other offers.",
-      "examBy": "2027-01-30",
-      "url": "https://aws.amazon.com/events/reinvent/faqs/",
-      "verified": "2026-12-19"
+      "redeem": "No new claims. Retrieve your code in the attendee portal and complete the online-proctored or test-center exam by January 31, 2027. One voucher per person. Cannot be combined with other offers.",
+      "examBy": "2027-01-31",
+      "url": "https://aws.amazon.com/events/reinvent/experiences/certification/",
+      "sources": [
+        "https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2026/"
+      ],
+      "verified": "2026-12-22"
     },
     {
       "id": "cisco-netacad",
@@ -502,6 +505,21 @@ window.DISCOUNT_CATALOG = {
       "verified": "2026-12-22"
     },
     {
+      "id": "open-group-failed-exam-retake",
+      "provider": "The Open Group",
+      "domain": "opengroup.org",
+      "title": "Failed-exam retake discount voucher",
+      "category": "MIS & IT management",
+      "kind": "Earned benefit",
+      "percent": 50,
+      "savings": "50% off a retake exam",
+      "cost": "50% of the applicable exam fee; the original failed exam was paid separately",
+      "eligibility": "Candidates who did not pass a The Open Group certification exam. Self-study candidates who booked directly with Pearson may request the voucher; accredited-course candidates first ask their training provider for a retake voucher and may contact The Open Group if the provider cannot issue one.",
+      "redeem": "Submit the request within two years of the failed exam, attach the score report and allow at least 14 days for issuance. The retake cannot be taken until at least one month after the failed attempt.",
+      "url": "https://help.opengroup.org/hc/en-us/articles/32274617790610-Can-I-Have-a-Discounted-Exam-Voucher",
+      "verified": "2026-12-22"
+    },
+    {
       "id": "lf-thrive-one-certification",
       "provider": "Linux Foundation",
       "domain": "linuxfoundation.org",
@@ -550,6 +568,7 @@ window.DISCOUNT_CATALOG = {
     "scrumstudy-university-partner": "2026-12-19",
     "6sigmastudy-atp-discount": "2026-12-19",
     "peoplecert-education-partner": "2026-12-22",
+    "open-group-failed-exam-retake": "2026-12-22",
     "lf-thrive-one-certification": "2026-12-20"
   }
 };
