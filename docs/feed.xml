@@ -5,8 +5,18 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:10:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:05:07 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: IT Academy student certification voucher pricing (CompTIA / Stanly Community College)</title>
+      <link>https://www.stanly.edu/academics/it-academy/comptia/</link>
+      <description>Discounted professional credential — not free. 30%–55% off, depending on the exam. Remaining cost: 45%–70% of the applicable CompTIA exam list price, plus the US$205 Stanly IT Academy course fee unless already enrolled; optional printed materials may cost extra. Eligibility: Students currently enrolled in Stanly Community College&apos;s online CompTIA IT Academy. The current program offers A+ and Security+ preparation; academic-store eligibility is verified against Stanly Community College through SheerID. How to claim / redeem: While enrolled, sign in to the CompTIA Academic Store with the student account, complete SheerID verification using Stanly Community College details and purchase the eligible certification voucher. Confirm the exact exam, discount, final voucher price and validity at checkout before paying; no additional exam fee is due when the voucher is used at Pearson VUE. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cybersecurity</category>
+      <category>CompTIA / Stanly Community College</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:56</guid>
+      <pubDate>Wed, 23 Dec 2026 07:05:07 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Adobe Digital Experience student certification discount (Adobe)</title>
       <link>https://certification.adobe.com/support/faq</link>
@@ -487,15 +497,6 @@
       <category>AI &amp; cloud</category>
       <category>Plesk</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:7</guid>
-      <pubDate>Sat, 12 Dec 2026 22:43:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>New opportunity: Scrum Fundamentals Certified (SFC™) (SCRUMstudy)</title>
-      <link>https://www.scrumstudy.com/certification/scrum-fundamentals-certified</link>
-      <description>Free online, unproctored 40-question exam (60 minutes); free retakes and electronic certificate for successful candidates. No prerequisites; lifetime validity. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.</description>
-      <category>Software development</category>
-      <category>SCRUMstudy</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:6</guid>
       <pubDate>Sat, 12 Dec 2026 22:43:52 GMT</pubDate>
     </item>
   </channel>

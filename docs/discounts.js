@@ -490,6 +490,24 @@ window.DISCOUNT_CATALOG = {
       "verified": "2026-12-19"
     },
     {
+      "id": "comptia-stanly-academic-vouchers",
+      "provider": "CompTIA / Stanly Community College",
+      "domain": "stanly.edu",
+      "title": "IT Academy student certification voucher pricing",
+      "category": "Cybersecurity",
+      "kind": "Institutional program",
+      "percent": null,
+      "savings": "30%–55% off, depending on the exam",
+      "cost": "45%–70% of the applicable CompTIA exam list price, plus the US$205 Stanly IT Academy course fee unless already enrolled; optional printed materials may cost extra",
+      "eligibility": "Students currently enrolled in Stanly Community College's online CompTIA IT Academy. The current program offers A+ and Security+ preparation; academic-store eligibility is verified against Stanly Community College through SheerID.",
+      "redeem": "While enrolled, sign in to the CompTIA Academic Store with the student account, complete SheerID verification using Stanly Community College details and purchase the eligible certification voucher. Confirm the exact exam, discount, final voucher price and validity at checkout before paying; no additional exam fee is due when the voucher is used at Pearson VUE.",
+      "url": "https://www.stanly.edu/academics/it-academy/comptia/",
+      "sources": [
+        "https://academic-store.comptia.org/"
+      ],
+      "verified": "2026-12-23"
+    },
+    {
       "id": "peoplecert-education-partner",
       "provider": "PeopleCert",
       "domain": "peoplecert.org",
@@ -648,6 +666,7 @@ window.DISCOUNT_CATALOG = {
     "vmug-advantage-certification": "2026-12-19",
     "scrumstudy-university-partner": "2026-12-19",
     "6sigmastudy-atp-discount": "2026-12-19",
+    "comptia-stanly-academic-vouchers": "2026-12-23",
     "peoplecert-education-partner": "2026-12-22",
     "open-group-failed-exam-retake": "2026-12-22",
     "lau-ace-ai-data-alumni": "2026-12-22",

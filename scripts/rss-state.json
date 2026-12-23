@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 55,
+  "serial": 56,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:56",
+      "title": "[Discount] Discount available: IT Academy student certification voucher pricing (CompTIA / Stanly Community College)",
+      "link": "https://www.stanly.edu/academics/it-academy/comptia/",
+      "description": "Discounted professional credential — not free. 30%–55% off, depending on the exam. Remaining cost: 45%–70% of the applicable CompTIA exam list price, plus the US$205 Stanly IT Academy course fee unless already enrolled; optional printed materials may cost extra. Eligibility: Students currently enrolled in Stanly Community College's online CompTIA IT Academy. The current program offers A+ and Security+ preparation; academic-store eligibility is verified against Stanly Community College through SheerID. How to claim / redeem: While enrolled, sign in to the CompTIA Academic Store with the student account, complete SheerID verification using Stanly Community College details and purchase the eligible certification voucher. Confirm the exact exam, discount, final voucher price and validity at checkout before paying; no additional exam fee is due when the voucher is used at Pearson VUE. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cybersecurity",
+      "provider": "CompTIA / Stanly Community College",
+      "date": "2026-12-23T07:05:07.248Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:55",
       "title": "[Discount] Discount available: Adobe Digital Experience student certification discount (Adobe)",
@@ -875,15 +885,6 @@
       "category": "AI & cloud",
       "provider": "Plesk",
       "date": "2026-12-12T22:43:52.592Z"
-    },
-    {
-      "id": "urn:freedevcertifications:event:6",
-      "title": "New opportunity: Scrum Fundamentals Certified (SFC™) (SCRUMstudy)",
-      "link": "https://www.scrumstudy.com/certification/scrum-fundamentals-certified",
-      "description": "Free online, unproctored 40-question exam (60 minutes); free retakes and electronic certificate for successful candidates. No prerequisites; lifetime validity. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.",
-      "category": "Software development",
-      "provider": "SCRUMstudy",
-      "date": "2026-12-12T22:43:52.592Z"
     }
   ],
   "discountEntries": {
@@ -1026,6 +1027,11 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Institutional program\",null,\"up to 60 off\",\"variable remaining exam price offered through the authorized partner partner training or service fees are separate\",\"learners purchasing an eligible 6sigmastudy certification exam through a current authorized training partner the partner determines which exams and discount level are offered\",\"verify the provider in 6sigmastudy s official partner network request an itemized exam price and voucher terms and confirm any recurring preparatory course charge before payment\",\"\",\"\",\"\",\"\"]"
+    },
+    "comptia-stanly-academic-vouchers": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Institutional program\",null,\"30 55 off depending on the exam\",\"45 70 of the applicable comptia exam list price plus the us 205 stanly it academy course fee unless already enrolled optional printed materials may cost extra\",\"students currently enrolled in stanly community college s online comptia it academy the current program offers a and security preparation academic store eligibility is verified against stanly community college through sheerid\",\"while enrolled sign in to the comptia academic store with the student account complete sheerid verification using stanly community college details and purchase the eligible certification voucher confirm the exact exam discount final voucher price and validity at checkout before paying no additional exam fee is due when the voucher is used at pearson vue\",\"\",\"\",\"\",\"\"]"
     },
     "peoplecert-education-partner": {
       "active": true,
