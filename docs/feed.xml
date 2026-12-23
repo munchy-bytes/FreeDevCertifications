@@ -5,8 +5,18 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:05:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:09:03 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount updated: Academic certification exam pricing (SAS)</title>
+      <link>https://www.sas.com/en_us/learn/academic-programs/resources/academic-discounts.geo.html</link>
+      <description>Discounted professional credential — not free. US$75 exam price. Remaining cost: US$75 per eligible SAS certification exam, plus applicable taxes. Eligibility: Current students, educators, faculty and staff at degree-granting institutions, and school-district employees. An academic email address is required. The offer is not available in China or India; candidates in Japan must contact their local SAS office. How to claim / redeem: Students and institutional staff join SAS Skill Builder for Students; educators use the SAS Educator Portal; school-district staff contact SAS Customer Service. Request the voucher before registration. Each voucher is valid for 90 days, covers one attempt and is nontransferable. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Data &amp; databases</category>
+      <category>SAS</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:57</guid>
+      <pubDate>Wed, 23 Dec 2026 07:09:03 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: IT Academy student certification voucher pricing (CompTIA / Stanly Community College)</title>
       <link>https://www.stanly.edu/academics/it-academy/comptia/</link>
@@ -488,15 +498,6 @@
       <category>AI &amp; cloud</category>
       <category>CertiProf</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:8</guid>
-      <pubDate>Sat, 12 Dec 2026 22:43:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>New opportunity: Plesk Obsidian Professional Certification (Plesk)</title>
-      <link>https://university.plesk.com/courses/</link>
-      <description>Professional hosting administration certification. Complete the relevant training and pass the online exam. Plesk publishes a free certification policy; confirm current enrollment terms in the portal. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.</description>
-      <category>AI &amp; cloud</category>
-      <category>Plesk</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:7</guid>
       <pubDate>Sat, 12 Dec 2026 22:43:52 GMT</pubDate>
     </item>
   </channel>

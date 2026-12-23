@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 56,
+  "serial": 57,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:57",
+      "title": "[Discount] Discount updated: Academic certification exam pricing (SAS)",
+      "link": "https://www.sas.com/en_us/learn/academic-programs/resources/academic-discounts.geo.html",
+      "description": "Discounted professional credential — not free. US$75 exam price. Remaining cost: US$75 per eligible SAS certification exam, plus applicable taxes. Eligibility: Current students, educators, faculty and staff at degree-granting institutions, and school-district employees. An academic email address is required. The offer is not available in China or India; candidates in Japan must contact their local SAS office. How to claim / redeem: Students and institutional staff join SAS Skill Builder for Students; educators use the SAS Educator Portal; school-district staff contact SAS Customer Service. Request the voucher before registration. Each voucher is valid for 90 days, covers one attempt and is nontransferable. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Data & databases",
+      "provider": "SAS",
+      "date": "2026-12-23T07:09:03.789Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:56",
       "title": "[Discount] Discount available: IT Academy student certification voucher pricing (CompTIA / Stanly Community College)",
@@ -876,15 +886,6 @@
       "category": "AI & cloud",
       "provider": "CertiProf",
       "date": "2026-12-12T22:43:52.592Z"
-    },
-    {
-      "id": "urn:freedevcertifications:event:7",
-      "title": "New opportunity: Plesk Obsidian Professional Certification (Plesk)",
-      "link": "https://university.plesk.com/courses/",
-      "description": "Professional hosting administration certification. Complete the relevant training and pass the online exam. Plesk publishes a free certification policy; confirm current enrollment terms in the portal. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.",
-      "category": "AI & cloud",
-      "provider": "Plesk",
-      "date": "2026-12-12T22:43:52.592Z"
     }
   ],
   "discountEntries": {
@@ -996,7 +997,7 @@
     "sas-academic": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Academic pricing\",null,\"us 75 exam price\",\"us 75 per eligible sas certification exam plus applicable taxes\",\"current students educators faculty and staff at degree granting institutions and school district employees an academic email address is required the offer is not available in india candidates in japan must contact their local sas office\",\"students and institutional staff join sas skill builder for students educators use the sas educator portal school district staff contact sas customer service request the voucher before registration each voucher is valid for 90 days covers one attempt and is nontransferable\",\"\",\"\",\"\",\"\"]"
+      "fingerprint": "[\"Academic pricing\",null,\"us 75 exam price\",\"us 75 per eligible sas certification exam plus applicable taxes\",\"current students educators faculty and staff at degree granting institutions and school district employees an academic email address is required the offer is not available in china or india candidates in japan must contact their local sas office\",\"students and institutional staff join sas skill builder for students educators use the sas educator portal school district staff contact sas customer service request the voucher before registration each voucher is valid for 90 days covers one attempt and is nontransferable\",\"\",\"\",\"\",\"\"]"
     },
     "salesforce-success-nonprofit": {
       "active": true,

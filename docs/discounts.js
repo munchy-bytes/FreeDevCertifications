@@ -379,13 +379,13 @@ window.DISCOUNT_CATALOG = {
       "percent": null,
       "savings": "US$75 exam price",
       "cost": "US$75 per eligible SAS certification exam, plus applicable taxes",
-      "eligibility": "Current students, educators, faculty and staff at degree-granting institutions, and school-district employees. An academic email address is required. The offer is not available in India; candidates in Japan must contact their local SAS office.",
+      "eligibility": "Current students, educators, faculty and staff at degree-granting institutions, and school-district employees. An academic email address is required. The offer is not available in China or India; candidates in Japan must contact their local SAS office.",
       "redeem": "Students and institutional staff join SAS Skill Builder for Students; educators use the SAS Educator Portal; school-district staff contact SAS Customer Service. Request the voucher before registration. Each voucher is valid for 90 days, covers one attempt and is nontransferable.",
       "url": "https://www.sas.com/en_us/learn/academic-programs/resources/academic-discounts.geo.html",
       "sources": [
-        "https://www.sas.com/en_us/certification.html"
+        "https://www.sas.com/en_us/certification/discounts.html"
       ],
-      "verified": "2026-12-19"
+      "verified": "2026-12-23"
     },
     {
       "id": "salesforce-success-nonprofit",
