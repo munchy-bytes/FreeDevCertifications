@@ -196,7 +196,7 @@ window.DISCOUNT_CATALOG = {
       "cost": "50% of standard certification fee",
       "eligibility": "Completed every module of at least one listed pathway from November 10 to December 8, 2026. The event is closed; new learners cannot qualify.",
       "redeem": "Official distribution scheduled December 14. Redeem with your Customer Academy email in WebAssessor. Check your issued voucher for its actual expiration date; a universal exam deadline was not confirmed.",
-      "url": "https://community.databricks.com/t5/learning-events/databricks-advanced-learning-festival-november-10-december-08/ec-p/179618",
+      "url": "https://community.databricks.com/t5/learning-events/databricks-advanced-learning-festival-november-10-december-08/ev-p/172328",
       "claimBy": "2026-12-08",
       "verified": "2026-12-19",
       "sources": [
@@ -381,11 +381,11 @@ window.DISCOUNT_CATALOG = {
       "cost": "US$75 per eligible SAS certification exam, plus applicable taxes",
       "eligibility": "Current students, educators, faculty and staff at degree-granting institutions, and school-district employees. An academic email address is required. The offer is not available in China or India; candidates in Japan must contact their local SAS office.",
       "redeem": "Students and institutional staff join SAS Skill Builder for Students; educators use the SAS Educator Portal; school-district staff contact SAS Customer Service. Request the voucher before registration. Each voucher is valid for 90 days, covers one attempt and is nontransferable.",
-      "url": "https://www.sas.com/en_us/learn/academic-programs/resources/academic-discounts.geo.html",
+      "url": "https://www.sas.com/en_us/certification/discounts.html",
       "sources": [
-        "https://www.sas.com/en_us/certification/discounts.html"
+        "https://www.sas.com/en_us/learn/academic-programs/resources/academic-discounts.html"
       ],
-      "verified": "2026-12-23"
+      "verified": "2026-12-24"
     },
     {
       "id": "salesforce-success-nonprofit",
