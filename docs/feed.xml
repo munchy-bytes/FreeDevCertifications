@@ -5,8 +5,18 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:03:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:06:59 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: Golden Kubestronaut voucher for new CNCF exams (CNCF)</title>
+      <link>https://www.cncf.io/training/kubestronaut/</link>
+      <description>Discounted professional credential — not free. 60% off each new CNCF certification. Remaining cost: 40% of the applicable new CNCF exam fee. Costs to earn the prerequisite certifications are separate.. Eligibility: Recognized Golden Kubestronauts. The designation initially requires all required CNCF certifications plus Linux Foundation Certified System Administrator (LFCS) in good standing. CKNE joins the requirements on February 15, 2027. Existing Golden status is retained for life. How to claim / redeem: Use the program voucher for the eligible new CNCF certification. Ask CNCF&apos;s Kubestronaut team about issuance and check the exam, redemption instructions and expiration on your voucher before paying. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>CNCF</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:60</guid>
+      <pubDate>Thu, 24 Dec 2026 07:06:59 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Adobe Customer Experience bulk exam voucher discount (Adobe)</title>
       <link>https://certification.adobe.com/certifications/learn-more</link>
@@ -491,15 +501,6 @@
       <category>MIS &amp; IT management</category>
       <category>SAP</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:11</guid>
-      <pubDate>Mon, 14 Dec 2026 15:41:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>New opportunity: Six Sigma Yellow Belt (SSYB™) (6sigmastudy)</title>
-      <link>https://www.6sigmastudy.com/classes/six-sigma-yellow-belt-training</link>
-      <description>Free instructor-led preparation and online certification exam (40 questions, 60 minutes); free retakes and electronic certificate after passing. Check registration and class availability. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.</description>
-      <category>Project management &amp; agile</category>
-      <category>6sigmastudy</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:10</guid>
       <pubDate>Mon, 14 Dec 2026 15:41:14 GMT</pubDate>
     </item>
   </channel>

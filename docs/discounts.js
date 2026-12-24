@@ -222,6 +222,24 @@ window.DISCOUNT_CATALOG = {
       ]
     },
     {
+      "id": "cncf-golden-kubestronaut",
+      "provider": "CNCF",
+      "domain": "cncf.io",
+      "title": "Golden Kubestronaut voucher for new CNCF exams",
+      "category": "Cloud & systems",
+      "kind": "Existing credential",
+      "percent": 60,
+      "savings": "60% off each new CNCF certification",
+      "cost": "40% of the applicable new CNCF exam fee. Costs to earn the prerequisite certifications are separate.",
+      "eligibility": "Recognized Golden Kubestronauts. The designation initially requires all required CNCF certifications plus Linux Foundation Certified System Administrator (LFCS) in good standing. CKNE joins the requirements on February 15, 2027. Existing Golden status is retained for life.",
+      "redeem": "Use the program voucher for the eligible new CNCF certification. Ask CNCF's Kubestronaut team about issuance and check the exam, redemption instructions and expiration on your voucher before paying.",
+      "url": "https://www.cncf.io/training/kubestronaut/",
+      "sources": [
+        "https://www.cncf.io/training/kubestronaut/kubestronaut-faq/"
+      ],
+      "verified": "2026-12-24"
+    },
+    {
       "id": "sap-teched-2026",
       "provider": "SAP",
       "domain": "sap.com",
@@ -687,6 +705,7 @@ window.DISCOUNT_CATALOG = {
     "databricks-university": "2026-12-14",
     "databricks-festival-nov2026": "2026-12-14",
     "cncf-kubestronaut": "2026-12-14",
+    "cncf-golden-kubestronaut": "2026-12-24",
     "sap-teched-2026": "2026-12-14",
     "pmi-member-pricing": "2026-12-14",
     "iiba-year-end-2026": "2026-12-14",
