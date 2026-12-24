@@ -1,5 +1,5 @@
 window.DISCOUNT_CATALOG = {
-  "reviewed": "2026-12-23",
+  "reviewed": "2026-12-24",
   "offers": [
     {
       "id": "mattalabs-ec-council-winter-2026",
