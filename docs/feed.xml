@@ -5,8 +5,28 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:09:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:03:39 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: Adobe Customer Experience bulk exam voucher discount (Adobe)</title>
+      <link>https://certification.adobe.com/certifications/learn-more</link>
+      <description>Discounted professional credential — not free. 20% off 10–24 vouchers, 25% off 25–49, or 33% off 50 or more. Remaining cost: 80%, 75% or 67% of the applicable exam voucher prices, according to purchase quantity. A purchase of at least 10 vouchers is required.. Eligibility: Buyers purchasing at least 10 eligible Adobe Customer Experience exam vouchers. Self-use vouchers cannot be transferred. Company distribution requires the voucher admin role. How to claim / redeem: Buy eligible vouchers in Adobe&apos;s Certification Voucher Center and confirm the quantity discount and final total before paying. Cannot be combined with another offer. Schedule and sit exams before the vouchers expire, 12 months after purchase. Vouchers cannot be extended. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Enterprise software</category>
+      <category>Adobe</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:59</guid>
+      <pubDate>Thu, 24 Dec 2026 07:03:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Adobe Customer Experience employee and partner exam pricing (Adobe)</title>
+      <link>https://certification.adobe.com/certifications/learn-more</link>
+      <description>Discounted professional credential — not free. 33% off for Adobe partner employees; US$80 exam price for Adobe employees. Remaining cost: Partner employees pay 67% of the applicable exam voucher price. Adobe employees pay US$80 per eligible exam. Check the final price for your exam and region.. Eligibility: Employees of an Adobe partner or Adobe itself, using their qualifying work email in the Adobe Certification Portal. Applies to eligible Adobe Customer Experience exams. How to claim / redeem: Sign in with your partner or Adobe email to apply the discount automatically. Buy the matching voucher and schedule and sit the exam before the voucher expires, 12 months after purchase. Vouchers cannot be extended. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Enterprise software</category>
+      <category>Adobe</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:58</guid>
+      <pubDate>Thu, 24 Dec 2026 07:03:39 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount updated: Academic certification exam pricing (SAS)</title>
       <link>https://www.sas.com/en_us/learn/academic-programs/resources/academic-discounts.geo.html</link>
@@ -481,24 +501,6 @@
       <category>6sigmastudy</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:10</guid>
       <pubDate>Mon, 14 Dec 2026 15:41:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>New opportunity: 12 Days of Learning – Cisco Associate exam voucher giveaway (Cisco)</title>
-      <link>https://learnwith.cisco.com/12-days-of-learning-giveaway.html</link>
-      <description>Free entry; 12 randomly selected winners each receive one voucher covering the full exam fee for CCNA, CCNA Cybersecurity or CCNA Automation. Not a guaranteed voucher. Enter once by February 1, 2027, 11:59 p.m. Pacific Time (may close earlier under the rules); notification February 2; voucher valid through January 31, 2028. Open to eligible adults 18+; geographic, employer and government/Cisco-affiliation restrictions apply. Taxes or other expenses, if any, are not covered. See official rules. Credential type: Conditional voucher. Voucher discount: 100%. Claim deadline: 2027-02-01. Exam deadline: 2028-01-31. Verify fees, eligibility and deadlines with the official provider.</description>
-      <category>Cybersecurity</category>
-      <category>Cisco</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:9</guid>
-      <pubDate>Mon, 14 Dec 2026 11:11:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>New opportunity: AI Foundation Microcredential (AIFM™) (CertiProf)</title>
-      <link>https://certiprof.com/pages/ai-foundation-microcredential</link>
-      <description>Limited-time professional microcredential: free training, exam, certificate and digital badge for up to 200,000 candidates through December 31, 2026, subject to availability. 20 questions, 30 minutes, 80% passing score, unlimited retakes; English, Spanish and Brazilian Portuguese. Credential valid one year. Credential type: Occasional free exam. Voucher discount: 100%. Claim deadline: 2026-12-31. Exam deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider.</description>
-      <category>AI &amp; cloud</category>
-      <category>CertiProf</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:8</guid>
-      <pubDate>Sat, 12 Dec 2026 22:43:52 GMT</pubDate>
     </item>
   </channel>
 </rss>

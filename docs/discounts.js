@@ -603,6 +603,42 @@ window.DISCOUNT_CATALOG = {
       "verified": "2026-12-22"
     },
     {
+      "id": "adobe-digital-experience-employer",
+      "provider": "Adobe",
+      "domain": "adobe.com",
+      "title": "Adobe Customer Experience employee and partner exam pricing",
+      "category": "Enterprise software",
+      "kind": "Institutional program",
+      "percent": null,
+      "savings": "33% off for Adobe partner employees; US$80 exam price for Adobe employees",
+      "cost": "Partner employees pay 67% of the applicable exam voucher price. Adobe employees pay US$80 per eligible exam. Check the final price for your exam and region.",
+      "eligibility": "Employees of an Adobe partner or Adobe itself, using their qualifying work email in the Adobe Certification Portal. Applies to eligible Adobe Customer Experience exams.",
+      "redeem": "Sign in with your partner or Adobe email to apply the discount automatically. Buy the matching voucher and schedule and sit the exam before the voucher expires, 12 months after purchase. Vouchers cannot be extended.",
+      "url": "https://certification.adobe.com/certifications/learn-more",
+      "sources": [
+        "https://certification.adobe.com/support/faq"
+      ],
+      "verified": "2026-12-24"
+    },
+    {
+      "id": "adobe-digital-experience-bulk",
+      "provider": "Adobe",
+      "domain": "adobe.com",
+      "title": "Adobe Customer Experience bulk exam voucher discount",
+      "category": "Enterprise software",
+      "kind": "Institutional program",
+      "percent": null,
+      "savings": "20% off 10–24 vouchers, 25% off 25–49, or 33% off 50 or more",
+      "cost": "80%, 75% or 67% of the applicable exam voucher prices, according to purchase quantity. A purchase of at least 10 vouchers is required.",
+      "eligibility": "Buyers purchasing at least 10 eligible Adobe Customer Experience exam vouchers. Self-use vouchers cannot be transferred. Company distribution requires the voucher admin role.",
+      "redeem": "Buy eligible vouchers in Adobe's Certification Voucher Center and confirm the quantity discount and final total before paying. Cannot be combined with another offer. Schedule and sit exams before the vouchers expire, 12 months after purchase. Vouchers cannot be extended.",
+      "url": "https://certification.adobe.com/certifications/learn-more",
+      "sources": [
+        "https://certification.adobe.com/support/faq"
+      ],
+      "verified": "2026-12-24"
+    },
+    {
       "id": "lf-cyber-week-2026-reward",
       "provider": "Linux Foundation / CNCF",
       "domain": "linuxfoundation.org",
@@ -673,6 +709,8 @@ window.DISCOUNT_CATALOG = {
     "red-hat-academy-exams": "2026-12-22",
     "adobe-certified-professional-student-2026": "2026-12-22",
     "adobe-digital-experience-student": "2026-12-22",
+    "adobe-digital-experience-employer": "2026-12-24",
+    "adobe-digital-experience-bulk": "2026-12-24",
     "lf-cyber-week-2026-reward": "2026-12-22",
     "lf-thrive-one-certification": "2026-12-20"
   }

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 57,
+  "serial": 59,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,26 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:59",
+      "title": "[Discount] Discount available: Adobe Customer Experience bulk exam voucher discount (Adobe)",
+      "link": "https://certification.adobe.com/certifications/learn-more",
+      "description": "Discounted professional credential — not free. 20% off 10–24 vouchers, 25% off 25–49, or 33% off 50 or more. Remaining cost: 80%, 75% or 67% of the applicable exam voucher prices, according to purchase quantity. A purchase of at least 10 vouchers is required.. Eligibility: Buyers purchasing at least 10 eligible Adobe Customer Experience exam vouchers. Self-use vouchers cannot be transferred. Company distribution requires the voucher admin role. How to claim / redeem: Buy eligible vouchers in Adobe's Certification Voucher Center and confirm the quantity discount and final total before paying. Cannot be combined with another offer. Schedule and sit exams before the vouchers expire, 12 months after purchase. Vouchers cannot be extended. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Enterprise software",
+      "provider": "Adobe",
+      "date": "2026-12-24T07:03:39.185Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:58",
+      "title": "[Discount] Discount available: Adobe Customer Experience employee and partner exam pricing (Adobe)",
+      "link": "https://certification.adobe.com/certifications/learn-more",
+      "description": "Discounted professional credential — not free. 33% off for Adobe partner employees; US$80 exam price for Adobe employees. Remaining cost: Partner employees pay 67% of the applicable exam voucher price. Adobe employees pay US$80 per eligible exam. Check the final price for your exam and region.. Eligibility: Employees of an Adobe partner or Adobe itself, using their qualifying work email in the Adobe Certification Portal. Applies to eligible Adobe Customer Experience exams. How to claim / redeem: Sign in with your partner or Adobe email to apply the discount automatically. Buy the matching voucher and schedule and sit the exam before the voucher expires, 12 months after purchase. Vouchers cannot be extended. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Enterprise software",
+      "provider": "Adobe",
+      "date": "2026-12-24T07:03:39.185Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:57",
       "title": "[Discount] Discount updated: Academic certification exam pricing (SAS)",
@@ -868,24 +888,6 @@
       "category": "Project management & agile",
       "provider": "6sigmastudy",
       "date": "2026-12-14T15:41:14.031Z"
-    },
-    {
-      "id": "urn:freedevcertifications:event:9",
-      "title": "New opportunity: 12 Days of Learning – Cisco Associate exam voucher giveaway (Cisco)",
-      "link": "https://learnwith.cisco.com/12-days-of-learning-giveaway.html",
-      "description": "Free entry; 12 randomly selected winners each receive one voucher covering the full exam fee for CCNA, CCNA Cybersecurity or CCNA Automation. Not a guaranteed voucher. Enter once by February 1, 2027, 11:59 p.m. Pacific Time (may close earlier under the rules); notification February 2; voucher valid through January 31, 2028. Open to eligible adults 18+; geographic, employer and government/Cisco-affiliation restrictions apply. Taxes or other expenses, if any, are not covered. See official rules. Credential type: Conditional voucher. Voucher discount: 100%. Claim deadline: 2027-02-01. Exam deadline: 2028-01-31. Verify fees, eligibility and deadlines with the official provider.",
-      "category": "Cybersecurity",
-      "provider": "Cisco",
-      "date": "2026-12-14T11:11:02.599Z"
-    },
-    {
-      "id": "urn:freedevcertifications:event:8",
-      "title": "New opportunity: AI Foundation Microcredential (AIFM™) (CertiProf)",
-      "link": "https://certiprof.com/pages/ai-foundation-microcredential",
-      "description": "Limited-time professional microcredential: free training, exam, certificate and digital badge for up to 200,000 candidates through December 31, 2026, subject to availability. 20 questions, 30 minutes, 80% passing score, unlimited retakes; English, Spanish and Brazilian Portuguese. Credential valid one year. Credential type: Occasional free exam. Voucher discount: 100%. Claim deadline: 2026-12-31. Exam deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider.",
-      "category": "AI & cloud",
-      "provider": "CertiProf",
-      "date": "2026-12-12T22:43:52.592Z"
     }
   ],
   "discountEntries": {
@@ -1063,6 +1065,16 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Academic pricing\",33,\"33 off\",\"67 of the applicable adobe certification exam voucher price\",\"students whose status is validated by adobe support for the adobe customer experience certification program\",\"contact adobe certification support to validate student status and receive the discount purchase the matching exam level voucher and take the exam within its 12 month validity vouchers cannot be extended and all sales are final\",\"\",\"\",\"\",\"\"]"
+    },
+    "adobe-digital-experience-employer": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Institutional program\",null,\"33 off for adobe partner employees us 80 exam price for adobe employees\",\"partner employees pay 67 of the applicable exam voucher price adobe employees pay us 80 per eligible exam check the final price for your exam and region\",\"employees of an adobe partner or adobe itself using their qualifying work email in the adobe certification portal applies to eligible adobe customer experience exams\",\"sign in with your partner or adobe email to apply the discount automatically buy the matching voucher and schedule and sit the exam before the voucher expires 12 months after purchase vouchers cannot be extended\",\"\",\"\",\"\",\"\"]"
+    },
+    "adobe-digital-experience-bulk": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Institutional program\",null,\"20 off 10 24 vouchers 25 off 25 49 or 33 off 50 or more\",\"80 75 or 67 of the applicable exam voucher prices according to purchase quantity a purchase of at least 10 vouchers is required\",\"buyers purchasing at least 10 eligible adobe customer experience exam vouchers self use vouchers cannot be transferred company distribution requires the voucher admin role\",\"buy eligible vouchers in adobe s certification voucher center and confirm the quantity discount and final total before paying cannot be combined with another offer schedule and sit exams before the vouchers expire 12 months after purchase vouchers cannot be extended\",\"\",\"\",\"\",\"\"]"
     },
     "lf-cyber-week-2026-reward": {
       "active": true,
