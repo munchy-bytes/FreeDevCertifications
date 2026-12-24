@@ -368,6 +368,27 @@ window.DISCOUNT_CATALOG = {
       "verified": "2026-12-19"
     },
     {
+      "id": "red-hat-ai267ls-ex267-2026",
+      "provider": "Red Hat",
+      "domain": "redhat.com",
+      "title": "OpenShift AI course and EX267 exam bundle",
+      "category": "AI & cloud",
+      "kind": "Limited-time promotion",
+      "percent": 50,
+      "savings": "50% off the AI267LS package with one certification exam attempt",
+      "cost": "50% of the local AI267LS package list price. One exam attempt is included and can be used for Red Hat Certified Developer in AI (EX267). The standalone EX267 exam has separate pricing.",
+      "eligibility": "Customers purchasing the AI267LS Learning Subscription Course globally where permitted. Full payment is required at purchase. The offer cannot be transferred or combined with other offers.",
+      "redeem": "Choose AI267LS from the official course page. The discount is applied at checkout for eligible orders placed through December 31, 2026. Check the local package price and your exam entitlement deadline before purchasing.",
+      "opens": "2026-07-01",
+      "claimBy": "2026-12-31",
+      "url": "https://www.redhat.com/en/services/training/ex267-red-hat-certified-developer-in-ai",
+      "sources": [
+        "https://www.redhat.com/en/services/training/ai267-developing-and-deploying-ai/ml-applications-on-red-hat-openshift-ai",
+        "https://docs.redhat.com/en/documentation/red_hat_learning_subscription/1-latest/html/terms_and_conditions_for_ai267ls/index"
+      ],
+      "verified": "2026-12-24"
+    },
+    {
       "id": "scrum-org-advanced-assessments",
       "provider": "Scrum.org",
       "domain": "scrum.org",
@@ -713,6 +734,7 @@ window.DISCOUNT_CATALOG = {
     "zaka-ml-student": "2026-12-14",
     "lf-glide26": "2026-12-17",
     "red-hat-individual-exam": "2026-12-18",
+    "red-hat-ai267ls-ex267-2026": "2026-12-24",
     "scrum-org-advanced-assessments": "2026-12-18",
     "sas-academic": "2026-12-19",
     "salesforce-success-nonprofit": "2026-12-19",

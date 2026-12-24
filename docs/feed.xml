@@ -5,8 +5,18 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:06:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:08:43 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: OpenShift AI course and EX267 exam bundle (Red Hat)</title>
+      <link>https://www.redhat.com/en/services/training/ex267-red-hat-certified-developer-in-ai</link>
+      <description>Discounted professional credential — not free. 50% off the AI267LS package with one certification exam attempt. Remaining cost: 50% of the local AI267LS package list price. One exam attempt is included and can be used for Red Hat Certified Developer in AI (EX267). The standalone EX267 exam has separate pricing.. Eligibility: Customers purchasing the AI267LS Learning Subscription Course globally where permitted. Full payment is required at purchase. The offer cannot be transferred or combined with other offers. How to claim / redeem: Choose AI267LS from the official course page. The discount is applied at checkout for eligible orders placed through December 31, 2026. Check the local package price and your exam entitlement deadline before purchasing. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>AI &amp; cloud</category>
+      <category>Red Hat</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:61</guid>
+      <pubDate>Thu, 24 Dec 2026 07:08:43 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Golden Kubestronaut voucher for new CNCF exams (CNCF)</title>
       <link>https://www.cncf.io/training/kubestronaut/</link>
@@ -493,15 +503,6 @@
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:12</guid>
       <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>New opportunity: SAP Learning Hub, student edition (SAP)</title>
-      <link>https://learning.sap.com/free-student-edition</link>
-      <description>Verified university students and faculty can access the free student edition with two SAP certification exam attempts, including enterprise systems and ERP pathways. Twelve months of access; free renewal while eligible. Verify current academic status with university-linked email or documentation; additional attempts outside the included allowance may cost money. Credential type: Credential catalog. Verify fees, eligibility and deadlines with the official provider.</description>
-      <category>MIS &amp; IT management</category>
-      <category>SAP</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:11</guid>
-      <pubDate>Mon, 14 Dec 2026 15:41:14 GMT</pubDate>
     </item>
   </channel>
 </rss>

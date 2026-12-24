@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 60,
+  "serial": 61,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:61",
+      "title": "[Discount] Discount available: OpenShift AI course and EX267 exam bundle (Red Hat)",
+      "link": "https://www.redhat.com/en/services/training/ex267-red-hat-certified-developer-in-ai",
+      "description": "Discounted professional credential — not free. 50% off the AI267LS package with one certification exam attempt. Remaining cost: 50% of the local AI267LS package list price. One exam attempt is included and can be used for Red Hat Certified Developer in AI (EX267). The standalone EX267 exam has separate pricing.. Eligibility: Customers purchasing the AI267LS Learning Subscription Course globally where permitted. Full payment is required at purchase. The offer cannot be transferred or combined with other offers. How to claim / redeem: Choose AI267LS from the official course page. The discount is applied at checkout for eligible orders placed through December 31, 2026. Check the local package price and your exam entitlement deadline before purchasing. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "AI & cloud",
+      "provider": "Red Hat",
+      "date": "2026-12-24T07:08:43.974Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:60",
       "title": "[Discount] Discount available: Golden Kubestronaut voucher for new CNCF exams (CNCF)",
@@ -880,15 +890,6 @@
       "provider": "Juniper Networks",
       "date": "2026-12-14T15:44:39.919Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:11",
-      "title": "New opportunity: SAP Learning Hub, student edition (SAP)",
-      "link": "https://learning.sap.com/free-student-edition",
-      "description": "Verified university students and faculty can access the free student edition with two SAP certification exam attempts, including enterprise systems and ERP pathways. Twelve months of access; free renewal while eligible. Verify current academic status with university-linked email or documentation; additional attempts outside the included allowance may cost money. Credential type: Credential catalog. Verify fees, eligibility and deadlines with the official provider.",
-      "category": "MIS & IT management",
-      "provider": "SAP",
-      "date": "2026-12-14T15:41:14.031Z"
     }
   ],
   "discountEntries": {
@@ -996,6 +997,11 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Promotion code\",15,\"15 off\",\"us 425 based on the us 500 standard exam list price regional prices vary a qualifying prior purchase is required to earn the code\",\"buy and complete an eligible red hat individual exam open enrollment course or individual learning subscription or receive a shared code from a qualifying customer enterprise subscriptions do not qualify available globally where permitted\",\"apply the code to a future eligible individual exam purchase within 90 days of issue up to three uses in total including shared uses cannot be combined with other discounts\",\"\",\"\",\"\",\"\"]"
+    },
+    "red-hat-ai267ls-ex267-2026": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Limited-time promotion\",50,\"50 off the ai267ls package with one certification exam attempt\",\"50 of the local ai267ls package list price one exam attempt is included and can be used for red hat certified developer in ai ex267 the standalone ex267 exam has separate pricing\",\"customers purchasing the ai267ls learning subscription course globally where permitted full payment is required at purchase the offer cannot be transferred or combined with other offers\",\"choose ai267ls from the official course page the discount is applied at checkout for eligible orders placed through december 31 2026 check the local package price and your exam entitlement deadline before purchasing\",\"2026-07-01\",\"2026-12-31\",\"\",\"\"]"
     },
     "scrum-org-advanced-assessments": {
       "active": true,
