@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 61,
+  "serial": 62,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:62",
+      "title": "[Discount] Discount available: Google Cloud certification renewal exam voucher (Google Cloud)",
+      "link": "https://support.google.com/cloud-certification/answer/9907853?hl=en",
+      "description": "Discounted professional credential — not free. 50% off an eligible renewal exam. Remaining cost: 50% of the applicable renewal exam price. Exam prices vary by certification and renewal option.. Eligibility: Google Cloud certification holders within their credential's exam renewal eligibility window. Check the exam page for the available renewal options, eligibility dates and restrictions. How to claim / redeem: Sign in to CM Connect using Google Skills or Google Skills for Partners. Find the code issued when you first certified in Benefits and apply it to an eligible renewal exam. Check the specific exam, voucher expiry and final price before booking. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & AI",
+      "provider": "Google Cloud",
+      "date": "2026-12-25T07:04:15.285Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:61",
       "title": "[Discount] Discount available: OpenShift AI course and EX267 exam bundle (Red Hat)",
@@ -880,16 +890,6 @@
       "provider": "AWS",
       "date": "2026-12-14T15:44:39.919Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:12",
-      "title": "[Discount] Discount available: Associate-level certification voucher (Juniper Networks)",
-      "link": "https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12612",
-      "description": "Discounted certification — not free. 75% off. Remaining cost: 25% of standard exam fee. Eligibility: Score at least 70% on the voucher assessment for an eligible associate exam after preparation. How to claim / redeem: Complete the voucher assessment and check the validity period in the issued voucher and learning portal before booking. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Networking",
-      "provider": "Juniper Networks",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
@@ -917,6 +917,11 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Institutional program\",50,\"50 off\",\"50 of standard exam fee\",\"learners at participating education or eligible workforce organizations must complete the designated pathway\",\"associate cloud engineer cloud digital leader generative ai leader or associate data practitioner also requires introductory data engineering course\",\"\",\"\",\"\",\"\"]"
+    },
+    "google-cloud-certification-renewal": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Existing credential\",50,\"50 off an eligible renewal exam\",\"50 of the applicable renewal exam price exam prices vary by certification and renewal option\",\"google cloud certification holders within their credential s exam renewal eligibility window check the exam page for the available renewal options eligibility dates and restrictions\",\"sign in to cm connect using google skills or google skills for partners find the code issued when you first certified in benefits and apply it to an eligible renewal exam check the specific exam voucher expiry and final price before booking\",\"\",\"\",\"\",\"\"]"
     },
     "aws-reinvent": {
       "active": true,

@@ -84,6 +84,24 @@ window.DISCOUNT_CATALOG = {
       "verified": "2026-12-19"
     },
     {
+      "id": "google-cloud-certification-renewal",
+      "provider": "Google Cloud",
+      "domain": "cloud.google.com",
+      "title": "Google Cloud certification renewal exam voucher",
+      "category": "Cloud & AI",
+      "kind": "Existing credential",
+      "percent": 50,
+      "savings": "50% off an eligible renewal exam",
+      "cost": "50% of the applicable renewal exam price. Exam prices vary by certification and renewal option.",
+      "eligibility": "Google Cloud certification holders within their credential's exam renewal eligibility window. Check the exam page for the available renewal options, eligibility dates and restrictions.",
+      "redeem": "Sign in to CM Connect using Google Skills or Google Skills for Partners. Find the code issued when you first certified in Benefits and apply it to an eligible renewal exam. Check the specific exam, voucher expiry and final price before booking.",
+      "url": "https://support.google.com/cloud-certification/answer/9907853?hl=en",
+      "sources": [
+        "https://support.google.com/cloud-certification/answer/10055456?hl=en"
+      ],
+      "verified": "2026-12-25"
+    },
+    {
       "id": "aws-reinvent",
       "provider": "AWS",
       "domain": "aws.amazon.com",
@@ -722,6 +740,7 @@ window.DISCOUNT_CATALOG = {
     "aws-certified": "2026-12-14",
     "microsoft-academic": "2026-12-14",
     "google-launchpad": "2026-12-14",
+    "google-cloud-certification-renewal": "2026-12-25",
     "aws-reinvent": "2026-12-14",
     "cisco-netacad": "2026-12-14",
     "lf-silver": "2026-12-14",

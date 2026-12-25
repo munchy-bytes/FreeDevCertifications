@@ -5,8 +5,18 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:08:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:04:15 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: Google Cloud certification renewal exam voucher (Google Cloud)</title>
+      <link>https://support.google.com/cloud-certification/answer/9907853?hl=en</link>
+      <description>Discounted professional credential — not free. 50% off an eligible renewal exam. Remaining cost: 50% of the applicable renewal exam price. Exam prices vary by certification and renewal option.. Eligibility: Google Cloud certification holders within their credential&apos;s exam renewal eligibility window. Check the exam page for the available renewal options, eligibility dates and restrictions. How to claim / redeem: Sign in to CM Connect using Google Skills or Google Skills for Partners. Find the code issued when you first certified in Benefits and apply it to an eligible renewal exam. Check the specific exam, voucher expiry and final price before booking. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; AI</category>
+      <category>Google Cloud</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:62</guid>
+      <pubDate>Fri, 25 Dec 2026 07:04:15 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: OpenShift AI course and EX267 exam bundle (Red Hat)</title>
       <link>https://www.redhat.com/en/services/training/ex267-red-hat-certified-developer-in-ai</link>
@@ -492,16 +502,6 @@
       <category>AWS</category>
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:13</guid>
-      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: Associate-level certification voucher (Juniper Networks)</title>
-      <link>https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12612</link>
-      <description>Discounted certification — not free. 75% off. Remaining cost: 25% of standard exam fee. Eligibility: Score at least 70% on the voucher assessment for an eligible associate exam after preparation. How to claim / redeem: Complete the voucher assessment and check the validity period in the issued voucher and learning portal before booking. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Networking</category>
-      <category>Juniper Networks</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:12</guid>
       <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
     </item>
   </channel>
