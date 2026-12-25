@@ -121,6 +121,26 @@ window.DISCOUNT_CATALOG = {
       "verified": "2026-12-22"
     },
     {
+      "id": "aws-pearson-global-retake-2026",
+      "provider": "AWS / Pearson VUE",
+      "domain": "pearsonvue.com",
+      "title": "Global Retake promotion for eligible AWS exam candidates",
+      "category": "Cloud & AI",
+      "kind": "Existing vouchers only",
+      "percent": 50,
+      "savings": "50% off the qualifying first attempt, with one included retake after an eligible failure",
+      "cost": "Participants already paid 50% of the eligible first exam fee under the promotion. The qualifying retake of the same exam carries no additional exam fee.",
+      "eligibility": "Candidates aged 18+ who opted in, used the promotion code, paid for and failed an eligible first AWS exam during the September 29–November 17, 2026 campaign. Advanced Networking – Specialty, Machine Learning Engineer, Solutions Architect (SAP), Developer (DVA) and beta exams are excluded. Terminated or revoked sessions do not qualify. Void where prohibited.",
+      "redeem": "No new claims. Sign in to Pearson VUE, find the eligible first exam and retake the same exam from January 4 through April 7, 2027. Confirm the automatic retake discount when booking. One retake per program, subject to AWS retake rules. Cannot be combined or transferred.",
+      "opens": "2027-01-04",
+      "examBy": "2027-04-07",
+      "url": "https://www.pearsonvue.com/us/en/test-takers/free-retake.html",
+      "sources": [
+        "https://builder.aws.com/content/3JYaF8nfNSKA8muPGf4MFOpXlXM"
+      ],
+      "verified": "2026-12-25"
+    },
+    {
       "id": "cisco-netacad",
       "provider": "Cisco",
       "domain": "netacad.com",
@@ -742,6 +762,7 @@ window.DISCOUNT_CATALOG = {
     "google-launchpad": "2026-12-14",
     "google-cloud-certification-renewal": "2026-12-25",
     "aws-reinvent": "2026-12-14",
+    "aws-pearson-global-retake-2026": "2026-12-25",
     "cisco-netacad": "2026-12-14",
     "lf-silver": "2026-12-14",
     "lf-tux": "2026-12-14",

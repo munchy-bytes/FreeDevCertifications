@@ -928,6 +928,11 @@
       "relevant": false,
       "fingerprint": "[\"Existing vouchers only\",50,\"50 off\",\"50 of standard exam fee event costs excluded\",\"eligible in person registrants only event ended december 4 virtual registrants excluded\",\"no new claims retrieve your code in the attendee portal and complete the online proctored or test center exam by january 31 2027 one voucher per person cannot be combined with other offers\",\"\",\"\",\"2027-01-31\",\"\"]"
     },
+    "aws-pearson-global-retake-2026": {
+      "active": true,
+      "relevant": false,
+      "fingerprint": "[\"Existing vouchers only\",50,\"50 off the qualifying first attempt with one included retake after an eligible failure\",\"participants already paid 50 of the eligible first exam fee under the promotion the qualifying retake of the same exam carries no additional exam fee\",\"candidates aged 18 who opted in used the promotion code paid for and failed an eligible first aws exam during the september 29 november 17 2026 campaign advanced networking specialty machine learning engineer solutions architect sap developer dva and beta exams are excluded terminated or revoked sessions do not qualify void where prohibited\",\"no new claims sign in to pearson vue find the eligible first exam and retake the same exam from january 4 through april 7 2027 confirm the automatic retake discount when booking one retake per program subject to aws retake rules cannot be combined or transferred\",\"2027-01-04\",\"\",\"2027-04-07\",\"\"]"
+    },
     "cisco-netacad": {
       "active": true,
       "relevant": true,
