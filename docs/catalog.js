@@ -2,6 +2,16 @@ window.CATALOG = {
   "reviewed": "December 12, 2026",
   "upcoming": [
     [
+      "Google",
+      "Google–ITU Career Certificate Scholarships",
+      "AI & cloud",
+      "Full scholarship",
+      "Google and ITU are offering 100,000 scholarships for Google professional certificates at no cost. Participating governments select learners. Check ITU’s country list and follow your national ministry for eligibility and local application dates. There is no global learner application. Training runs through June 15, 2027.",
+      "https://academy.itu.int/advance-digital-skills-through-google-learning-opportunities",
+      null,
+      { "countryEnrollment": true, "trainingEnds": "2027-06-15" }
+    ],
+    [
       "Linux Foundation",
       "Shubhra Kar Linux Foundation Training (LiFT) Scholarship 2027",
       "Software development",

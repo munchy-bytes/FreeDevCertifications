@@ -170,7 +170,7 @@ These historical images illustrate credentials, including retired versions. Use 
 
 Open an issue or pull request with the official credential name, provider URL, evidence of free exam or assessment, eligibility, required costs, expiry date and date checked. Distinguish free exams, conditional vouchers, skills credentials and course completion certificates. Clearly mark historical offers.
 
-When a provider announces only an opening month, use `upcoming` with `opensMonth` (YYYY-MM). These previews stay outside active totals and RSS. Verify applications and funding before moving a preview to `active`. Previews disappear after the announced month. Scholarships in `active` with a future `opens` date appear in Upcoming until that day.
+When a provider announces only an opening month, use `upcoming` with `opensMonth` (YYYY-MM). These previews stay outside active totals and RSS. Verify applications and funding before moving a preview to `active`. Month-based previews disappear after the announced month. For country-specific enrollment without a global opening date, use `countryEnrollment: true` and the official `trainingEnds` date (YYYY-MM-DD). The preview disappears after training ends. Check national calls for learner eligibility and deadlines. Scholarships in `active` with a future `opens` date appear in Upcoming until that day.
 
 The static website lives in `docs/`. For catalog updates, edit `docs/catalog.js` and the README together. Set `updatedAt` to the actual successful update time in ISO 8601 UTC (e.g. `2026-12-12T12:31:48Z`); do not substitute the visitor's page-load time. Advance `reviewed` only when a catalog review is actually performed. Enable GitHub Pages from the `main` branch, `/docs` folder. No build step is required.
 

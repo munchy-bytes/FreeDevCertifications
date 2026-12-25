@@ -12,11 +12,12 @@ function cover(provider,name,category,type){const figure=el("figure","credential
 
 const month=today.slice(0,7);
 const upcoming=archived?[]:[
-  ...(data.upcoming||[]).filter(row=>row[7].opensMonth>=month),
+  ...(data.upcoming||[]).filter(row=>row[7].countryEnrollment?row[7].trainingEnds>=today:row[7].opensMonth>=month),
   ...data.active.filter(row=>row[3]==="Full scholarship"&&row[7]?.opens>today)
 ];
-const opensOn=row=>row[7].opens||row[7].opensMonth;
+const opensOn=row=>row[7].opens||row[7].opensMonth||"9999";
 function openingLabel(row){
+  if(row[7].countryEnrollment)return "Country-specific enrollment";
   const {opens,opensMonth}=row[7];
   const date=new Date(opens||opensMonth+"-01");
   const label=date.toLocaleDateString("en-GB",{timeZone:"UTC",year:"numeric",month:"long",day:opens?"numeric":undefined});

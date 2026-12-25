@@ -37,6 +37,18 @@ try{
  await p.goto(origin+"/discounts.html");
  await p.locator("#result-count").waitFor();
  assert.equal(await p.locator("#cards .discount-card").count(),active.length);
+ const checkCovers=async()=> {
+   const labels=await p.locator("#cards .discount-card").evaluateAll(cards=>cards.map(card=>{
+     const cover=card.querySelector(".discount-cover");
+     return [card.dataset.offerId,cover.querySelector("strong").textContent,cover.scrollHeight<=cover.clientHeight+1&&cover.scrollWidth<=cover.clientWidth+1];
+   }));
+   for(const [id,label,fits] of labels){
+     const o=active.find(o=>o.id===id);
+     if(o.percent!=null)assert.equal(label,o.percent+"%");
+     assert.ok(fits,id+" cover at "+width);
+   }
+ };
+ await checkCovers();
  assert.equal(await p.locator("#cards .discount-disclosure[open]").count(),0);
  if(active.length){
    const card=p.locator("#cards .discount-card").first(),id=await card.getAttribute("data-offer-id"),offer=active.find(o=>o.id===id),details=card.locator(".discount-disclosure");
@@ -44,8 +56,8 @@ try{
    assert.equal(await card.locator(".discount-details").isVisible(),false);
    await details.locator("summary").click();
    assert.equal(await details.evaluate(x=>x.open),true);
-   assert.equal(await details.locator("dt").allTextContents().then(x=>x.join("|")),"Eligibility|How to claim / redeem");
-   assert.equal(await details.locator("dd").allTextContents().then(x=>x.join("|")),offer.eligibility+"|"+offer.redeem);
+   assert.equal(await details.locator("dt").allTextContents().then(x=>x.join("|")),"Savings|Eligibility|How to claim / redeem");
+   assert.equal(await details.locator("dd").allTextContents().then(x=>x.join("|")),offer.savings+"|"+offer.eligibility+"|"+offer.redeem);
    assert.equal(await p.locator("#cards .discount-disclosure[open]").count(),1);
    await details.locator("summary").press("Enter");
    assert.equal(await details.evaluate(x=>x.open),false);
@@ -69,6 +81,7 @@ try{
  assert.equal(await p.locator("#cards .discount-card").count(),active.filter(o=>deadline(o)&&diff(deadline(o))>=-30).length);
  await p.click("#reset");
  await p.locator('#view button[data-view="list"]').click();assert.equal(await p.locator("#cards").evaluate(x=>x.classList.contains("list-view")),true);
+ await checkCovers();
  if(active.length){const details=p.locator("#cards .discount-disclosure").first();await details.locator("summary").click();assert.equal(await details.evaluate(x=>x.open),true);await details.locator("summary").click();assert.equal(await details.evaluate(x=>x.open),false);}
  await p.reload();assert.equal(await p.locator('#view button[data-view="list"]').getAttribute("aria-pressed"),"true");assert.equal(await p.locator("#cards").evaluate(x=>x.classList.contains("list-view")),true);
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+2),false,"List overflow");
@@ -86,9 +99,10 @@ try{
  const preview=await context.newPage();
  const catalogJs=readFileSync(path.join(root,"catalog.js"),"utf8");
  await preview.route("**/catalog.js*",route=>route.fulfill({contentType:"application/javascript",
-   body:catalogJs+'\nwindow.CATALOG.upcoming=[["Test Foundation","Preview scholarship","Software development","Full scholarship","Prepare now","https://example.org/",null,{"opensMonth":"2099-04"}]];'}));
+   body:catalogJs+'\nwindow.CATALOG.upcoming=[["Test Foundation","Preview scholarship","Software development","Full scholarship","Prepare now","https://example.org/",null,{"opensMonth":"2099-04"}],["National","Local scholarship","AI & cloud","Full scholarship","Check local calls","https://example.org/",null,{"countryEnrollment":true,"trainingEnds":"2099-06-15"}]];'}));
  await preview.goto(origin+"/?view=upcoming#workspace");
  assert.equal(await preview.locator("#collection-heading").textContent(),"Upcoming opportunities");
+ assert.equal(await preview.locator("#cards").getByText("Country-specific enrollment",{exact:true}).count(),1);
  await preview.locator("#provider").selectOption("Test Foundation");
  await preview.locator("#search").fill("preview");
  assert.equal(await preview.locator("#cards .cert").count(),1);

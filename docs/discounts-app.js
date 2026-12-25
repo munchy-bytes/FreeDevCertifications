@@ -24,11 +24,15 @@ for(const [id,values,label] of [["provider",active.map(o=>o.provider),"All provi
 for(const c of ["All",...new Set(active.map(o=>o.category).sort((a,b)=>a.localeCompare(b)))]){const b=el("button","cat"),icon=el("span","cat-icon",glyph[c]||"▤"),count=el("small","cat-count","0");b.type="button";b.dataset.tone=categoryTone[c]||"slate";icon.setAttribute("aria-hidden","true");b.append(icon,el("strong","",c==="All"?"All discounts":c),count);b.addEventListener("click",()=>{state.category=c;render()});$("categories").append(b);nodes.set(c,{b,count})}
 const matching=(ignoreCategory=false,ignoreSpotlight=false)=>active.filter(o=>[o.provider,o.title,o.category,o.kind,o.eligibility,o.redeem,o.savings,o.cost].join(" ").toLowerCase().includes($("search").value.trim().toLowerCase())&&($("provider").value==="All"||o.provider===$("provider").value)&&($("type").value==="All"||o.kind===$("type").value)&&(ignoreCategory||state.category==="All"||o.category===state.category)&&(ignoreSpotlight||state.spotlight==="All"||modes.find(m=>m.mode===state.spotlight).test(o)));
 function providerIcon(o){const box=el("span","provider-icon"),fallback=el("span","provider-initial",o.provider.split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase()),img=el("img");img.alt="";img.loading="lazy";img.width=24;img.height=24;img.referrerPolicy="no-referrer";img.addEventListener("load",()=>{fallback.hidden=true});img.addEventListener("error",()=>img.remove());img.src="https://www.google.com/s2/favicons?domain="+encodeURIComponent(o.domain)+"&sz=64";box.append(fallback,img);return box}
+function savingsLabel(o){
+  if(o.percent!=null)return o.percent+"%";
+  return o.savings.match(/^(?:Up to \d+%|\d+%–\d+%)/)?.[0]||"See terms";
+}
 function card(o,historical=false){
   const c=el("article","cert discount-card"),figure=el("figure","credential-cover"),cover=el("div","cover-visual discount-cover"),body=el("div","cardbody"),top=el("div","top"),brand=el("span","provider"),status=el("span","status",historical?"Expired":o.kind);
   c.dataset.offerId=o.id;
   cover.dataset.tone=historical?"slate":"amber";
-  cover.append(el("span","discount-cover-kicker","CERTIFICATION DISCOUNT"),el("strong","discount-cover-saving",o.savings),el("span","discount-cover-label",historical?"Historical offer":"Not a free credential"));
+  cover.append(el("span","discount-cover-kicker","CERTIFICATION DISCOUNT"),el("strong","discount-cover-saving",savingsLabel(o)),el("span","discount-cover-label",historical?"Historical offer":"Not a free credential"));
   figure.append(cover);
   brand.append(providerIcon(o),document.createTextNode(o.provider));
   status.dataset.tone=historical?"rose":o.kind==="Existing vouchers only"?"amber":"teal";
@@ -41,8 +45,8 @@ function card(o,historical=false){
   body.append(timing);
   if(!historical){const d=deadline(o);if(ending(o)&&d){const n=days(d.date);body.append(el("p","catalog-deadline",d.label+" · "+(n===0?"Today":n===1?"1 day left":n+" days left")+(o.kind==="Existing vouchers only"?" · Existing vouchers only":"")))}}
   const disclosure=el("details","discount-disclosure"),summary=el("summary","discount-disclosure-summary"),chevron=el("span","discount-disclosure-chevron");
-  chevron.setAttribute("aria-hidden","true");summary.append(el("span","","Eligibility & redemption"),chevron);
-  const dl=el("dl","discount-details");for(const [k,v] of [["Eligibility",o.eligibility],["How to claim / redeem",o.redeem]])dl.append(el("dt","",k),el("dd","",v));
+  chevron.setAttribute("aria-hidden","true");summary.append(el("span","","Savings, eligibility & redemption"),chevron);
+  const dl=el("dl","discount-details");for(const [k,v] of [["Savings",o.savings],["Eligibility",o.eligibility],["How to claim / redeem",o.redeem]])dl.append(el("dt","",k),el("dd","",v));
   disclosure.append(summary,dl);body.append(disclosure);
   const meta=el("p","discount-meta");meta.append(el("span","","Checked "+shortDate(o.verified)+" "+o.verified.slice(0,4)));if(!historical&&isNew(o))meta.append(el("span","discount-new-label","Added "+shortDate(added(o))));
   body.append(meta);

@@ -56,6 +56,13 @@ if (!scope || scope === 'free') {
   const data = catalog(path, 'CATALOG');
   console.log('Free catalog, reviewed', data.reviewed);
   for (const row of data.upcoming || []) {
+    if (row[7]?.countryEnrollment) {
+      const end = row[7].trainingEnds;
+      assert(/^\d{4}-\d{2}-\d{2}$/.test(end) && new Date(end).toISOString().slice(0,10) === end, row[1]);
+      assert(!data.active.some(r => r[0] === row[0] && r[1] === row[1]), row[1]);
+      console.log(end < day ? 'Training ended' : 'Check national calls', end, row[1], row[5]);
+      continue;
+    }
     const month = row[7]?.opensMonth;
     assert(/^\d{4}-(0[1-9]|1[0-2])$/.test(month), row[1]);
     assert(!data.active.some(r => r[0] === row[0] && r[1] === row[1]), row[1]);
