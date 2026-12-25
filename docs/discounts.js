@@ -690,8 +690,12 @@ window.DISCOUNT_CATALOG = {
       "eligibility": "Existing holders who made an eligible individual Cyber Week purchase from November 27 through December 7, 2026. The promotion is closed to new claims and is limited to one reward per email address.",
       "redeem": "No new claims. Eligible purchasers should receive redemption instructions by December 31, 2026. Apply the issued voucher to an eligible Linux Foundation or CNCF certification purchase from January 1 through October 31, 2027; check the issued terms before purchase.",
       "opens": "2027-01-01",
+      "redeemBy": "2027-10-31",
       "url": "https://training.linuxfoundation.org/cyber-week-2026-cncf/",
-      "verified": "2026-12-22"
+      "sources": [
+        "https://training.linuxfoundation.org/post-cyber-week-2026/"
+      ],
+      "verified": "2026-12-25"
     },
     {
       "id": "lf-thrive-one-certification",
