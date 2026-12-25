@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 62,
+  "serial": 63,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:63",
+      "title": "[Discount] Discount available: Google Data Analytics Professional Certificate financial aid (Coursera / Google)",
+      "link": "https://www.coursera.org/professional-certificates/google-data-analytics",
+      "description": "Discounted professional credential — not free. Application-based aid on eligible courses; amount varies. Remaining cost: The amount due varies by course, region and aid decision. Budget for any uncovered courses or fees required to earn the full Professional Certificate.. Eligibility: Learners applying for financial aid on eligible courses in the Google Data Analytics Professional Certificate. Coursera confirms aid availability on the program page and on Foundations: Data, Data, Everywhere. Approval and the award amount depend on the application and region. How to claim / redeem: Use Financial aid available on Coursera and submit the requested application for each eligible course for which you need aid. Review each approval, any amount due and its access period. Complete all required coursework and assessments for the Professional Certificate. Check coverage separately for every course before enrolling in the full program. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Data & databases",
+      "provider": "Coursera / Google",
+      "date": "2026-12-25T07:06:54.340Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:62",
       "title": "[Discount] Discount available: Google Cloud certification renewal exam voucher (Google Cloud)",
@@ -880,16 +890,6 @@
       "provider": "Microsoft",
       "date": "2026-12-14T15:44:39.919Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:13",
-      "title": "[Discount] Discount available: AWS Certified exam benefit (AWS)",
-      "link": "https://aws.amazon.com/certification/benefits/",
-      "description": "Discounted certification — not free. 50% off. Remaining cost: 50% of standard exam fee. Eligibility: Earn an AWS Certification first. How to claim / redeem: Find the voucher in your certification account; apply to an eligible future exam or recertification. Check your voucher expiry. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Cloud & AI",
-      "provider": "AWS",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
@@ -957,6 +957,11 @@
       "active": true,
       "relevant": true,
       "fingerprint": "[\"Academic pricing\",25,\"25 off\",\"75 of standard exam fee\",\"university alliance students who successfully complete a databricks course\",\"join the university alliance student program through the official page and follow its instructions for eligible certification discounts\",\"\",\"\",\"\",\"\"]"
+    },
+    "coursera-google-data-analytics-aid": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Financial aid\",null,\"application based aid on eligible courses amount varies\",\"the amount due varies by course region and aid decision budget for any uncovered courses or fees required to earn the full professional certificate\",\"learners applying for financial aid on eligible courses in the google data analytics professional certificate coursera confirms aid availability on the program page and on foundations data data everywhere approval and the award amount depend on the application and region\",\"use financial aid available on coursera and submit the requested application for each eligible course for which you need aid review each approval any amount due and its access period complete all required coursework and assessments for the professional certificate check coverage separately for every course before enrolling in the full program\",\"\",\"\",\"\",\"\"]"
     },
     "databricks-festival-nov2026": {
       "active": true,

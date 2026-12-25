@@ -5,8 +5,18 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:04:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:06:54 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: Google Data Analytics Professional Certificate financial aid (Coursera / Google)</title>
+      <link>https://www.coursera.org/professional-certificates/google-data-analytics</link>
+      <description>Discounted professional credential — not free. Application-based aid on eligible courses; amount varies. Remaining cost: The amount due varies by course, region and aid decision. Budget for any uncovered courses or fees required to earn the full Professional Certificate.. Eligibility: Learners applying for financial aid on eligible courses in the Google Data Analytics Professional Certificate. Coursera confirms aid availability on the program page and on Foundations: Data, Data, Everywhere. Approval and the award amount depend on the application and region. How to claim / redeem: Use Financial aid available on Coursera and submit the requested application for each eligible course for which you need aid. Review each approval, any amount due and its access period. Complete all required coursework and assessments for the Professional Certificate. Check coverage separately for every course before enrolling in the full program. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Data &amp; databases</category>
+      <category>Coursera / Google</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:63</guid>
+      <pubDate>Fri, 25 Dec 2026 07:06:54 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Google Cloud certification renewal exam voucher (Google Cloud)</title>
       <link>https://support.google.com/cloud-certification/answer/9907853?hl=en</link>
@@ -492,16 +502,6 @@
       <category>Microsoft</category>
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:14</guid>
-      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: AWS Certified exam benefit (AWS)</title>
-      <link>https://aws.amazon.com/certification/benefits/</link>
-      <description>Discounted certification — not free. 50% off. Remaining cost: 50% of standard exam fee. Eligibility: Earn an AWS Certification first. How to claim / redeem: Find the voucher in your certification account; apply to an eligible future exam or recertification. Check your voucher expiry. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Cloud &amp; AI</category>
-      <category>AWS</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:13</guid>
       <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
     </item>
   </channel>

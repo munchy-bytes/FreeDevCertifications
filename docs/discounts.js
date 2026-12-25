@@ -223,6 +223,26 @@ window.DISCOUNT_CATALOG = {
       ]
     },
     {
+      "id": "coursera-google-data-analytics-aid",
+      "provider": "Coursera / Google",
+      "domain": "coursera.org",
+      "title": "Google Data Analytics Professional Certificate financial aid",
+      "category": "Data & databases",
+      "kind": "Financial aid",
+      "percent": null,
+      "savings": "Application-based aid on eligible courses; amount varies",
+      "cost": "The amount due varies by course, region and aid decision. Budget for any uncovered courses or fees required to earn the full Professional Certificate.",
+      "eligibility": "Learners applying for financial aid on eligible courses in the Google Data Analytics Professional Certificate. Coursera confirms aid availability on the program page and on Foundations: Data, Data, Everywhere. Approval and the award amount depend on the application and region.",
+      "redeem": "Use Financial aid available on Coursera and submit the requested application for each eligible course for which you need aid. Review each approval, any amount due and its access period. Complete all required coursework and assessments for the Professional Certificate. Check coverage separately for every course before enrolling in the full program.",
+      "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+      "sources": [
+        "https://www.coursera.org/learn/foundations-data",
+        "https://grow.google/intl/en_au/data-analytics-certified-course/",
+        "https://www.coursera.org/explore/coursera-discounts-offers-and-promos"
+      ],
+      "verified": "2026-12-25"
+    },
+    {
       "id": "databricks-festival-nov2026",
       "provider": "Databricks",
       "domain": "databricks.com",
@@ -768,6 +788,7 @@ window.DISCOUNT_CATALOG = {
     "lf-tux": "2026-12-14",
     "snowflake-india": "2026-12-14",
     "databricks-university": "2026-12-14",
+    "coursera-google-data-analytics-aid": "2026-12-25",
     "databricks-festival-nov2026": "2026-12-14",
     "cncf-kubestronaut": "2026-12-14",
     "cncf-golden-kubestronaut": "2026-12-24",
