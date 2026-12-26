@@ -2,6 +2,25 @@ window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-25",
   "offers": [
     {
+      "id": "microsoft-afrotech-2026",
+      "provider": "Microsoft",
+      "domain": "microsoft.com",
+      "title": "AfroTech 2026 – Microsoft Certification exam voucher",
+      "category": "Cloud & AI",
+      "kind": "Existing vouchers only",
+      "percent": 50,
+      "savings": "50% off one eligible exam",
+      "cost": "50% of the eligible Microsoft Certification exam fee, plus applicable taxes",
+      "eligibility": "Issued vouchers only. No new public claim. The November 2–6 conference has ended. Microsoft limited the offer to the first 75 eligible AI Skills Navigator demo attendees aged 18 or older who completed the intake form. One voucher per person per fiscal year. Government employees must check employer rules. Void in embargoed regions and where prohibited.",
+      "redeem": "Enter the single-use, nontransferable code from MindHub Pro by Pearson VUE at registration. Check the email for exam restrictions. Redeem and take the exam before April 30, 2027. No extensions or replacements. Missing the appointment or changing it within 72 hours may forfeit the voucher.",
+      "url": "https://learn.microsoft.com/en-us/credentials/support/afrotech-2026-certification-voucher-terms-and-conditions",
+      "sources": [
+        "https://afrotechconference.com/faqs"
+      ],
+      "examBy": "2027-04-29",
+      "verified": "2026-12-26"
+    },
+    {
       "id": "mattalabs-ec-council-winter-2026",
       "provider": "MattaLabs",
       "domain": "mattalabsfoods.com",
@@ -775,6 +794,7 @@ window.DISCOUNT_CATALOG = {
     }
   ],
   "addedOn": {
+    "microsoft-afrotech-2026": "2026-12-26",
     "mattalabs-ec-council-winter-2026": "2026-12-21",
     "juniper": "2026-12-14",
     "aws-certified": "2026-12-14",

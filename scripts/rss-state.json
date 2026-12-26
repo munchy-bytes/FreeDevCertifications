@@ -893,6 +893,11 @@
     }
   ],
   "discountEntries": {
+    "microsoft-afrotech-2026": {
+      "active": true,
+      "relevant": false,
+      "fingerprint": "[\"Existing vouchers only\",50,\"50 off one eligible exam\",\"50 of the eligible microsoft certification exam fee plus applicable taxes\",\"issued vouchers only no new public claim the november 2 6 conference has ended microsoft limited the offer to the first 75 eligible ai skills navigator demo attendees aged 18 or older who completed the intake form one voucher per person per fiscal year government employees must check employer rules void in embargoed regions and where prohibited\",\"enter the single use nontransferable code from mindhub pro by pearson vue at registration check the email for exam restrictions redeem and take the exam before april 30 2027 no extensions or replacements missing the appointment or changing it within 72 hours may forfeit the voucher\",\"\",\"\",\"2027-04-29\",\"\"]"
+    },
     "mattalabs-ec-council-winter-2026": {
       "active": true,
       "relevant": true,
