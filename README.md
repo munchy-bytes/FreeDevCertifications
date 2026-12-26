@@ -8,7 +8,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 21, 2026, 10:09 UTC**
+**Last updated: December 26, 2026, 12:21 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Certification discounts](https://munchy-bytes.github.io/FreeDevCertifications/discounts.html)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)** · **[Email updates via follow.it](https://follow.it/freedevcertifications-munchy-bytes?leanpub)**
 
@@ -145,6 +145,7 @@ Historical offers, discontinued programs and unverified credentials are retained
 | Microsoft | [Ignite Cloud Skills Challenge – October 2020](https://docs.microsoft.com/en-us/learn/certifications/microsoft-ignite-cloud-skills-challenge-2020-free-certification-exam) | 2020 · Expired offer | Historical free certification exam voucher campaign. |
 | Oracle | [Free OCI training and certification campaign](https://www.oracle.com/news/announcement/oracle-offers-free-training-and-certification-for-oracle-cloud-infrastructure-2021-09-08/) | 2021–2022 · Expired offer | September 2021–February 28, 2022; see active catalog for current free exams. |
 | Microsoft | [AI Agent Skills Sweepstakes](https://learn.microsoft.com/en-us/credentials/support/microsoft-ai-agent-skills-sweepstakes-faq) | 2026 · Expired offer | June 15–July 15, 2026; chance to win an exam voucher, not a guaranteed free exam. |
+| TechXtramile | [Google Career Certificate Scholarship – January 2027](https://techxtramile.org/gccsp-applications-re-opening-november-2026/) | November–December 2026 · Expired offer | Applications closed December 21, 2026 at 11:59 p.m. EST; all 500 places were filled. Selected recipients receive a fully funded Google professional certificate. The cohort begins January 2027; future reopening announcements are expected in November 2027. [Official closure notice](https://techxtramile.org/2027-2028-gccsp-applications-closed/). |
 
 ## Badges
 

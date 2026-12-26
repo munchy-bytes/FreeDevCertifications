@@ -67,15 +67,15 @@
       "fingerprint": "[\"Expired offer\",\"\",\"\",\"\",null,\"\"]",
       "relevant": false
     },
+    "TechXtramile|Google Career Certificate Scholarship – January 2027": {
+      "active": false,
+      "fingerprint": "[\"Expired offer\",\"2026-11-23\",\"2026-12-21\",\"\",null,\"all 500 scholarship places for the 2027 2028 cohort were filled|applicants had to be 18 or older\",\"2026-12-21T23:59:00-05:00\"]",
+      "relevant": false
+    },
     "AWS|Student Rewards – AWS Foundational Certification exam voucher": {
       "active": true,
       "fingerprint": "[\"Conditional voucher\",\"\",\"\",\"\",null,\"check your reward for eligible exams redemption instructions and expiry|higher education students must verify enrollment through sheerid complete their aws builder center profile with a photo and about section and earn 21 badges to unlock a 100 foundational exam voucher\"]",
       "relevant": true
-    },
-    "TechXtramile|Google Career Certificate Scholarship – January 2027": {
-      "active": true,
-      "fingerprint": "[\"Full scholarship\",\"2026-11-23\",\"2026-12-21\",\"\",null,\"applicants must be 18 or older\"]",
-      "relevant": false
     },
     "Neo4j|Neo4j Certified Professional": {
       "active": true,

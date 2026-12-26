@@ -32,20 +32,6 @@ window.CATALOG = {
       "https://builder.aws.com/content/3I1qkUtKhwU6K1VaGkfYRwtbz3o/introducing-student-rewards-on-aws-builder-center"
     ],
     [
-      "TechXtramile",
-      "Google Career Certificate Scholarship – January 2027",
-      "MIS & IT management",
-      "Full scholarship",
-      "Apply once by December 21, 2026. TechXtramile and Google are selecting 500 recipients on a rolling basis. Choose one Google certificate on Coursera: AI Professional, IT Support, Data Analytics, UX Design, Project Management, Digital Marketing & E-commerce or Cybersecurity. All required coursework, assessments and certificate issuance are free for recipients. Applicants must be 18 or older. Priority goes to people aged 18–33 from underrepresented, vulnerable or marginalized communities. No degree or experience required. No country restriction is stated. You need a computer, internet, ID and the ability to study independently in English. Allow 3–6 months for self-paced study. No fixed funding end date or completion deadline is published.",
-      "https://techxtramile.org/gccsp-applications-re-opening-november-2026/",
-      null,
-      {
-        "opens": "2026-11-23",
-        "claimBy": "2026-12-21",
-        "terms": "https://techxtramile.org/gccsp-faq/"
-      }
-    ],
-    [
       "Neo4j",
       "Neo4j Certified Professional",
       "Data & databases",
@@ -667,9 +653,24 @@ window.CATALOG = {
       "June 15–July 15, 2026; chance to win an exam voucher, not a guaranteed free exam.",
       "https://learn.microsoft.com/en-us/credentials/support/microsoft-ai-agent-skills-sweepstakes-faq",
       "2026"
+    ],
+    [
+      "TechXtramile",
+      "Google Career Certificate Scholarship – January 2027",
+      "MIS & IT management",
+      "Expired offer",
+      "Applications closed December 21, 2026 at 11:59 p.m. EST; all 500 scholarship places for the 2027/2028 cohort were filled. The January 2027 cohort offered one Google professional certificate on Coursera: AI Professional, IT Support, Data Analytics, UX Design, Project Management, Digital Marketing & E-commerce or Cybersecurity. All required coursework, assessments and certificate issuance were free for selected recipients. Applicants had to be 18 or older; priority went to people aged 18–33 from underrepresented, vulnerable or marginalized communities. No degree or experience was required; no country restriction was stated. A computer, internet, ID and independent study in English were required. Allow 3–6 months for self-paced study; no fixed funding end date or completion deadline was published. Accepted scholars should follow their onboarding email. Future reopening announcements are expected in November 2027.",
+      "https://techxtramile.org/gccsp-applications-re-opening-november-2026/",
+      "November–December 2026",
+      {
+        "opens": "2026-11-23",
+        "claimBy": "2026-12-21",
+        "terms": "https://techxtramile.org/gccsp-faq/",
+        "claimClosesAt": "2026-12-21T23:59:00-05:00"
+      }
     ]
   ],
-  "updatedAt": "2026-12-21T10:09:54Z",
+  "updatedAt": "2026-12-26T12:21:09.018Z",
   "addedOn": {
     "AWS|Student Rewards – AWS Foundational Certification exam voucher": "2026-12-21",
     "TechXtramile|Google Career Certificate Scholarship – January 2027": "2026-12-20",
