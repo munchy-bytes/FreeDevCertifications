@@ -2,6 +2,21 @@ window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-25",
   "offers": [
     {
+      "id": "microsoft-data-days-2026-half",
+      "provider": "Microsoft",
+      "domain": "microsoft.com",
+      "title": "Data Days 2026 – PL-300, DP-900, DP-420 or DP-300",
+      "category": "Data & databases",
+      "kind": "Existing vouchers only",
+      "percent": 50,
+      "savings": "50% off one eligible exam",
+      "cost": "50% of the applicable exam fee. Check local pricing and taxes when scheduling.",
+      "eligibility": "Only for recipients of a 50% Data Days voucher for PL-300, DP-900, DP-420 or DP-300. The event ended December 15, 2026. No new claim is listed here. Microsoft limited requests to one exam voucher per person.",
+      "redeem": "Find the private message in your Fabric Community inbox. Check the issued code for exam and regional restrictions. Redeem before the expiry shown in the message and take the exam by January 31, 2027. Neither deadline can be extended.",
+      "url": "https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271",
+      "verified": "2026-12-27"
+    },
+    {
       "id": "google-cybersecurity-comptia-security-plus",
       "provider": "Google / CompTIA",
       "domain": "google.com",
@@ -833,6 +848,7 @@ window.DISCOUNT_CATALOG = {
     }
   ],
   "addedOn": {
+    "microsoft-data-days-2026-half": "2026-12-27",
     "google-cybersecurity-comptia-security-plus": "2026-12-27",
     "coursera-google-cybersecurity-aid": "2026-12-27",
     "microsoft-afrotech-2026": "2026-12-26",
