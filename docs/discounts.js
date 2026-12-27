@@ -2,6 +2,45 @@ window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-25",
   "offers": [
     {
+      "id": "google-cybersecurity-comptia-security-plus",
+      "provider": "Google / CompTIA",
+      "domain": "google.com",
+      "title": "CompTIA Security+ exam discount for Google Cybersecurity graduates",
+      "category": "Cybersecurity",
+      "kind": "Earned benefit",
+      "percent": null,
+      "savings": "Graduate exam discount",
+      "cost": "Pay the reduced Security+ exam fee. Google does not specify a rate. Completing the Google certificate may also cost money.",
+      "eligibility": "Graduates of the Google Cybersecurity Certificate. Completing the program qualifies you for discounted exam pricing. You must pass the separate CompTIA Security+ exam to earn that certification.",
+      "redeem": "After graduation, check the graduate resources or ask program support for the discount instructions. Confirm regional availability, final price and any expiry before booking the exam.",
+      "url": "https://grow.google/intl/en_au/cybersecurity-certified-course/",
+      "sources": [
+        "https://www.coursera.org/professional-certificates/google-cybersecurity",
+        "https://grow.google/certificates/cybersecurity/"
+      ],
+      "verified": "2026-12-27"
+    },
+    {
+      "id": "coursera-google-cybersecurity-aid",
+      "provider": "Coursera / Google",
+      "domain": "coursera.org",
+      "title": "Google Cybersecurity Professional Certificate financial aid",
+      "category": "Cybersecurity",
+      "kind": "Financial aid",
+      "percent": null,
+      "savings": "Variable aid on eligible courses",
+      "cost": "Pay any course balance after approval and the full price of uncovered courses. The amount varies by application and region. The separate CompTIA Security+ exam is outside this aid.",
+      "eligibility": "Learners who need help paying for eligible Google Cybersecurity Professional Certificate courses. Foundations of Cybersecurity offers an aid application. Approval for one course does not guarantee coverage for the entire certificate or a subscription.",
+      "redeem": "Select Financial aid available on the Coursera course page. Apply separately for each eligible course and check the award, access period and remaining fees before enrolling. Complete all required courses and assessments to earn the Google certificate.",
+      "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+      "sources": [
+        "https://www.coursera.org/learn/foundations-of-cybersecurity",
+        "https://grow.google/intl/en_au/cybersecurity-certified-course/",
+        "https://www.coursera.org/explore/coursera-discounts-offers-and-promos"
+      ],
+      "verified": "2026-12-27"
+    },
+    {
       "id": "microsoft-afrotech-2026",
       "provider": "Microsoft",
       "domain": "microsoft.com",
@@ -794,6 +833,8 @@ window.DISCOUNT_CATALOG = {
     }
   ],
   "addedOn": {
+    "google-cybersecurity-comptia-security-plus": "2026-12-27",
+    "coursera-google-cybersecurity-aid": "2026-12-27",
     "microsoft-afrotech-2026": "2026-12-26",
     "mattalabs-ec-council-winter-2026": "2026-12-21",
     "juniper": "2026-12-14",

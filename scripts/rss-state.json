@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 63,
+  "serial": 65,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,26 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:65",
+      "title": "[Discount] Discount available: Google Cybersecurity Professional Certificate financial aid (Coursera / Google)",
+      "link": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+      "description": "Discounted professional credential — not free. Variable aid on eligible courses. Remaining cost: Pay any course balance after approval and the full price of uncovered courses. The amount varies by application and region. The separate CompTIA Security+ exam is outside this aid.. Eligibility: Learners who need help paying for eligible Google Cybersecurity Professional Certificate courses. Foundations of Cybersecurity offers an aid application. Approval for one course does not guarantee coverage for the entire certificate or a subscription. How to claim / redeem: Select Financial aid available on the Coursera course page. Apply separately for each eligible course and check the award, access period and remaining fees before enrolling. Complete all required courses and assessments to earn the Google certificate. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cybersecurity",
+      "provider": "Coursera / Google",
+      "date": "2026-12-27T07:03:23.667Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:64",
+      "title": "[Discount] Discount available: CompTIA Security+ exam discount for Google Cybersecurity graduates (Google / CompTIA)",
+      "link": "https://grow.google/intl/en_au/cybersecurity-certified-course/",
+      "description": "Discounted professional credential — not free. Graduate exam discount. Remaining cost: Pay the reduced Security+ exam fee. Google does not specify a rate. Completing the Google certificate may also cost money.. Eligibility: Graduates of the Google Cybersecurity Certificate. Completing the program qualifies you for discounted exam pricing. You must pass the separate CompTIA Security+ exam to earn that certification. How to claim / redeem: After graduation, check the graduate resources or ask program support for the discount instructions. Confirm regional availability, final price and any expiry before booking the exam. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cybersecurity",
+      "provider": "Google / CompTIA",
+      "date": "2026-12-27T07:03:23.667Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:63",
       "title": "[Discount] Discount available: Google Data Analytics Professional Certificate financial aid (Coursera / Google)",
@@ -870,29 +890,19 @@
       "provider": "Cisco",
       "date": "2026-12-14T15:44:39.919Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:15",
-      "title": "[Discount] Discount available: Career Launchpad certification pathways (Google Cloud)",
-      "link": "https://cloud.google.com/edu/faculty/career-launchpad",
-      "description": "Discounted certification — not free. 50% off. Remaining cost: 50% of standard exam fee. Eligibility: Learners at participating education or eligible workforce organizations must complete the designated pathway. How to claim / redeem: Associate Cloud Engineer, Cloud Digital Leader, Generative AI Leader or Associate Data Practitioner (also requires introductory data engineering course). Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Cloud & AI",
-      "provider": "Google Cloud",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:14",
-      "title": "[Discount] Discount available: Microsoft Certification academic pricing (Microsoft)",
-      "link": "https://learn.microsoft.com/en-us/credentials/certifications/student-discounts",
-      "description": "Discounted certification — not free. Academic price. Remaining cost: Varies by exam and country. Eligibility: Verified students in eligible countries; India and China excluded from the general academic pricing policy. How to claim / redeem: Verify academic status before paying; check final pricing during registration. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Cloud & AI",
-      "provider": "Microsoft",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
+    "google-cybersecurity-comptia-security-plus": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Earned benefit\",null,\"graduate exam discount\",\"pay the reduced security exam fee google does not specify a rate completing the google certificate may also cost money\",\"graduates of the google cybersecurity certificate completing the program qualifies you for discounted exam pricing you must pass the separate comptia security exam to earn that certification\",\"after graduation check the graduate resources or ask program support for the discount instructions confirm regional availability final price and any expiry before booking the exam\",\"\",\"\",\"\",\"\"]"
+    },
+    "coursera-google-cybersecurity-aid": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Financial aid\",null,\"variable aid on eligible courses\",\"pay any course balance after approval and the full price of uncovered courses the amount varies by application and region the separate comptia security exam is outside this aid\",\"learners who need help paying for eligible google cybersecurity professional certificate courses foundations of cybersecurity offers an aid application approval for one course does not guarantee coverage for the entire certificate or a subscription\",\"select financial aid available on the coursera course page apply separately for each eligible course and check the award access period and remaining fees before enrolling complete all required courses and assessments to earn the google certificate\",\"\",\"\",\"\",\"\"]"
+    },
     "microsoft-afrotech-2026": {
       "active": true,
       "relevant": false,

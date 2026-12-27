@@ -5,8 +5,28 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:06:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:03:23 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: Google Cybersecurity Professional Certificate financial aid (Coursera / Google)</title>
+      <link>https://www.coursera.org/professional-certificates/google-cybersecurity</link>
+      <description>Discounted professional credential — not free. Variable aid on eligible courses. Remaining cost: Pay any course balance after approval and the full price of uncovered courses. The amount varies by application and region. The separate CompTIA Security+ exam is outside this aid.. Eligibility: Learners who need help paying for eligible Google Cybersecurity Professional Certificate courses. Foundations of Cybersecurity offers an aid application. Approval for one course does not guarantee coverage for the entire certificate or a subscription. How to claim / redeem: Select Financial aid available on the Coursera course page. Apply separately for each eligible course and check the award, access period and remaining fees before enrolling. Complete all required courses and assessments to earn the Google certificate. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cybersecurity</category>
+      <category>Coursera / Google</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:65</guid>
+      <pubDate>Sun, 27 Dec 2026 07:03:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: CompTIA Security+ exam discount for Google Cybersecurity graduates (Google / CompTIA)</title>
+      <link>https://grow.google/intl/en_au/cybersecurity-certified-course/</link>
+      <description>Discounted professional credential — not free. Graduate exam discount. Remaining cost: Pay the reduced Security+ exam fee. Google does not specify a rate. Completing the Google certificate may also cost money.. Eligibility: Graduates of the Google Cybersecurity Certificate. Completing the program qualifies you for discounted exam pricing. You must pass the separate CompTIA Security+ exam to earn that certification. How to claim / redeem: After graduation, check the graduate resources or ask program support for the discount instructions. Confirm regional availability, final price and any expiry before booking the exam. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cybersecurity</category>
+      <category>Google / CompTIA</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:64</guid>
+      <pubDate>Sun, 27 Dec 2026 07:03:23 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Google Data Analytics Professional Certificate financial aid (Coursera / Google)</title>
       <link>https://www.coursera.org/professional-certificates/google-data-analytics</link>
@@ -482,26 +502,6 @@
       <category>Cisco</category>
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:16</guid>
-      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: Career Launchpad certification pathways (Google Cloud)</title>
-      <link>https://cloud.google.com/edu/faculty/career-launchpad</link>
-      <description>Discounted certification — not free. 50% off. Remaining cost: 50% of standard exam fee. Eligibility: Learners at participating education or eligible workforce organizations must complete the designated pathway. How to claim / redeem: Associate Cloud Engineer, Cloud Digital Leader, Generative AI Leader or Associate Data Practitioner (also requires introductory data engineering course). Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Cloud &amp; AI</category>
-      <category>Google Cloud</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:15</guid>
-      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: Microsoft Certification academic pricing (Microsoft)</title>
-      <link>https://learn.microsoft.com/en-us/credentials/certifications/student-discounts</link>
-      <description>Discounted certification — not free. Academic price. Remaining cost: Varies by exam and country. Eligibility: Verified students in eligible countries; India and China excluded from the general academic pricing policy. How to claim / redeem: Verify academic status before paying; check final pricing during registration. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Cloud &amp; AI</category>
-      <category>Microsoft</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:14</guid>
       <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
     </item>
   </channel>
