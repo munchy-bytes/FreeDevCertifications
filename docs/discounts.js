@@ -1,5 +1,5 @@
 window.DISCOUNT_CATALOG = {
-  "reviewed": "2026-12-25",
+  "reviewed": "2026-12-27",
   "offers": [
     {
       "id": "asq-six-sigma-member-exams",
