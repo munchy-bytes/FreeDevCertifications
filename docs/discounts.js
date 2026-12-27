@@ -2,6 +2,27 @@ window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-25",
   "offers": [
     {
+      "id": "asq-six-sigma-member-exams",
+      "provider": "ASQ",
+      "domain": "asq.org",
+      "title": "Six Sigma Yellow, Green and Black Belt initial exams",
+      "category": "MIS & IT management",
+      "kind": "Membership benefit",
+      "percent": null,
+      "savings": "US$100 off an initial Six Sigma exam",
+      "cost": "Member exam fees are US$334 for Yellow Belt, US$383 for Green Belt and US$485 for Black Belt. Individual membership is separate at US$185 a year, more than the savings on one exam.",
+      "eligibility": "ASQ members taking an initial exam. Yellow Belt has no education or experience prerequisite. Green Belt requires three years of relevant full-time paid work. Black Belt requires three years of relevant full-time paid work plus one completed project with a signed affidavit, or two completed projects with signed affidavits.",
+      "redeem": "Choose your belt, select Apply Now and sign in with your ASQ membership. Check the local price and testing window before paying. ASQ retains US$130 if it rejects an application for unmet exam requirements. Pass the exam to claim your digital credential. Retakes have separate pricing.",
+      "url": "https://www.asq.org/cert/catalog/six-sigma",
+      "sources": [
+        "https://www.asq.org/cert/six-sigma-yellow-belt",
+        "https://www.asq.org/cert/six-sigma-green-belt",
+        "https://www.asq.org/cert/six-sigma-black-belt",
+        "https://asq.org/membership/individuals"
+      ],
+      "verified": "2026-12-27"
+    },
+    {
       "id": "microsoft-data-days-2026-half",
       "provider": "Microsoft",
       "domain": "microsoft.com",
@@ -848,6 +869,7 @@ window.DISCOUNT_CATALOG = {
     }
   ],
   "addedOn": {
+    "asq-six-sigma-member-exams": "2026-12-27",
     "microsoft-data-days-2026-half": "2026-12-27",
     "google-cybersecurity-comptia-security-plus": "2026-12-27",
     "coursera-google-cybersecurity-aid": "2026-12-27",

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 65,
+  "serial": 66,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:66",
+      "title": "[Discount] Discount available: Six Sigma Yellow, Green and Black Belt initial exams (ASQ)",
+      "link": "https://www.asq.org/cert/catalog/six-sigma",
+      "description": "Discounted professional credential — not free. US$100 off an initial Six Sigma exam. Remaining cost: Member exam fees are US$334 for Yellow Belt, US$383 for Green Belt and US$485 for Black Belt. Individual membership is separate at US$185 a year, more than the savings on one exam.. Eligibility: ASQ members taking an initial exam. Yellow Belt has no education or experience prerequisite. Green Belt requires three years of relevant full-time paid work. Black Belt requires three years of relevant full-time paid work plus one completed project with a signed affidavit, or two completed projects with signed affidavits. How to claim / redeem: Choose your belt, select Apply Now and sign in with your ASQ membership. Check the local price and testing window before paying. ASQ retains US$130 if it rejects an application for unmet exam requirements. Pass the exam to claim your digital credential. Retakes have separate pricing. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "MIS & IT management",
+      "provider": "ASQ",
+      "date": "2026-12-27T07:08:17.194Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:65",
       "title": "[Discount] Discount available: Google Cybersecurity Professional Certificate financial aid (Coursera / Google)",
@@ -880,19 +890,14 @@
       "provider": "Linux Foundation",
       "date": "2026-12-14T15:44:39.919Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:16",
-      "title": "[Discount] Discount available: Networking Academy certification discounts (Cisco)",
-      "link": "https://www.netacad.com/resources/program-info/certification-discount-information",
-      "description": "Discounted certification — not free. Eligible exam discount. Remaining cost: Varies by eligible exam and location. Eligibility: Qualifying Networking Academy learners who meet course and assessment requirements; not automatically available to all self-paced learners. How to claim / redeem: Check certification discount eligibility in your NetAcad profile and ask your academy about the qualifying course, amount and expiry. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Networking",
-      "provider": "Cisco",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
+    "asq-six-sigma-member-exams": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Membership benefit\",null,\"us 100 off an initial six sigma exam\",\"member exam fees are us 334 for yellow belt us 383 for green belt and us 485 for black belt individual membership is separate at us 185 a year more than the savings on one exam\",\"asq members taking an initial exam yellow belt has no education or experience prerequisite green belt requires three years of relevant full time paid work black belt requires three years of relevant full time paid work plus one completed project with a signed affidavit or two completed projects with signed affidavits\",\"choose your belt select apply now and sign in with your asq membership check the local price and testing window before paying asq retains us 130 if it rejects an application for unmet exam requirements pass the exam to claim your digital credential retakes have separate pricing\",\"\",\"\",\"\",\"\"]"
+    },
     "microsoft-data-days-2026-half": {
       "active": true,
       "relevant": false,

@@ -5,8 +5,18 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:03:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:08:17 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: Six Sigma Yellow, Green and Black Belt initial exams (ASQ)</title>
+      <link>https://www.asq.org/cert/catalog/six-sigma</link>
+      <description>Discounted professional credential — not free. US$100 off an initial Six Sigma exam. Remaining cost: Member exam fees are US$334 for Yellow Belt, US$383 for Green Belt and US$485 for Black Belt. Individual membership is separate at US$185 a year, more than the savings on one exam.. Eligibility: ASQ members taking an initial exam. Yellow Belt has no education or experience prerequisite. Green Belt requires three years of relevant full-time paid work. Black Belt requires three years of relevant full-time paid work plus one completed project with a signed affidavit, or two completed projects with signed affidavits. How to claim / redeem: Choose your belt, select Apply Now and sign in with your ASQ membership. Check the local price and testing window before paying. ASQ retains US$130 if it rejects an application for unmet exam requirements. Pass the exam to claim your digital credential. Retakes have separate pricing. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>MIS &amp; IT management</category>
+      <category>ASQ</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:66</guid>
+      <pubDate>Sun, 27 Dec 2026 07:08:17 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Google Cybersecurity Professional Certificate financial aid (Coursera / Google)</title>
       <link>https://www.coursera.org/professional-certificates/google-cybersecurity</link>
@@ -492,16 +502,6 @@
       <category>Linux Foundation</category>
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:17</guid>
-      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: Networking Academy certification discounts (Cisco)</title>
-      <link>https://www.netacad.com/resources/program-info/certification-discount-information</link>
-      <description>Discounted certification — not free. Eligible exam discount. Remaining cost: Varies by eligible exam and location. Eligibility: Qualifying Networking Academy learners who meet course and assessment requirements; not automatically available to all self-paced learners. How to claim / redeem: Check certification discount eligibility in your NetAcad profile and ask your academy about the qualifying course, amount and expiry. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Networking</category>
-      <category>Cisco</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:16</guid>
       <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
     </item>
   </channel>
