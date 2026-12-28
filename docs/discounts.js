@@ -2,6 +2,26 @@ window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-27",
   "offers": [
     {
+      "id": "coursera-google-project-management-aid",
+      "provider": "Coursera / Google",
+      "domain": "coursera.org",
+      "title": "Google Project Management Professional Certificate financial aid",
+      "category": "Project management & agile",
+      "kind": "Financial aid",
+      "percent": null,
+      "savings": "Variable aid on eligible courses",
+      "cost": "Pay the balance after each award and the full cost of any uncovered courses. Aid varies by application and region. Budget separately for any PMI exam",
+      "eligibility": "Learners who need help paying for eligible courses in the Google Project Management Professional Certificate, including Foundations of Project Management. Approval for one course does not cover the entire program or a subscription.",
+      "redeem": "Select Financial aid available on the Coursera course page. Apply separately for each eligible course. Check the award, fees and access period before enrolling. Complete the required coursework and assessments to earn the Google certificate.",
+      "url": "https://www.coursera.org/professional-certificates/google-project-management",
+      "sources": [
+        "https://www.coursera.org/learn/project-management-foundations",
+        "https://grow.google/intl/en_au/project-management-certified-course/",
+        "https://www.coursera.org/explore/coursera-discounts-offers-and-promos"
+      ],
+      "verified": "2026-12-28"
+    },
+    {
       "id": "asq-six-sigma-member-exams",
       "provider": "ASQ",
       "domain": "asq.org",
@@ -869,6 +889,7 @@ window.DISCOUNT_CATALOG = {
     }
   ],
   "addedOn": {
+    "coursera-google-project-management-aid": "2026-12-28",
     "asq-six-sigma-member-exams": "2026-12-27",
     "microsoft-data-days-2026-half": "2026-12-27",
     "google-cybersecurity-comptia-security-plus": "2026-12-27",

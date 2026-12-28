@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 66,
+  "serial": 67,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:67",
+      "title": "[Discount] Discount available: Google Project Management Professional Certificate financial aid (Coursera / Google)",
+      "link": "https://www.coursera.org/professional-certificates/google-project-management",
+      "description": "Discounted professional credential — not free. Variable aid on eligible courses. Remaining cost: Pay the balance after each award and the full cost of any uncovered courses. Aid varies by application and region. Budget separately for any PMI exam. Eligibility: Learners who need help paying for eligible courses in the Google Project Management Professional Certificate, including Foundations of Project Management. Approval for one course does not cover the entire program or a subscription. How to claim / redeem: Select Financial aid available on the Coursera course page. Apply separately for each eligible course. Check the award, fees and access period before enrolling. Complete the required coursework and assessments to earn the Google certificate. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Project management & agile",
+      "provider": "Coursera / Google",
+      "date": "2026-12-28T07:00:30.519Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:66",
       "title": "[Discount] Discount available: Six Sigma Yellow, Green and Black Belt initial exams (ASQ)",
@@ -880,19 +890,14 @@
       "provider": "Linux Foundation",
       "date": "2026-12-14T15:44:39.919Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:17",
-      "title": "[Discount] Discount available: 2026 Silver member education benefit (Linux Foundation)",
-      "link": "https://training.linuxfoundation.org/about/member-benefits/",
-      "description": "Discounted certification — not free. 50% off. Remaining cost: 50% of eligible exam price; organization membership costs separate. Eligibility: Employees of a qualifying 2026 Linux Foundation Silver member organization; ten coupons allocated per member organization. How to claim / redeem: Contact the organization’s designated membership representative for a coupon; apply to an eligible certification. Review renewed member terms in 2027. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Cloud & systems",
-      "provider": "Linux Foundation",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
+    "coursera-google-project-management-aid": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Financial aid\",null,\"variable aid on eligible courses\",\"pay the balance after each award and the full cost of any uncovered courses aid varies by application and region budget separately for any pmi exam\",\"learners who need help paying for eligible courses in the google project management professional certificate including foundations of project management approval for one course does not cover the entire program or a subscription\",\"select financial aid available on the coursera course page apply separately for each eligible course check the award fees and access period before enrolling complete the required coursework and assessments to earn the google certificate\",\"\",\"\",\"\",\"\"]"
+    },
     "asq-six-sigma-member-exams": {
       "active": true,
       "relevant": true,
