@@ -920,8 +920,8 @@
     },
     "mattalabs-ec-council-winter-2026": {
       "active": true,
-      "relevant": true,
-      "fingerprint": "[\"Partial scholarship\",null,\"up to 10 base award\",\"at least 90 of the voucher price with the base award alone plus applicable taxes and fees retakes renewals and membership are excluded\",\"currently enrolled university of british columbia or simon fraser university students with proof of enrollment competitive selection one application and award per person mattalabs lists an extra 5 for an eligible live class and 5 for buying at least two eligible vouchers confirm the final rate and eligible exam in writing\",\"verify the partnership with ec council before sharing documents apply by email using the sponsor s checklist before 12 00 am pacific on december 27 2026 the start of the day if selected in writing pay only ec council directly at the adjusted price by december 29 2026 unless extended in writing check the issued voucher for the exam deadline\",\"2026-12-20\",\"2026-12-27\",\"\",\"2026-12-27T00:00:00-08:00\"]"
+      "relevant": false,
+      "fingerprint": "[\"Partial scholarship\",null,\"up to 10 base award\",\"at least 90 of the voucher price with the base award alone plus applicable taxes and fees retakes renewals and membership are excluded\",\"currently enrolled university of british columbia or simon fraser university students with proof of enrollment competitive selection one application and award per person mattalabs lists an extra 5 for an eligible live class and 5 for buying at least two eligible vouchers confirm the final rate and eligible exam in writing\",\"applications closed at 12 00 am pacific on december 27 2026 no new claims if selected in writing verify the partnership and adjusted price with ec council and buy the approved voucher directly from ec council by december 29 2026 unless mattalabs extends the deadline in writing check your issued voucher for the exam deadline\",\"2026-12-20\",\"2026-12-27\",\"\",\"2026-12-27T00:00:00-08:00\"]"
     },
     "juniper": {
       "active": true,
