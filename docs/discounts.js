@@ -55,7 +55,8 @@ window.DISCOUNT_CATALOG = {
       "eligibility": "Only for recipients of a 50% Data Days voucher for PL-300, DP-900, DP-420 or DP-300. The event ended December 15, 2026. No new claim is listed here. Microsoft limited requests to one exam voucher per person.",
       "redeem": "Find the private message in your Fabric Community inbox. Check the issued code for exam and regional restrictions. Redeem before the expiry shown in the message and take the exam by January 31, 2027. Neither deadline can be extended.",
       "url": "https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271",
-      "verified": "2026-12-27"
+      "verified": "2026-12-28",
+      "examBy": "2027-01-31"
     },
     {
       "id": "google-cybersecurity-comptia-security-plus",
