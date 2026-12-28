@@ -1,5 +1,5 @@
 window.DISCOUNT_CATALOG = {
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-28",
   "offers": [
     {
       "id": "coursera-google-project-management-aid",
