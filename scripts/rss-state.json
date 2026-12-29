@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 68,
+  "serial": 70,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,26 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:70",
+      "title": "[Discount] Discount available: Google IT Automation with Python Professional Certificate financial aid (Coursera / Google)",
+      "link": "https://www.coursera.org/professional-certificates/google-it-automation",
+      "description": "Discounted professional credential — not free. Variable aid on eligible courses. Remaining cost: Your balance depends on your application and region. Pay any remaining course fees and the full price of uncovered courses. Eligibility: Learners who need help paying for the Google IT Automation with Python Professional Certificate. Crash Course on Python offers an aid application. Approval for one course does not guarantee funding for the full program or a subscription. How to claim / redeem: Select Financial aid available on the Coursera course page. Apply separately for each eligible course and check the amount due and access period before enrolling. Complete all required courses and assessments for the Google certificate. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "Coursera / Google",
+      "date": "2026-12-29T07:03:27.330Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:69",
+      "title": "[Discount] Discount available: Google IT Support Professional Certificate financial aid (Coursera / Google)",
+      "link": "https://www.coursera.org/professional-certificates/google-it-support",
+      "description": "Discounted professional credential — not free. Variable aid on eligible courses. Remaining cost: Your balance depends on your application and region. Pay any remaining course fees and the full price of uncovered courses. Eligibility: Learners who need help paying for the Google IT Support Professional Certificate. Technical Support Fundamentals offers an aid application. Approval for one course does not guarantee funding for the full program or a subscription. How to claim / redeem: Select Financial aid available on the Coursera course page. Apply separately for each eligible course and check the amount due and access period before enrolling. Complete all required courses and assessments for the Google certificate. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "Coursera / Google",
+      "date": "2026-12-29T07:03:27.330Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:68",
       "title": "[Discount] Discount updated: Individual Exam referral discount (Red Hat)",
@@ -870,29 +890,19 @@
       "provider": "CNCF",
       "date": "2026-12-14T15:44:39.919Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:20",
-      "title": "[Discount] Discount available: University Alliance student certification discount (Databricks)",
-      "link": "https://www.databricks.com/university",
-      "description": "Discounted certification — not free. 25% off. Remaining cost: 75% of standard exam fee. Eligibility: University Alliance students who successfully complete a Databricks course. How to claim / redeem: Join the University Alliance Student program through the official page and follow its instructions for eligible certification discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Data & databases",
-      "provider": "Databricks",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:19",
-      "title": "[Discount] Discount available: SnowPro regional exam discount (Snowflake)",
-      "link": "https://learn.snowflake.com/en/certifications/",
-      "description": "Discounted certification — not free. 20% off. Remaining cost: 80% of standard fee, plus applicable taxes. Eligibility: Exam delivered in India; no worldwide offer is implied. How to claim / redeem: Schedule through the Snowflake Certification Portal and verify regional pricing at checkout. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Data & databases",
-      "provider": "Snowflake",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
+    "coursera-google-it-support-aid": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Financial aid\",null,\"variable aid on eligible courses\",\"your balance depends on your application and region pay any remaining course fees and the full price of uncovered courses\",\"learners who need help paying for the google it support professional certificate technical support fundamentals offers an aid application approval for one course does not guarantee funding for the full program or a subscription\",\"select financial aid available on the coursera course page apply separately for each eligible course and check the amount due and access period before enrolling complete all required courses and assessments for the google certificate\",\"\",\"\",\"\",\"\"]"
+    },
+    "coursera-google-it-automation-python-aid": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Financial aid\",null,\"variable aid on eligible courses\",\"your balance depends on your application and region pay any remaining course fees and the full price of uncovered courses\",\"learners who need help paying for the google it automation with python professional certificate crash course on python offers an aid application approval for one course does not guarantee funding for the full program or a subscription\",\"select financial aid available on the coursera course page apply separately for each eligible course and check the amount due and access period before enrolling complete all required courses and assessments for the google certificate\",\"\",\"\",\"\",\"\"]"
+    },
     "coursera-google-project-management-aid": {
       "active": true,
       "relevant": true,

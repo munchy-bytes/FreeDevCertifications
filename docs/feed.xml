@@ -5,8 +5,28 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:01:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:03:27 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: Google IT Automation with Python Professional Certificate financial aid (Coursera / Google)</title>
+      <link>https://www.coursera.org/professional-certificates/google-it-automation</link>
+      <description>Discounted professional credential — not free. Variable aid on eligible courses. Remaining cost: Your balance depends on your application and region. Pay any remaining course fees and the full price of uncovered courses. Eligibility: Learners who need help paying for the Google IT Automation with Python Professional Certificate. Crash Course on Python offers an aid application. Approval for one course does not guarantee funding for the full program or a subscription. How to claim / redeem: Select Financial aid available on the Coursera course page. Apply separately for each eligible course and check the amount due and access period before enrolling. Complete all required courses and assessments for the Google certificate. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>Coursera / Google</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:70</guid>
+      <pubDate>Tue, 29 Dec 2026 07:03:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Discount] Discount available: Google IT Support Professional Certificate financial aid (Coursera / Google)</title>
+      <link>https://www.coursera.org/professional-certificates/google-it-support</link>
+      <description>Discounted professional credential — not free. Variable aid on eligible courses. Remaining cost: Your balance depends on your application and region. Pay any remaining course fees and the full price of uncovered courses. Eligibility: Learners who need help paying for the Google IT Support Professional Certificate. Technical Support Fundamentals offers an aid application. Approval for one course does not guarantee funding for the full program or a subscription. How to claim / redeem: Select Financial aid available on the Coursera course page. Apply separately for each eligible course and check the amount due and access period before enrolling. Complete all required courses and assessments for the Google certificate. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>Coursera / Google</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:69</guid>
+      <pubDate>Tue, 29 Dec 2026 07:03:27 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount updated: Individual Exam referral discount (Red Hat)</title>
       <link>https://www.redhat.com/en/services/training/specials</link>
@@ -482,26 +502,6 @@
       <category>CNCF</category>
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:21</guid>
-      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: University Alliance student certification discount (Databricks)</title>
-      <link>https://www.databricks.com/university</link>
-      <description>Discounted certification — not free. 25% off. Remaining cost: 75% of standard exam fee. Eligibility: University Alliance students who successfully complete a Databricks course. How to claim / redeem: Join the University Alliance Student program through the official page and follow its instructions for eligible certification discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Data &amp; databases</category>
-      <category>Databricks</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:20</guid>
-      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: SnowPro regional exam discount (Snowflake)</title>
-      <link>https://learn.snowflake.com/en/certifications/</link>
-      <description>Discounted certification — not free. 20% off. Remaining cost: 80% of standard fee, plus applicable taxes. Eligibility: Exam delivered in India; no worldwide offer is implied. How to claim / redeem: Schedule through the Snowflake Certification Portal and verify regional pricing at checkout. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Data &amp; databases</category>
-      <category>Snowflake</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:19</guid>
       <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
     </item>
   </channel>

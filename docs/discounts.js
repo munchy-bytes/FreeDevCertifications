@@ -2,6 +2,46 @@ window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-28",
   "offers": [
     {
+      "id": "coursera-google-it-support-aid",
+      "provider": "Coursera / Google",
+      "domain": "coursera.org",
+      "title": "Google IT Support Professional Certificate financial aid",
+      "category": "Cloud & systems",
+      "kind": "Financial aid",
+      "percent": null,
+      "savings": "Variable aid on eligible courses",
+      "cost": "Your balance depends on your application and region. Pay any remaining course fees and the full price of uncovered courses",
+      "eligibility": "Learners who need help paying for the Google IT Support Professional Certificate. Technical Support Fundamentals offers an aid application. Approval for one course does not guarantee funding for the full program or a subscription.",
+      "redeem": "Select Financial aid available on the Coursera course page. Apply separately for each eligible course and check the amount due and access period before enrolling. Complete all required courses and assessments for the Google certificate.",
+      "url": "https://www.coursera.org/professional-certificates/google-it-support",
+      "sources": [
+        "https://www.coursera.org/learn/technical-support-fundamentals",
+        "https://grow.google/intl/en_au/it-support-certified-course/",
+        "https://www.coursera.org/explore/coursera-discounts-offers-and-promos"
+      ],
+      "verified": "2026-12-29"
+    },
+    {
+      "id": "coursera-google-it-automation-python-aid",
+      "provider": "Coursera / Google",
+      "domain": "coursera.org",
+      "title": "Google IT Automation with Python Professional Certificate financial aid",
+      "category": "Cloud & systems",
+      "kind": "Financial aid",
+      "percent": null,
+      "savings": "Variable aid on eligible courses",
+      "cost": "Your balance depends on your application and region. Pay any remaining course fees and the full price of uncovered courses",
+      "eligibility": "Learners who need help paying for the Google IT Automation with Python Professional Certificate. Crash Course on Python offers an aid application. Approval for one course does not guarantee funding for the full program or a subscription.",
+      "redeem": "Select Financial aid available on the Coursera course page. Apply separately for each eligible course and check the amount due and access period before enrolling. Complete all required courses and assessments for the Google certificate.",
+      "url": "https://www.coursera.org/professional-certificates/google-it-automation",
+      "sources": [
+        "https://www.coursera.org/learn/python-crash-course",
+        "https://grow.google/intl/en_au/it-support-certified-course/",
+        "https://www.coursera.org/explore/coursera-discounts-offers-and-promos"
+      ],
+      "verified": "2026-12-29"
+    },
+    {
       "id": "coursera-google-project-management-aid",
       "provider": "Coursera / Google",
       "domain": "coursera.org",
@@ -893,6 +933,8 @@ window.DISCOUNT_CATALOG = {
     }
   ],
   "addedOn": {
+    "coursera-google-it-support-aid": "2026-12-29",
+    "coursera-google-it-automation-python-aid": "2026-12-29",
     "coursera-google-project-management-aid": "2026-12-28",
     "asq-six-sigma-member-exams": "2026-12-27",
     "microsoft-data-days-2026-half": "2026-12-27",
