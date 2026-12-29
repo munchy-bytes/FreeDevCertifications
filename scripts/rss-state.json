@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 67,
+  "serial": 68,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:68",
+      "title": "[Discount] Discount updated: Individual Exam referral discount (Red Hat)",
+      "link": "https://www.redhat.com/en/services/training/specials",
+      "description": "Discounted professional credential — not free. 15% off. Remaining cost: US$425 based on the US$500 standard exam list price; regional prices vary. A qualifying prior purchase is required to earn the code. Eligibility: To earn a code, buy and pay for an eligible Individual Exam, open enrollment course or individual Learning Subscription directly from Red Hat. The terms require starting the product, and Red Hat advises completing it to receive the code. Enterprise subscriptions are excluded. Another eligible customer can also share a code with you. Available where permitted. How to claim / redeem: Apply the code to a future eligible Individual Exam purchase within 90 days of issue. Up to three uses in total, including shared uses. Cannot be combined with other discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Cloud & systems",
+      "provider": "Red Hat",
+      "date": "2026-12-29T07:01:37.304Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:67",
       "title": "[Discount] Discount available: Google Project Management Professional Certificate financial aid (Coursera / Google)",
@@ -880,16 +890,6 @@
       "provider": "Snowflake",
       "date": "2026-12-14T15:44:39.919Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:18",
-      "title": "[Discount] Discount available: Tux Rewards certification coupon (Linux Foundation)",
-      "link": "https://training.linuxfoundation.org/tux-rewards/",
-      "description": "Discounted certification — not free. 50% off. Remaining cost: 50% of eligible exam fee; prior $500 qualifying spend required. Eligibility: Accumulate 500 points through qualifying purchases ($1 per point, maximum 500 points per day); excludes FinOps Certified Practitioner and THRIVE subscriptions/bundles. How to claim / redeem: Generate the coupon in LF Profile > Purchases > Coupons; use within one year of last eligible purchase. Annual purchase required to retain membership. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Cloud & systems",
-      "provider": "Linux Foundation",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
@@ -1041,7 +1041,7 @@
     "red-hat-individual-exam": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Promotion code\",15,\"15 off\",\"us 425 based on the us 500 standard exam list price regional prices vary a qualifying prior purchase is required to earn the code\",\"buy and complete an eligible red hat individual exam open enrollment course or individual learning subscription or receive a shared code from a qualifying customer enterprise subscriptions do not qualify available globally where permitted\",\"apply the code to a future eligible individual exam purchase within 90 days of issue up to three uses in total including shared uses cannot be combined with other discounts\",\"\",\"\",\"\",\"\"]"
+      "fingerprint": "[\"Promotion code\",15,\"15 off\",\"us 425 based on the us 500 standard exam list price regional prices vary a qualifying prior purchase is required to earn the code\",\"to earn a code buy and pay for an eligible individual exam open enrollment course or individual learning subscription directly from red hat the terms require starting the product and red hat advises completing it to receive the code enterprise subscriptions are excluded another eligible customer can also share a code with you available where permitted\",\"apply the code to a future eligible individual exam purchase within 90 days of issue up to three uses in total including shared uses cannot be combined with other discounts\",\"\",\"\",\"\",\"\"]"
     },
     "red-hat-ai267ls-ex267-2026": {
       "active": true,

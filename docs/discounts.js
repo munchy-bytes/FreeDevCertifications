@@ -535,10 +535,13 @@ window.DISCOUNT_CATALOG = {
       "percent": 15,
       "savings": "15% off",
       "cost": "US$425 based on the US$500 standard exam list price; regional prices vary. A qualifying prior purchase is required to earn the code",
-      "eligibility": "Buy and complete an eligible Red Hat Individual Exam, open enrollment course or individual Learning Subscription, or receive a shared code from a qualifying customer. Enterprise subscriptions do not qualify. Available globally where permitted.",
+      "eligibility": "To earn a code, buy and pay for an eligible Individual Exam, open enrollment course or individual Learning Subscription directly from Red Hat. The terms require starting the product, and Red Hat advises completing it to receive the code. Enterprise subscriptions are excluded. Another eligible customer can also share a code with you. Available where permitted.",
       "redeem": "Apply the code to a future eligible Individual Exam purchase within 90 days of issue. Up to three uses in total, including shared uses. Cannot be combined with other discounts.",
       "url": "https://www.redhat.com/en/services/training/specials",
-      "verified": "2026-12-19"
+      "verified": "2026-12-29",
+      "sources": [
+        "https://docs.redhat.com/en/documentation/red_hat_learning_subscription/1-latest/html/red_hat_certification_program_guide/index"
+      ]
     },
     {
       "id": "red-hat-ai267ls-ex267-2026",

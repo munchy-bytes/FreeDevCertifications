@@ -5,8 +5,18 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:00:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:01:37 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount updated: Individual Exam referral discount (Red Hat)</title>
+      <link>https://www.redhat.com/en/services/training/specials</link>
+      <description>Discounted professional credential — not free. 15% off. Remaining cost: US$425 based on the US$500 standard exam list price; regional prices vary. A qualifying prior purchase is required to earn the code. Eligibility: To earn a code, buy and pay for an eligible Individual Exam, open enrollment course or individual Learning Subscription directly from Red Hat. The terms require starting the product, and Red Hat advises completing it to receive the code. Enterprise subscriptions are excluded. Another eligible customer can also share a code with you. Available where permitted. How to claim / redeem: Apply the code to a future eligible Individual Exam purchase within 90 days of issue. Up to three uses in total, including shared uses. Cannot be combined with other discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Cloud &amp; systems</category>
+      <category>Red Hat</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:68</guid>
+      <pubDate>Tue, 29 Dec 2026 07:01:37 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Google Project Management Professional Certificate financial aid (Coursera / Google)</title>
       <link>https://www.coursera.org/professional-certificates/google-project-management</link>
@@ -492,16 +502,6 @@
       <category>Snowflake</category>
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:19</guid>
-      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: Tux Rewards certification coupon (Linux Foundation)</title>
-      <link>https://training.linuxfoundation.org/tux-rewards/</link>
-      <description>Discounted certification — not free. 50% off. Remaining cost: 50% of eligible exam fee; prior $500 qualifying spend required. Eligibility: Accumulate 500 points through qualifying purchases ($1 per point, maximum 500 points per day); excludes FinOps Certified Practitioner and THRIVE subscriptions/bundles. How to claim / redeem: Generate the coupon in LF Profile &gt; Purchases &gt; Coupons; use within one year of last eligible purchase. Annual purchase required to retain membership. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Cloud &amp; systems</category>
-      <category>Linux Foundation</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:18</guid>
       <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
     </item>
   </channel>
