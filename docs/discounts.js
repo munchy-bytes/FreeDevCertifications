@@ -1,5 +1,5 @@
 window.DISCOUNT_CATALOG = {
-  "reviewed": "2026-12-28",
+  "reviewed": "2026-12-29",
   "offers": [
     {
       "id": "coursera-google-it-support-aid",
