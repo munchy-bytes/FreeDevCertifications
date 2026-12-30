@@ -893,6 +893,11 @@
     }
   ],
   "discountEntries": {
+    "salesforce-japan-certification-days-2026": {
+      "active": true,
+      "relevant": false,
+      "fingerprint": "[\"Existing vouchers only\",50,\"50 off one eligible first attempt\",\"15 000 plus applicable tax for an eligible 30 000 exam retakes designer technical architect and accredited professional exams are excluded\",\"no new claims only issued codes for japan residents aged 20 or older who registered attended a qualifying webinar and requested a code by 23 59 jst two days later one per person subject to session quotas government personnel and salesforce group employees contractors agents officers and consultants are excluded employer rules apply\",\"enter your emailed code at checkout and verify the discount before paying register and finish the exam by january 31 2027 or any earlier deadline in your email single use only no transfers resale stacking refunds replacements or extensions missing the exam forfeits the code\",\"\",\"2026-12-17\",\"2027-01-31\",\"2026-12-17T23:59:00+09:00\"]"
+    },
     "coursera-google-it-support-aid": {
       "active": true,
       "relevant": true,

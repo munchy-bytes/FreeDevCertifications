@@ -2,6 +2,27 @@ window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-29",
   "offers": [
     {
+      "id": "salesforce-japan-certification-days-2026",
+      "provider": "Salesforce",
+      "domain": "salesforce.com",
+      "title": "Certification Days Japan – November and December 2026",
+      "category": "Enterprise software",
+      "kind": "Existing vouchers only",
+      "percent": 50,
+      "savings": "50% off one eligible first attempt",
+      "cost": "¥15,000 plus applicable tax for an eligible ¥30,000 exam. Retakes, Designer, Technical Architect and Accredited Professional exams are excluded",
+      "eligibility": "No new claims. Only issued codes for Japan residents aged 20 or older who registered, attended a qualifying webinar and requested a code by 23:59 JST two days later. One per person, subject to session quotas. Government personnel and Salesforce group employees, contractors, agents, officers and consultants are excluded. Employer rules apply.",
+      "redeem": "Enter your emailed code at checkout and verify the discount before paying. Register and finish the exam by January 31, 2027 or any earlier deadline in your email. Single use only. No transfers, resale, stacking, refunds, replacements or extensions. Missing the exam forfeits the code.",
+      "claimBy": "2026-12-17",
+      "claimClosesAt": "2026-12-17T23:59:00+09:00",
+      "examBy": "2027-01-31",
+      "url": "https://help.salesforce.com/s/articleView?id=005465466&language=ja&type=1",
+      "sources": [
+        "https://www.salesforce.com/jp/tandc/certification-days/"
+      ],
+      "verified": "2026-12-30"
+    },
+    {
       "id": "coursera-google-it-support-aid",
       "provider": "Coursera / Google",
       "domain": "coursera.org",
@@ -934,6 +955,7 @@ window.DISCOUNT_CATALOG = {
     }
   ],
   "addedOn": {
+    "salesforce-japan-certification-days-2026": "2026-12-30",
     "coursera-google-it-support-aid": "2026-12-29",
     "coursera-google-it-automation-python-aid": "2026-12-29",
     "coursera-google-project-management-aid": "2026-12-28",
