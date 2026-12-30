@@ -1,5 +1,5 @@
 window.DISCOUNT_CATALOG = {
-  "reviewed": "2026-12-29",
+  "reviewed": "2026-12-30",
   "offers": [
     {
       "id": "pmi-capm-student-bundle",
