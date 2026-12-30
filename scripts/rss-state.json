@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 71,
+  "serial": 72,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:72",
+      "title": "[Discount] Discount available: CAPM exam and Student Membership bundle (PMI)",
+      "link": "https://www.pmi.org/membership/student-group",
+      "description": "Discounted professional credential — not free. Discounted CAPM exam with Student Membership. Remaining cost: Pay the bundle price for membership and the discounted exam. Membership pricing varies by country and region. Optional chapter fees may apply. Eligibility: Full-time students enrolled in an accredited degree program who meet CAPM requirements and are not already PMI members. Existing members use the regular member rate. For groups of 10 or more, recognized degree-granting institutions can request vouchers. Training partners, professional training programs and individual trainers cannot order the group bundle. Regional conditions may apply. How to claim / redeem: Start or resume your CAPM application and add Student Membership before checkout. Confirm the bundle rate before paying. If your institution issued a code, choose Voucher as the payment method and check your code for its expiry and exam conditions. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Project management & agile",
+      "provider": "PMI",
+      "date": "2026-12-30T07:11:04.104Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:71",
       "title": "[Discount] Discount updated: Year-end certification exam promotion (IIBA)",
@@ -880,19 +890,14 @@
       "provider": "PMI",
       "date": "2026-12-14T15:44:39.919Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:22",
-      "title": "[Discount] Discount available: SAP TechEd 2026 certification promotion (SAP)",
-      "link": "https://learning.sap.com/teched?url_id=text-sapcommunity-prdteng-TechEd-LSC",
-      "description": "Discounted certification — not free. 25% off. Remaining cost: 75% of price of eligible two-attempt certification booking. Eligibility: SAP TechEd or Tour stop registrants/attendees; qualifying registration required. How to claim / redeem: Use the official attendee benefit to purchase a two-attempt certification booking by December 31, 2026. Exam redemption follows purchase terms. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Enterprise software",
-      "provider": "SAP",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
+    "pmi-capm-student-bundle": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Academic pricing\",null,\"discounted capm exam with student membership\",\"pay the bundle price for membership and the discounted exam membership pricing varies by country and region optional chapter fees may apply\",\"full time students enrolled in an accredited degree program who meet capm requirements and are not already pmi members existing members use the regular member rate for groups of 10 or more recognized degree granting institutions can request vouchers training partners professional training programs and individual trainers cannot order the group bundle regional conditions may apply\",\"start or resume your capm application and add student membership before checkout confirm the bundle rate before paying if your institution issued a code choose voucher as the payment method and check your code for its expiry and exam conditions\",\"\",\"\",\"\",\"\"]"
+    },
     "salesforce-japan-certification-days-2026": {
       "active": true,
       "relevant": false,

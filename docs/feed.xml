@@ -5,8 +5,18 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:06:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:11:04 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: CAPM exam and Student Membership bundle (PMI)</title>
+      <link>https://www.pmi.org/membership/student-group</link>
+      <description>Discounted professional credential — not free. Discounted CAPM exam with Student Membership. Remaining cost: Pay the bundle price for membership and the discounted exam. Membership pricing varies by country and region. Optional chapter fees may apply. Eligibility: Full-time students enrolled in an accredited degree program who meet CAPM requirements and are not already PMI members. Existing members use the regular member rate. For groups of 10 or more, recognized degree-granting institutions can request vouchers. Training partners, professional training programs and individual trainers cannot order the group bundle. Regional conditions may apply. How to claim / redeem: Start or resume your CAPM application and add Student Membership before checkout. Confirm the bundle rate before paying. If your institution issued a code, choose Voucher as the payment method and check your code for its expiry and exam conditions. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Project management &amp; agile</category>
+      <category>PMI</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:72</guid>
+      <pubDate>Wed, 30 Dec 2026 07:11:04 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount updated: Year-end certification exam promotion (IIBA)</title>
       <link>https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/</link>
@@ -492,16 +502,6 @@
       <category>PMI</category>
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:23</guid>
-      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: SAP TechEd 2026 certification promotion (SAP)</title>
-      <link>https://learning.sap.com/teched?url_id=text-sapcommunity-prdteng-TechEd-LSC</link>
-      <description>Discounted certification — not free. 25% off. Remaining cost: 75% of price of eligible two-attempt certification booking. Eligibility: SAP TechEd or Tour stop registrants/attendees; qualifying registration required. How to claim / redeem: Use the official attendee benefit to purchase a two-attempt certification booking by December 31, 2026. Exam redemption follows purchase terms. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Enterprise software</category>
-      <category>SAP</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:22</guid>
       <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
     </item>
   </channel>

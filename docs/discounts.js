@@ -2,6 +2,26 @@ window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-29",
   "offers": [
     {
+      "id": "pmi-capm-student-bundle",
+      "provider": "PMI",
+      "domain": "pmi.org",
+      "title": "CAPM exam and Student Membership bundle",
+      "category": "Project management & agile",
+      "kind": "Academic pricing",
+      "percent": null,
+      "savings": "Discounted CAPM exam with Student Membership",
+      "cost": "Pay the bundle price for membership and the discounted exam. Membership pricing varies by country and region. Optional chapter fees may apply",
+      "eligibility": "Full-time students enrolled in an accredited degree program who meet CAPM requirements and are not already PMI members. Existing members use the regular member rate. For groups of 10 or more, recognized degree-granting institutions can request vouchers. Training partners, professional training programs and individual trainers cannot order the group bundle. Regional conditions may apply.",
+      "redeem": "Start or resume your CAPM application and add Student Membership before checkout. Confirm the bundle rate before paying. If your institution issued a code, choose Voucher as the payment method and check your code for its expiry and exam conditions.",
+      "url": "https://www.pmi.org/membership/student-group",
+      "sources": [
+        "https://www.pmi.org/membership/student-group/gsm-inquiry",
+        "https://www.pmi.org/certifications/certified-associate-capm/",
+        "https://www.pmi.org/shop/us/p-/membership/pmi-student-membership/memb-b-02"
+      ],
+      "verified": "2026-12-30"
+    },
+    {
       "id": "salesforce-japan-certification-days-2026",
       "provider": "Salesforce",
       "domain": "salesforce.com",
@@ -955,6 +975,7 @@ window.DISCOUNT_CATALOG = {
     }
   ],
   "addedOn": {
+    "pmi-capm-student-bundle": "2026-12-30",
     "salesforce-japan-certification-days-2026": "2026-12-30",
     "coursera-google-it-support-aid": "2026-12-29",
     "coursera-google-it-automation-python-aid": "2026-12-29",
