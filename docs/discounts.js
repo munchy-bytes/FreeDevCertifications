@@ -501,7 +501,7 @@ window.DISCOUNT_CATALOG = {
       "kind": "Limited-time promotion",
       "percent": 20,
       "savings": "20% off",
-      "cost": "80% of eligible exam price; application fees not discounted",
+      "cost": "80% of the eligible exam, package or rewrite price in USD. Application fees are separate and remain at full price",
       "eligibility": "Individual members and non-members buying eligible ECBA, CCBA, CBAP, AAC, CBDA, CCA or CPOA exams, qualifying packages or rewrites. Partner, Academic and Training Partner program terms exclude participants. No bulk purchases, standalone learning materials or combined offers.",
       "redeem": "Automatic at checkout through December 31, 2026, 11:59 PM Eastern Time. Non-member exam purchases include one year of membership. Take the exam within its eligibility window. The discount cannot be transferred or exchanged for cash or credit.",
       "opens": "2026-10-29",
@@ -510,7 +510,8 @@ window.DISCOUNT_CATALOG = {
       "sources": [
         "https://www.iiba.org/business-analysis-certifications/iiba-certifications/"
       ],
-      "verified": "2026-12-19"
+      "verified": "2026-12-30",
+      "claimClosesAt": "2026-12-31T23:59:00-05:00"
     },
     {
       "id": "isaca-member-exams",

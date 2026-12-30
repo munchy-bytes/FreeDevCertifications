@@ -5,8 +5,18 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:03:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:06:27 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount updated: Year-end certification exam promotion (IIBA)</title>
+      <link>https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/</link>
+      <description>Discounted professional credential — not free. 20% off. Remaining cost: 80% of the eligible exam, package or rewrite price in USD. Application fees are separate and remain at full price. Eligibility: Individual members and non-members buying eligible ECBA, CCBA, CBAP, AAC, CBDA, CCA or CPOA exams, qualifying packages or rewrites. Partner, Academic and Training Partner program terms exclude participants. No bulk purchases, standalone learning materials or combined offers. How to claim / redeem: Automatic at checkout through December 31, 2026, 11:59 PM Eastern Time. Non-member exam purchases include one year of membership. Take the exam within its eligibility window. The discount cannot be transferred or exchanged for cash or credit. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>MIS &amp; IT management</category>
+      <category>IIBA</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:71</guid>
+      <pubDate>Wed, 30 Dec 2026 07:06:27 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Google IT Automation with Python Professional Certificate financial aid (Coursera / Google)</title>
       <link>https://www.coursera.org/professional-certificates/google-it-automation</link>
@@ -492,16 +502,6 @@
       <category>SAP</category>
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:22</guid>
-      <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: Kubestronaut certification coupons (CNCF)</title>
-      <link>https://www.cncf.io/training/kubestronaut/</link>
-      <description>Discounted certification — not free. 50% off. Remaining cost: 50% of eligible exam fee; prior certifications required. Eligibility: Approved Kubestronauts with the required Kubernetes certifications; five coupons each year for themselves or to share. How to claim / redeem: Apply program coupons to individual CNCF exams, not training or multi-exam bundles. Check coupon expiry. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Cloud &amp; systems</category>
-      <category>CNCF</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:21</guid>
       <pubDate>Mon, 14 Dec 2026 15:44:39 GMT</pubDate>
     </item>
   </channel>
