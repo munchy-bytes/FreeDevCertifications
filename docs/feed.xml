@@ -5,8 +5,17 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:06:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:06:07 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Free] New opportunity: Scrum for Operations &amp; DevOps Fundamentals Certified (SODFC) (SCRUMstudy)</title>
+      <link>https://www.scrumstudy.com/certification/scrum-for-ops-and-devops-fundamentals-certified</link>
+      <description>Free online training and certification exam covering Scrum in business and IT operations and DevOps. The exam has 30 questions, lasts 60 minutes and requires 21 correct answers. Successful candidates are listed in the certification registry; credential valid for life. No experience required. The certification table lists SFC certification as prior education (also free), although the course has no formal prerequisite; confirm enrollment requirements. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.</description>
+      <category>Project management &amp; agile</category>
+      <category>SCRUMstudy</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:76</guid>
+      <pubDate>Thu, 31 Dec 2026 14:06:07 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Google Business Intelligence Professional Certificate financial aid (Coursera / Google)</title>
       <link>https://www.coursera.org/professional-certificates/google-business-intelligence</link>
@@ -493,16 +502,6 @@
       <category>Nammiskills</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:27</guid>
       <pubDate>Mon, 14 Dec 2026 22:32:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: Machine Learning Specialization — student discount (ZAKA)</title>
-      <link>https://zaka.ai/machine-learning/</link>
-      <description>Discounted professional credential — not free. Student discount. Remaining cost: Standard tuition US$2,967; student discount amount and final payable price not published. Confirm any additional fees.. Eligibility: Students applying to the Machine Learning Specialization; Python fundamentals and familiarity with Python data libraries expected. Confirm student eligibility and cohort availability directly. How to claim / redeem: Apply through the official program page and request a written student price before payment. Program includes capstone projects and a ZAKA-issued certification; external CertNexus certification is a separate opportunity and exam fees are not confirmed as included. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>AI &amp; cloud</category>
-      <category>ZAKA</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:26</guid>
-      <pubDate>Mon, 14 Dec 2026 17:26:51 GMT</pubDate>
     </item>
   </channel>
 </rss>

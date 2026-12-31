@@ -467,6 +467,14 @@ window.CATALOG = {
       "https://www.scrumstudy.com/certification/scrum-fundamentals-certified"
     ],
     [
+      "SCRUMstudy",
+      "Scrum for Operations & DevOps Fundamentals Certified (SODFC)",
+      "Project management & agile",
+      "Free exam",
+      "Free online training and certification exam covering Scrum in business and IT operations and DevOps. The exam has 30 questions, lasts 60 minutes and requires 21 correct answers. Successful candidates are listed in the certification registry; credential valid for life. No experience required. The certification table lists SFC certification as prior education (also free), although the course has no formal prerequisite; confirm enrollment requirements.",
+      "https://www.scrumstudy.com/certification/scrum-for-ops-and-devops-fundamentals-certified"
+    ],
+    [
       "Plesk",
       "Plesk Obsidian Professional Certification",
       "AI & cloud",
@@ -670,8 +678,9 @@ window.CATALOG = {
       }
     ]
   ],
-  "updatedAt": "2026-12-31T14:04:06.376Z",
+  "updatedAt": "2026-12-31T14:06:07.284Z",
   "addedOn": {
+    "SCRUMstudy|Scrum for Operations & DevOps Fundamentals Certified (SODFC)": "2026-12-31",
     "AWS|Student Rewards – AWS Foundational Certification exam voucher": "2026-12-21",
     "TechXtramile|Google Career Certificate Scholarship – January 2027": "2026-12-20",
     "UK Government Digital Service|Get Tech Certified 2026": "2026-12-12",

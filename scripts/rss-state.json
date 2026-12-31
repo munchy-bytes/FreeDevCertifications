@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 75,
+  "serial": 76,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -332,6 +332,11 @@
       "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
       "relevant": true
     },
+    "SCRUMstudy|Scrum for Operations & DevOps Fundamentals Certified (SODFC)": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
     "Plesk|Plesk Obsidian Professional Certification": {
       "active": true,
       "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
@@ -394,6 +399,15 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:76",
+      "title": "[Free] New opportunity: Scrum for Operations & DevOps Fundamentals Certified (SODFC) (SCRUMstudy)",
+      "link": "https://www.scrumstudy.com/certification/scrum-for-ops-and-devops-fundamentals-certified",
+      "description": "Free online training and certification exam covering Scrum in business and IT operations and DevOps. The exam has 30 questions, lasts 60 minutes and requires 21 correct answers. Successful candidates are listed in the certification registry; credential valid for life. No experience required. The certification table lists SFC certification as prior education (also free), although the course has no formal prerequisite; confirm enrollment requirements. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "Project management & agile",
+      "provider": "SCRUMstudy",
+      "date": "2026-12-31T14:06:07.899Z"
+    },
     {
       "id": "urn:freedevcertifications:event:75",
       "title": "[Discount] Discount available: Google Business Intelligence Professional Certificate financial aid (Coursera / Google)",
@@ -880,16 +894,6 @@
       "category": "Education & AI literacy",
       "provider": "Nammiskills",
       "date": "2026-12-14T22:32:52.572Z"
-    },
-    {
-      "id": "urn:freedevcertifications:event:26",
-      "title": "[Discount] Discount available: Machine Learning Specialization — student discount (ZAKA)",
-      "link": "https://zaka.ai/machine-learning/",
-      "description": "Discounted professional credential — not free. Student discount. Remaining cost: Standard tuition US$2,967; student discount amount and final payable price not published. Confirm any additional fees.. Eligibility: Students applying to the Machine Learning Specialization; Python fundamentals and familiarity with Python data libraries expected. Confirm student eligibility and cohort availability directly. How to claim / redeem: Apply through the official program page and request a written student price before payment. Program includes capstone projects and a ZAKA-issued certification; external CertNexus certification is a separate opportunity and exam fees are not confirmed as included. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "AI & cloud",
-      "provider": "ZAKA",
-      "date": "2026-12-14T17:26:51.074Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
