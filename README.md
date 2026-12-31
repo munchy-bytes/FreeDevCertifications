@@ -8,7 +8,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 26, 2026, 12:21 UTC**
+**Last updated: December 31, 2026, 14:04 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Certification discounts](https://munchy-bytes.github.io/FreeDevCertifications/discounts.html)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)** · **[Email updates via follow.it](https://follow.it/freedevcertifications-munchy-bytes?leanpub)**
 
@@ -57,7 +57,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 
 | Provider | Credential | Category | Details |
 | --- | --- | --- | --- |
-| SAP | [SAP Certified – Joule Studio Developer](https://learning.sap.com/joule-studio-certification) | AI & cloud | One free exam attempt. Claim by December 31, 2026; the campaign page says finish by January 31, 2027, but the FAQ still says December 31, 2026. Plan for the earlier deadline; complete practice tasks and exam within the 24-hour practice-system window. |
+| SAP | [SAP Certified – Joule Studio Developer](https://learning.sap.com/joule-studio-certification) | AI & cloud | One free exam attempt. Claim by December 31, 2026; complete the certification by January 31, 2027, as confirmed by the campaign page and current SAP FAQ. Complete mandatory practice tasks and the exam within the 24-hour practice-system window. |
 | CertiProf | [AI Foundation Microcredential (AIFM™)](https://certiprof.com/pages/ai-foundation-microcredential) | AI & cloud | Limited-time professional microcredential: free training, exam, certificate and digital badge for up to 200,000 candidates through December 31, 2026, subject to availability. 20 questions, 30 minutes, 80% passing score, unlimited retakes; English, Spanish and Brazilian Portuguese. Credential valid one year. |
 
 ## Free certifications with eligibility requirements
@@ -123,7 +123,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 
 | Provider | Credential | Category | Details |
 | --- | --- | --- | --- |
-| ISC2 | [Certified in Cybersecurity (CC) – existing vouchers](https://www.isc2.org/landing/1mcc) | Cybersecurity | Closed to new applicants May 20, 2026. Existing valid exam codes may be used through December 31, 2026; maintenance fees may apply. |
+| ISC2 | [Certified in Cybersecurity (CC) – existing vouchers](https://www.isc2.org/landing/1mcc) | Cybersecurity | Closed to new applicants May 20, 2026. Existing valid exam codes may be used through December 31, 2026. The exam is free with a valid code; certification requires a US$50 annual maintenance fee after passing (already-paid ISC2 candidate dues may cover the first year). |
 | Microsoft | [Data Days 2026 – DP-600 / DP-700 / DP-800](https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271) | Data & databases | 100% voucher request deadline passed December 10, 2026. Existing eligible holders must sit their exam by their assigned date, no later than December 31, 2026. Offer required two sessions and an 85% practice assessment score. |
 
 ## Archived entries

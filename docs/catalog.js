@@ -228,7 +228,7 @@ window.CATALOG = {
       "Certified in Cybersecurity (CC) – existing vouchers",
       "Cybersecurity",
       "Existing vouchers only",
-      "Closed to new applicants May 20, 2026. Existing valid exam codes may be used through December 31, 2026; maintenance fees may apply.",
+      "Closed to new applicants May 20, 2026. Existing valid exam codes may be used through December 31, 2026. The exam is free with a valid code; certification requires a US$50 annual maintenance fee after passing (already-paid ISC2 candidate dues may cover the first year).",
       "https://www.isc2.org/landing/1mcc",
       null,
       {
@@ -408,7 +408,7 @@ window.CATALOG = {
       "SAP Certified – Joule Studio Developer",
       "AI & cloud",
       "Occasional free exam",
-      "One free exam attempt. Claim by December 31, 2026; the campaign page says finish by January 31, 2027, but the FAQ still says December 31, 2026. Plan for the earlier deadline; complete practice tasks and exam within the 24-hour practice-system window.",
+      "One free exam attempt. Claim by December 31, 2026; complete the certification by January 31, 2027, as confirmed by the campaign page and current SAP FAQ. Complete mandatory practice tasks and the exam within the 24-hour practice-system window.",
       "https://learning.sap.com/joule-studio-certification",
       null,
       {
@@ -670,7 +670,7 @@ window.CATALOG = {
       }
     ]
   ],
-  "updatedAt": "2026-12-26T12:21:09.018Z",
+  "updatedAt": "2026-12-31T14:04:06.376Z",
   "addedOn": {
     "AWS|Student Rewards – AWS Foundational Certification exam voucher": "2026-12-21",
     "TechXtramile|Google Career Certificate Scholarship – January 2027": "2026-12-20",
