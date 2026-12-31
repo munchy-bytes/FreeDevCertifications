@@ -650,21 +650,23 @@ window.DISCOUNT_CATALOG = {
       "id": "scrum-org-advanced-assessments",
       "provider": "Scrum.org",
       "domain": "scrum.org",
-      "title": "PSM II, PSM III and PSPO II assessment discounts",
+      "title": "PSM II, PSM III, PSPO II and PSPO III assessment discounts",
       "category": "Project management & agile",
       "kind": "Earned voucher",
       "percent": 40,
       "savings": "40% off",
-      "cost": "60% of the applicable assessment fee, plus prior class costs",
-      "eligibility": "Attend the official PSM class and pass PSM I for the PSM II discount, or attend the official PSPO class and pass PSPO I for PSPO II. Completing the official PSM Advanced (PSM II) class qualifies you for the PSM III discount.",
+      "cost": "60% of the assessment fee, plus the qualifying class cost. For PSPO III, the discounted assessment costs US$300 at the US$500 list price",
+      "eligibility": "Only official instructor-led Scrum.org classes qualify. Self-paced courses are excluded. Attend PSM and pass PSM I for the PSM II discount, or attend PSPO and pass PSPO I for PSPO II. Complete PSM Advanced for the PSM III discount or PSPO Advanced for PSPO III.",
       "redeem": "Follow the instructions from your qualifying class. Confirm the reduced price for the next assessment before paying. This is not a general retake discount.",
       "url": "https://www.scrum.org/support/can-i-get-discount-professional-level-assessment-purchases",
       "sources": [
         "https://www.scrum.org/courses/professional-scrum-master-training",
         "https://www.scrum.org/courses/professional-scrum-product-owner-training",
-        "https://www.scrum.org/courses/professional-scrum-master-advanced-training"
+        "https://www.scrum.org/courses/professional-scrum-master-advanced-training",
+        "https://www.scrum.org/courses/professional-scrum-product-owner-advanced-mastering-product-owner-stances-training",
+        "https://www.scrum.org/assessments/professional-scrum-product-owner-iii-assessment"
       ],
-      "verified": "2026-12-19"
+      "verified": "2026-12-31"
     },
     {
       "id": "sas-academic",

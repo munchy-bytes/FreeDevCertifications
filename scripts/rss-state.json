@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 72,
+  "serial": 73,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:73",
+      "title": "[Discount] Discount updated: PSM II, PSM III, PSPO II and PSPO III assessment discounts (Scrum.org)",
+      "link": "https://www.scrum.org/support/can-i-get-discount-professional-level-assessment-purchases",
+      "description": "Discounted professional credential — not free. 40% off. Remaining cost: 60% of the assessment fee, plus the qualifying class cost. For PSPO III, the discounted assessment costs US$300 at the US$500 list price. Eligibility: Only official instructor-led Scrum.org classes qualify. Self-paced courses are excluded. Attend PSM and pass PSM I for the PSM II discount, or attend PSPO and pass PSPO I for PSPO II. Complete PSM Advanced for the PSM III discount or PSPO Advanced for PSPO III. How to claim / redeem: Follow the instructions from your qualifying class. Confirm the reduced price for the next assessment before paying. This is not a general retake discount. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Project management & agile",
+      "provider": "Scrum.org",
+      "date": "2026-12-31T07:04:08.307Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:72",
       "title": "[Discount] Discount available: CAPM exam and Student Membership bundle (PMI)",
@@ -880,16 +890,6 @@
       "provider": "IIBA",
       "date": "2026-12-14T15:44:39.919Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:23",
-      "title": "[Discount] Discount available: PMI certification member pricing (PMI)",
-      "link": "https://www.pmi.org/shop/us/p-/membership/pmi-membership/101010-101662",
-      "description": "Discounted certification — not free. Member pricing. Remaining cost: Varies by exam and location; membership dues are separate. Eligibility: PMI members meeting the selected credential prerequisites (e.g. PMP, CAPM or PMI-ACP). How to claim / redeem: Sign in with active membership and compare member versus non-member exam pricing at checkout; PMI advertises up to 30% on eligible certification, renewal and eLearning benefits. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Project management & agile",
-      "provider": "PMI",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
@@ -1071,7 +1071,7 @@
     "scrum-org-advanced-assessments": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Earned voucher\",40,\"40 off\",\"60 of the applicable assessment fee plus prior class costs\",\"attend the official psm class and pass psm i for the psm ii discount or attend the official pspo class and pass pspo i for pspo ii completing the official psm advanced psm ii class qualifies you for the psm iii discount\",\"follow the instructions from your qualifying class confirm the reduced price for the next assessment before paying this is not a general retake discount\",\"\",\"\",\"\",\"\"]"
+      "fingerprint": "[\"Earned voucher\",40,\"40 off\",\"60 of the assessment fee plus the qualifying class cost for pspo iii the discounted assessment costs us 300 at the us 500 list price\",\"only official instructor led scrum org classes qualify self paced courses are excluded attend psm and pass psm i for the psm ii discount or attend pspo and pass pspo i for pspo ii complete psm advanced for the psm iii discount or pspo advanced for pspo iii\",\"follow the instructions from your qualifying class confirm the reduced price for the next assessment before paying this is not a general retake discount\",\"\",\"\",\"\",\"\"]"
     },
     "sas-academic": {
       "active": true,
