@@ -2,6 +2,46 @@ window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-30",
   "offers": [
     {
+      "id": "coursera-google-advanced-data-analytics-aid",
+      "provider": "Coursera / Google",
+      "domain": "coursera.org",
+      "title": "Google Advanced Data Analytics Professional Certificate financial aid",
+      "category": "Data & databases",
+      "kind": "Financial aid",
+      "percent": null,
+      "savings": "Variable aid on eligible courses",
+      "cost": "Pay any balance after aid and the full cost of uncovered courses. The amount varies by application and region",
+      "eligibility": "Learners who need help paying for eligible courses, including Foundations of Data Science. Google recommends its Data Analytics Certificate or equivalent experience. Approval for one course does not guarantee coverage of the whole program or a subscription.",
+      "redeem": "Select Financial aid available on the Coursera course page. Apply separately for each eligible course. Check the award, access period and remaining fees before enrolling. Complete all required coursework and assessments to earn the Google certificate.",
+      "url": "https://www.coursera.org/professional-certificates/google-advanced-data-analytics",
+      "sources": [
+        "https://www.coursera.org/learn/foundations-of-data-science",
+        "https://grow.google/certificates/en_ca/",
+        "https://www.coursera.org/explore/coursera-discounts-offers-and-promos"
+      ],
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "coursera-google-business-intelligence-aid",
+      "provider": "Coursera / Google",
+      "domain": "coursera.org",
+      "title": "Google Business Intelligence Professional Certificate financial aid",
+      "category": "Data & databases",
+      "kind": "Financial aid",
+      "percent": null,
+      "savings": "Variable aid on eligible courses",
+      "cost": "Pay any balance after aid and the full cost of uncovered courses. The amount varies by application and region",
+      "eligibility": "Learners who need help paying for eligible courses, including Foundations of Business Intelligence. Google recommends its Data Analytics Certificate or equivalent experience. Approval for one course does not guarantee coverage of the whole program or a subscription.",
+      "redeem": "Select Financial aid available on the Coursera course page. Apply separately for each eligible course. Check the award, access period and remaining fees before enrolling. Complete all required coursework and assessments to earn the Google certificate.",
+      "url": "https://www.coursera.org/professional-certificates/google-business-intelligence",
+      "sources": [
+        "https://www.coursera.org/learn/foundations-of-business-intelligence",
+        "https://grow.google/certificates/en_ca/",
+        "https://www.coursera.org/explore/coursera-discounts-offers-and-promos"
+      ],
+      "verified": "2026-12-31"
+    },
+    {
       "id": "pmi-capm-student-bundle",
       "provider": "PMI",
       "domain": "pmi.org",
@@ -977,6 +1017,8 @@ window.DISCOUNT_CATALOG = {
     }
   ],
   "addedOn": {
+    "coursera-google-advanced-data-analytics-aid": "2026-12-31",
+    "coursera-google-business-intelligence-aid": "2026-12-31",
     "pmi-capm-student-bundle": "2026-12-30",
     "salesforce-japan-certification-days-2026": "2026-12-30",
     "coursera-google-it-support-aid": "2026-12-29",

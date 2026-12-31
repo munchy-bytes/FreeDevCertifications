@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 73,
+  "serial": 75,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -394,6 +394,26 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:75",
+      "title": "[Discount] Discount available: Google Business Intelligence Professional Certificate financial aid (Coursera / Google)",
+      "link": "https://www.coursera.org/professional-certificates/google-business-intelligence",
+      "description": "Discounted professional credential — not free. Variable aid on eligible courses. Remaining cost: Pay any balance after aid and the full cost of uncovered courses. The amount varies by application and region. Eligibility: Learners who need help paying for eligible courses, including Foundations of Business Intelligence. Google recommends its Data Analytics Certificate or equivalent experience. Approval for one course does not guarantee coverage of the whole program or a subscription. How to claim / redeem: Select Financial aid available on the Coursera course page. Apply separately for each eligible course. Check the award, access period and remaining fees before enrolling. Complete all required coursework and assessments to earn the Google certificate. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Data & databases",
+      "provider": "Coursera / Google",
+      "date": "2026-12-31T07:06:08.919Z",
+      "opportunityType": "Discount"
+    },
+    {
+      "id": "urn:freedevcertifications:event:74",
+      "title": "[Discount] Discount available: Google Advanced Data Analytics Professional Certificate financial aid (Coursera / Google)",
+      "link": "https://www.coursera.org/professional-certificates/google-advanced-data-analytics",
+      "description": "Discounted professional credential — not free. Variable aid on eligible courses. Remaining cost: Pay any balance after aid and the full cost of uncovered courses. The amount varies by application and region. Eligibility: Learners who need help paying for eligible courses, including Foundations of Data Science. Google recommends its Data Analytics Certificate or equivalent experience. Approval for one course does not guarantee coverage of the whole program or a subscription. How to claim / redeem: Select Financial aid available on the Coursera course page. Apply separately for each eligible course. Check the award, access period and remaining fees before enrolling. Complete all required coursework and assessments to earn the Google certificate. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Data & databases",
+      "provider": "Coursera / Google",
+      "date": "2026-12-31T07:06:08.919Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:73",
       "title": "[Discount] Discount updated: PSM II, PSM III, PSPO II and PSPO III assessment discounts (Scrum.org)",
@@ -870,29 +890,19 @@
       "provider": "ZAKA",
       "date": "2026-12-14T17:26:51.074Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:25",
-      "title": "[Discount] Discount available: CISA, CISM, CGEIT and CRISC member exam pricing (ISACA)",
-      "link": "https://support.isaca.org/s/article/What-are-all-of-the-possible-costs-associated-with-becoming-CISA-CISM-CGEIT-CRISC-certified-1597877239642",
-      "description": "Discounted certification — not free. $185 exam savings. Remaining cost: US$575 member vs US$760 non-member exam; application US$50, membership dues and maintenance fees separate. Eligibility: ISACA members; individual certification experience and application requirements still apply. How to claim / redeem: Register at the member price while membership is active. Compare all costs, including dues and required maintenance, before enrolling. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "MIS & IT management",
-      "provider": "ISACA",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:24",
-      "title": "[Discount] Discount available: Year-end certification exam promotion (IIBA)",
-      "link": "https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/",
-      "description": "Discounted certification — not free. 20% off. Remaining cost: 80% of eligible exam price; application fees not discounted. Eligibility: Individual members and non-members buying eligible exams (ECBA, CCBA, CBAP, AAC, CBDA, CCA, CPOA), qualifying packages or rewrites; excludes application fees and bulk purchases. How to claim / redeem: Automatic checkout discount, no code required. Purchase by December 31, 2026, 11:59 PM Eastern Time; schedule according to purchased exam eligibility window. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "MIS & IT management",
-      "provider": "IIBA",
-      "date": "2026-12-14T15:44:39.919Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
+    "coursera-google-advanced-data-analytics-aid": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Financial aid\",null,\"variable aid on eligible courses\",\"pay any balance after aid and the full cost of uncovered courses the amount varies by application and region\",\"learners who need help paying for eligible courses including foundations of data science google recommends its data analytics certificate or equivalent experience approval for one course does not guarantee coverage of the whole program or a subscription\",\"select financial aid available on the coursera course page apply separately for each eligible course check the award access period and remaining fees before enrolling complete all required coursework and assessments to earn the google certificate\",\"\",\"\",\"\",\"\"]"
+    },
+    "coursera-google-business-intelligence-aid": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Financial aid\",null,\"variable aid on eligible courses\",\"pay any balance after aid and the full cost of uncovered courses the amount varies by application and region\",\"learners who need help paying for eligible courses including foundations of business intelligence google recommends its data analytics certificate or equivalent experience approval for one course does not guarantee coverage of the whole program or a subscription\",\"select financial aid available on the coursera course page apply separately for each eligible course check the award access period and remaining fees before enrolling complete all required coursework and assessments to earn the google certificate\",\"\",\"\",\"\",\"\"]"
+    },
     "pmi-capm-student-bundle": {
       "active": true,
       "relevant": true,
