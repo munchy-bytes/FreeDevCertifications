@@ -1,5 +1,5 @@
 window.DISCOUNT_CATALOG = {
-  "reviewed": "2026-12-30",
+  "reviewed": "2026-12-31",
   "offers": [
     {
       "id": "coursera-google-advanced-data-analytics-aid",
