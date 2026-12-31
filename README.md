@@ -8,7 +8,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: December 31, 2026, 14:06 UTC**
+**Last updated: December 31, 2026, 14:26 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Certification discounts](https://munchy-bytes.github.io/FreeDevCertifications/discounts.html)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)** · **[Email updates via follow.it](https://follow.it/freedevcertifications-munchy-bytes?leanpub)**
 
@@ -74,6 +74,12 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | Cisco | [12 Days of Learning – Cisco Associate exam voucher giveaway](https://learnwith.cisco.com/12-days-of-learning-giveaway.html) | Cybersecurity | Free entry; 12 randomly selected winners each receive one voucher covering the full exam fee for CCNA, CCNA Cybersecurity or CCNA Automation. Not a guaranteed voucher. Enter once by February 1, 2027, 11:59 p.m. Pacific Time (may close earlier under the rules); notification February 2; voucher valid through January 31, 2028. Open to eligible adults 18+; geographic, employer and government/Cisco-affiliation restrictions apply. Taxes or other expenses, if any, are not covered. See official rules. [Official rules](https://learnwith.cisco.com/rs/564-WHV-323/images/12-days-of-learning-terms-and-conditions.pdf?version=0). |
 | Nammiskills | [Certification Sponsorship Program](https://www.nammiskills.org/faq?iseq1=false&lng=en) | Education & AI literacy | Lebanese citizens and refugees residing in Lebanon, aged 17–32 at registration. Submit the eligibility form and await confirmation; eligible learners may enter a sponsorship lottery after starting or completing their first learning path. Selection is random and not guaranteed. Vouchers may cover all or part of certificate fees; specific eligible professional credentials, coverage and deadlines are not confirmed. [Certification catalogue](https://www.nammiskills.org/certifications?iseq1=false&lng=en). |
 
+## Full scholarships
+
+| Provider | Credential | Category | Details |
+| --- | --- | --- | --- |
+| Tech Valley | [Google Career Certificates Scholarship – Pakistan](https://techvalley.pk/google-career-certificates/) | MIS & IT management | Google and Tech Valley offer fully funded Google professional certificates on Coursera to selected Pakistani freelancers, students and women in need. Eligible programs include AI Professional, Cybersecurity, IT Support, IT Automation with Python, Data Analytics, Advanced Data Analytics, Business Intelligence, Project Management, Digital Marketing & E-commerce and UX Design. Apply through Tech Valley guidance or an approved partner NGO/university; only successful applicants are contacted. The provider advertises open applications, subject to partner selection and available licenses. Complete all required coursework and assessments to earn the certificate at no cost; typical study time is 3–6 months. No fixed application deadline, remaining quota or funding duration is published; confirm your award and completion deadline before enrolling, rather than starting a paid subscription. Short Essentials courses are not included in this listing. [Official terms](https://grow.google/intl/en_pk/certificates/). |
+
 ## Free microcredentials
 
 | Provider | Credential | Category | Details |
@@ -108,6 +114,7 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 | HubSpot Academy | [Content Marketing Certification](https://academy.hubspot.com/courses/content-marketing) | Business & marketing | Free certification course in content marketing. |
 | ACM | [ACM Certified Reviewer](https://reviewers.acm.org/training-course) | Research & academic publishing | Free peer reviewer training and certification course covering review criteria, ethical responsibilities and constructive evaluation of computing research. Complete the required training and any applicable assessments. |
 | Elsevier | [Elsevier Certified Peer Reviewer](https://researcheracademy.elsevier.com/navigating-peer-review/certified-peer-reviewer-course) | Research & academic publishing | Free Researcher Academy program covering the peer-review process, review reports and ethics; complete the required modules and assessment (3+ hours). Certification does not guarantee selection as a reviewer. |
+| SCRUMstudy | [Scrum with AI Certified (SAC™)](https://www.scrumstudy.com/account/sac-register) | Project management & agile | Free professional certification awarded after successful submission of guided practical work, not a multiple-choice exam or attendance certificate. Register for the free one-hour webinar, then complete a self-paced exercise using Vabro Genie AI to build a Scrum project, generate and prioritize user stories, plan sprints and upload evidence. No published application deadline; check current enrollment and renewal terms. [Official terms](https://www.scrumstudy.com/classes/sac-course-overview). |
 
 ## Credential catalogs
 

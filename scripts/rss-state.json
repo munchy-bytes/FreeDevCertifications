@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 76,
+  "serial": 78,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -71,6 +71,11 @@
       "active": false,
       "fingerprint": "[\"Expired offer\",\"2026-11-23\",\"2026-12-21\",\"\",null,\"all 500 scholarship places for the 2027 2028 cohort were filled|applicants had to be 18 or older\",\"2026-12-21T23:59:00-05:00\"]",
       "relevant": false
+    },
+    "Tech Valley|Google Career Certificates Scholarship – Pakistan": {
+      "active": true,
+      "fingerprint": "[\"Full scholarship\",\"\",\"\",\"\",null,\"eligible programs include ai professional cybersecurity it support it automation with python data analytics advanced data analytics business intelligence project management digital marketing e commerce and ux design|google and tech valley offer fully funded google professional certificates on coursera to selected pakistani freelancers students and women in need|only successful applicants are contacted\"]",
+      "relevant": true
     },
     "AWS|Student Rewards – AWS Foundational Certification exam voucher": {
       "active": true,
@@ -337,6 +342,11 @@
       "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
       "relevant": true
     },
+    "SCRUMstudy|Scrum with AI Certified (SAC™)": {
+      "active": true,
+      "fingerprint": "[\"Course-based certification\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
     "Plesk|Plesk Obsidian Professional Certification": {
       "active": true,
       "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
@@ -399,6 +409,24 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:78",
+      "title": "[Free] New opportunity: Scrum with AI Certified (SAC™) (SCRUMstudy)",
+      "link": "https://www.scrumstudy.com/account/sac-register",
+      "description": "Free professional certification awarded after successful submission of guided practical work, not a multiple-choice exam or attendance certificate. Register for the free one-hour webinar, then complete a self-paced exercise using Vabro Genie AI to build a Scrum project, generate and prioritize user stories, plan sprints and upload evidence. No published application deadline; check current enrollment and renewal terms. Credential type: Course-based certification. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "Project management & agile",
+      "provider": "SCRUMstudy",
+      "date": "2026-12-31T14:26:43.146Z"
+    },
+    {
+      "id": "urn:freedevcertifications:event:77",
+      "title": "[Free] New opportunity: Google Career Certificates Scholarship – Pakistan (Tech Valley)",
+      "link": "https://techvalley.pk/google-career-certificates/",
+      "description": "Google and Tech Valley offer fully funded Google professional certificates on Coursera to selected Pakistani freelancers, students and women in need. Eligible programs include AI Professional, Cybersecurity, IT Support, IT Automation with Python, Data Analytics, Advanced Data Analytics, Business Intelligence, Project Management, Digital Marketing & E-commerce and UX Design. Apply through Tech Valley guidance or an approved partner NGO/university; only successful applicants are contacted. The provider advertises open applications, subject to partner selection and available licenses. Complete all required coursework and assessments to earn the certificate at no cost; typical study time is 3–6 months. No fixed application deadline, remaining quota or funding duration is published; confirm your award and completion deadline before enrolling, rather than starting a paid subscription. Short Essentials courses are not included in this listing. Credential type: Full scholarship. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "MIS & IT management",
+      "provider": "Tech Valley",
+      "date": "2026-12-31T14:26:43.146Z"
+    },
     {
       "id": "urn:freedevcertifications:event:76",
       "title": "[Free] New opportunity: Scrum for Operations & DevOps Fundamentals Certified (SODFC) (SCRUMstudy)",
@@ -875,25 +903,6 @@
       "provider": "IIBA",
       "date": "2026-12-18T11:15:44.823Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:28",
-      "title": "[Discount] Discount available: Year-end certification exam discount (GLIDE26) (Linux Foundation)",
-      "link": "https://training.linuxfoundation.org/blog/glide-into-a-season-of-learning-save-40-sitewide/",
-      "description": "Discounted professional credential — not free. 40% off. Remaining cost: 60% of the eligible certification price. Eligibility: Individual buyers making new purchases only. No retroactive discounts, transfers, resale or combined offers. Orders of five or more units of the same product using the same payment method are cancelled. How to claim / redeem: Enter GLIDE26 at checkout by December 18, 2026 at 23:59 UTC. Confirm the discount on your chosen certification before paying. This is a purchase cutoff, not an exam deadline. Claim deadline: 2026-12-18. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Cloud & systems",
-      "provider": "Linux Foundation",
-      "date": "2026-12-17T13:55:19.983Z",
-      "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:27",
-      "title": "[Free] New opportunity: Certification Sponsorship Program (Nammiskills)",
-      "link": "https://www.nammiskills.org/faq?iseq1=false&lng=en",
-      "description": "Lebanese citizens and refugees residing in Lebanon, aged 17–32 at registration. Submit the eligibility form and await confirmation; eligible learners may enter a sponsorship lottery after starting or completing their first learning path. Selection is random and not guaranteed. Vouchers may cover all or part of certificate fees; specific eligible professional credentials, coverage and deadlines are not confirmed. Credential type: Conditional voucher. Verify fees, eligibility and deadlines with the official provider.",
-      "category": "Education & AI literacy",
-      "provider": "Nammiskills",
-      "date": "2026-12-14T22:32:52.572Z"
     }
   ],
   "discountEntries": {

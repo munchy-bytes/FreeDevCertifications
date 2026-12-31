@@ -34,6 +34,7 @@ window.LIBRARY_MEDIA = {
     "Celonis": "celonis.com",
     "Boomi": "boomi.com",
     "SCRUMstudy": "scrumstudy.com",
+    "Tech Valley": "techvalley.pk",
     "Plesk": "plesk.com",
     "CertiProf": "certiprof.com",
     "6sigmastudy": "6sigmastudy.com"

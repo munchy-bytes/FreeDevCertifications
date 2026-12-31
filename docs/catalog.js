@@ -24,6 +24,18 @@ window.CATALOG = {
   ],
   "active": [
     [
+      "Tech Valley",
+      "Google Career Certificates Scholarship – Pakistan",
+      "MIS & IT management",
+      "Full scholarship",
+      "Google and Tech Valley offer fully funded Google professional certificates on Coursera to selected Pakistani freelancers, students and women in need. Eligible programs include AI Professional, Cybersecurity, IT Support, IT Automation with Python, Data Analytics, Advanced Data Analytics, Business Intelligence, Project Management, Digital Marketing & E-commerce and UX Design. Apply through Tech Valley guidance or an approved partner NGO/university; only successful applicants are contacted. The provider advertises open applications, subject to partner selection and available licenses. Complete all required coursework and assessments to earn the certificate at no cost; typical study time is 3–6 months. No fixed application deadline, remaining quota or funding duration is published; confirm your award and completion deadline before enrolling, rather than starting a paid subscription. Short Essentials courses are not included in this listing.",
+      "https://techvalley.pk/google-career-certificates/",
+      null,
+      {
+        "terms": "https://grow.google/intl/en_pk/certificates/"
+      }
+    ],
+    [
       "AWS",
       "Student Rewards – AWS Foundational Certification exam voucher",
       "AI & cloud",
@@ -475,6 +487,18 @@ window.CATALOG = {
       "https://www.scrumstudy.com/certification/scrum-for-ops-and-devops-fundamentals-certified"
     ],
     [
+      "SCRUMstudy",
+      "Scrum with AI Certified (SAC™)",
+      "Project management & agile",
+      "Course-based certification",
+      "Free professional certification awarded after successful submission of guided practical work, not a multiple-choice exam or attendance certificate. Register for the free one-hour webinar, then complete a self-paced exercise using Vabro Genie AI to build a Scrum project, generate and prioritize user stories, plan sprints and upload evidence. No published application deadline; check current enrollment and renewal terms.",
+      "https://www.scrumstudy.com/account/sac-register",
+      null,
+      {
+        "terms": "https://www.scrumstudy.com/classes/sac-course-overview"
+      }
+    ],
+    [
       "Plesk",
       "Plesk Obsidian Professional Certification",
       "AI & cloud",
@@ -678,8 +702,10 @@ window.CATALOG = {
       }
     ]
   ],
-  "updatedAt": "2026-12-31T14:06:07.284Z",
+  "updatedAt": "2026-12-31T14:26:41.985Z",
   "addedOn": {
+    "SCRUMstudy|Scrum with AI Certified (SAC™)": "2026-12-31",
+    "Tech Valley|Google Career Certificates Scholarship – Pakistan": "2026-12-31",
     "SCRUMstudy|Scrum for Operations & DevOps Fundamentals Certified (SODFC)": "2026-12-31",
     "AWS|Student Rewards – AWS Foundational Certification exam voucher": "2026-12-21",
     "TechXtramile|Google Career Certificate Scholarship – January 2027": "2026-12-20",

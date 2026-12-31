@@ -5,8 +5,26 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:06:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:26:43 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Free] New opportunity: Scrum with AI Certified (SAC™) (SCRUMstudy)</title>
+      <link>https://www.scrumstudy.com/account/sac-register</link>
+      <description>Free professional certification awarded after successful submission of guided practical work, not a multiple-choice exam or attendance certificate. Register for the free one-hour webinar, then complete a self-paced exercise using Vabro Genie AI to build a Scrum project, generate and prioritize user stories, plan sprints and upload evidence. No published application deadline; check current enrollment and renewal terms. Credential type: Course-based certification. Verify fees, eligibility and deadlines with the official provider.</description>
+      <category>Project management &amp; agile</category>
+      <category>SCRUMstudy</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:78</guid>
+      <pubDate>Thu, 31 Dec 2026 14:26:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Free] New opportunity: Google Career Certificates Scholarship – Pakistan (Tech Valley)</title>
+      <link>https://techvalley.pk/google-career-certificates/</link>
+      <description>Google and Tech Valley offer fully funded Google professional certificates on Coursera to selected Pakistani freelancers, students and women in need. Eligible programs include AI Professional, Cybersecurity, IT Support, IT Automation with Python, Data Analytics, Advanced Data Analytics, Business Intelligence, Project Management, Digital Marketing &amp; E-commerce and UX Design. Apply through Tech Valley guidance or an approved partner NGO/university; only successful applicants are contacted. The provider advertises open applications, subject to partner selection and available licenses. Complete all required coursework and assessments to earn the certificate at no cost; typical study time is 3–6 months. No fixed application deadline, remaining quota or funding duration is published; confirm your award and completion deadline before enrolling, rather than starting a paid subscription. Short Essentials courses are not included in this listing. Credential type: Full scholarship. Verify fees, eligibility and deadlines with the official provider.</description>
+      <category>MIS &amp; IT management</category>
+      <category>Tech Valley</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:77</guid>
+      <pubDate>Thu, 31 Dec 2026 14:26:43 GMT</pubDate>
+    </item>
     <item>
       <title>[Free] New opportunity: Scrum for Operations &amp; DevOps Fundamentals Certified (SODFC) (SCRUMstudy)</title>
       <link>https://www.scrumstudy.com/certification/scrum-for-ops-and-devops-fundamentals-certified</link>
@@ -483,25 +501,6 @@
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:29</guid>
       <pubDate>Fri, 18 Dec 2026 11:15:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: Year-end certification exam discount (GLIDE26) (Linux Foundation)</title>
-      <link>https://training.linuxfoundation.org/blog/glide-into-a-season-of-learning-save-40-sitewide/</link>
-      <description>Discounted professional credential — not free. 40% off. Remaining cost: 60% of the eligible certification price. Eligibility: Individual buyers making new purchases only. No retroactive discounts, transfers, resale or combined offers. Orders of five or more units of the same product using the same payment method are cancelled. How to claim / redeem: Enter GLIDE26 at checkout by December 18, 2026 at 23:59 UTC. Confirm the discount on your chosen certification before paying. This is a purchase cutoff, not an exam deadline. Claim deadline: 2026-12-18. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Cloud &amp; systems</category>
-      <category>Linux Foundation</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:28</guid>
-      <pubDate>Thu, 17 Dec 2026 13:55:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Free] New opportunity: Certification Sponsorship Program (Nammiskills)</title>
-      <link>https://www.nammiskills.org/faq?iseq1=false&amp;lng=en</link>
-      <description>Lebanese citizens and refugees residing in Lebanon, aged 17–32 at registration. Submit the eligibility form and await confirmation; eligible learners may enter a sponsorship lottery after starting or completing their first learning path. Selection is random and not guaranteed. Vouchers may cover all or part of certificate fees; specific eligible professional credentials, coverage and deadlines are not confirmed. Credential type: Conditional voucher. Verify fees, eligibility and deadlines with the official provider.</description>
-      <category>Education &amp; AI literacy</category>
-      <category>Nammiskills</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:27</guid>
-      <pubDate>Mon, 14 Dec 2026 22:32:52 GMT</pubDate>
     </item>
   </channel>
 </rss>
