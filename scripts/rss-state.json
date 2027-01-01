@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 78,
+  "serial": 79,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -205,7 +205,7 @@
     "ISC2|Certified in Cybersecurity (CC) – existing vouchers": {
       "active": true,
       "fingerprint": "[\"Existing vouchers only\",\"\",\"\",\"2026-12-31\",null,\"closed to new applicants may 20 2026\"]",
-      "relevant": true
+      "relevant": false
     },
     "ACM|ACM Certified Reviewer": {
       "active": true,
@@ -315,17 +315,17 @@
     "SAP|SAP Certified – Joule Studio Developer": {
       "active": true,
       "fingerprint": "[\"Occasional free exam\",\"2026-10-01\",\"2026-12-31\",\"2027-01-31\",100,\"\"]",
-      "relevant": true
+      "relevant": false
     },
     "Microsoft|Data Days 2026 – DP-600 / DP-700 / DP-800": {
       "active": true,
       "fingerprint": "[\"Existing vouchers only\",\"2026-11-02\",\"2026-12-10\",\"2026-12-31\",100,\"existing eligible holders must sit their exam by their assigned date no later than december 31 2026\"]",
-      "relevant": true
+      "relevant": false
     },
     "UK Government Digital Service|Get Tech Certified 2026": {
       "active": true,
       "fingerprint": "[\"Conditional voucher\",\"2026-10-01\",\"2026-12-31\",\"\",100,\"contractors excluded|register with a work email|uk civil servants and eligible public sector employees only\"]",
-      "relevant": true
+      "relevant": false
     },
     "Boomi|Boomi Training & Certification": {
       "active": true,
@@ -355,7 +355,7 @@
     "CertiProf|AI Foundation Microcredential (AIFM™)": {
       "active": true,
       "fingerprint": "[\"Occasional free exam\",\"\",\"2026-12-31\",\"2026-12-31\",100,\"\"]",
-      "relevant": true
+      "relevant": false
     },
     "Cisco|12 Days of Learning – Cisco Associate exam voucher giveaway": {
       "active": true,
@@ -409,6 +409,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:79",
+      "title": "[Discount] Discount updated: Year-end certification exam promotion (IIBA)",
+      "link": "https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/",
+      "description": "Discounted professional credential — not free. 20% off. Remaining cost: 80% of the eligible exam, package or rewrite price in USD. Application fees are separate and remain at full price. Eligibility: Individual members and non-members buying eligible ECBA, CCBA, CBAP, AAC, CBDA, CCA or CPOA exams, qualifying packages or rewrites. Partner, Academic and Training Partner program terms exclude participants. No bulk purchases, standalone learning materials or combined offers. How to claim / redeem: Automatic at checkout through January 11, 2027, 11:59 PM Eastern Time. Non-member exam purchases include one year of membership. Take the exam within its eligibility window. The discount cannot be transferred or exchanged for cash or credit. Claim deadline: 2027-01-11. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "MIS & IT management",
+      "provider": "IIBA",
+      "date": "2027-01-01T06:57:24.099Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:78",
       "title": "[Free] New opportunity: Scrum with AI Certified (SAC™) (SCRUMstudy)",
@@ -893,16 +903,6 @@
       "provider": "Juniper Networks",
       "date": "2026-12-18T11:17:12.641Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:29",
-      "title": "[Discount] Discount updated: Year-end certification exam promotion (IIBA)",
-      "link": "https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/",
-      "description": "Discounted professional credential — not free. 20% off. Remaining cost: 80% of eligible exam price; application fees not discounted. Eligibility: Individual members and non-members buying eligible ECBA, CCBA, CBAP, AAC, CBDA, CCA or CPOA exams, qualifying packages or rewrites. Partner, Academic and Training Partner program terms exclude participants. No bulk purchases, standalone learning materials or combined offers. How to claim / redeem: Automatic at checkout through December 31, 2026, 11:59 PM Eastern Time. Non-member exam purchases include one year of membership. Take the exam within its eligibility window. The discount cannot be transferred or exchanged for cash or credit. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "MIS & IT management",
-      "provider": "IIBA",
-      "date": "2026-12-18T11:15:44.823Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
@@ -1064,7 +1064,7 @@
     "iiba-year-end-2026": {
       "active": true,
       "relevant": true,
-      "fingerprint": "[\"Limited-time promotion\",20,\"20 off\",\"80 of the eligible exam package or rewrite price in usd application fees are separate and remain at full price\",\"individual members and non members buying eligible ecba ccba cbap aac cbda cca or cpoa exams qualifying packages or rewrites partner academic and training partner program terms exclude participants no bulk purchases standalone learning materials or combined offers\",\"automatic at checkout through december 31 2026 11 59 pm eastern time non member exam purchases include one year of membership take the exam within its eligibility window the discount cannot be transferred or exchanged for cash or credit\",\"2026-10-29\",\"2026-12-31\",\"\",\"2026-12-31T23:59:00-05:00\"]"
+      "fingerprint": "[\"Limited-time promotion\",20,\"20 off\",\"80 of the eligible exam package or rewrite price in usd application fees are separate and remain at full price\",\"individual members and non members buying eligible ecba ccba cbap aac cbda cca or cpoa exams qualifying packages or rewrites partner academic and training partner program terms exclude participants no bulk purchases standalone learning materials or combined offers\",\"automatic at checkout through january 11 2027 11 59 pm eastern time non member exam purchases include one year of membership take the exam within its eligibility window the discount cannot be transferred or exchanged for cash or credit\",\"2026-10-29\",\"2027-01-11\",\"\",\"2027-01-11T23:59:00-05:00\"]"
     },
     "isaca-member-exams": {
       "active": true,
@@ -1088,7 +1088,7 @@
     },
     "red-hat-ai267ls-ex267-2026": {
       "active": true,
-      "relevant": true,
+      "relevant": false,
       "fingerprint": "[\"Limited-time promotion\",50,\"50 off the ai267ls package with one certification exam attempt\",\"50 of the local ai267ls package list price one exam attempt is included and can be used for red hat certified developer in ai ex267 the standalone ex267 exam has separate pricing\",\"customers purchasing the ai267ls learning subscription course globally where permitted full payment is required at purchase the offer cannot be transferred or combined with other offers\",\"choose ai267ls from the official course page the discount is applied at checkout for eligible orders placed through december 31 2026 check the local package price and your exam entitlement deadline before purchasing\",\"2026-07-01\",\"2026-12-31\",\"\",\"\"]"
     },
     "scrum-org-advanced-assessments": {
@@ -1158,7 +1158,7 @@
     },
     "adobe-certified-professional-student-2026": {
       "active": true,
-      "relevant": true,
+      "relevant": false,
       "fingerprint": "[\"Academic promotion\",60,\"60 off one exam\",\"40 of the list price for one eligible adobe certified professional exam plus applicable taxes\",\"students claiming one english language adobe certified professional onvue exam voucher remote exams under this offer are unavailable in cuba iran japan north korea and sudan\",\"complete the official certiport form follow the emailed redemption instructions then schedule and take the remote onvue exam by december 31 2026 at 11 59 pm uk time limit one voucher per person\",\"\",\"\",\"2026-12-31\",\"\"]"
     },
     "adobe-digital-experience-student": {
