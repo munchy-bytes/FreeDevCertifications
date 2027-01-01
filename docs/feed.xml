@@ -5,8 +5,44 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:59:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:01:12 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Free] New opportunity: Responsive Web Design Certification (freeCodeCamp)</title>
+      <link>https://www.freecodecamp.org/news/freecodecamps-new-responsive-web-design-certification-is-now-live</link>
+      <description>Complete five certification projects and pass the 50-question freeCodeCamp certification exam. Covers semantic HTML, accessibility, CSS Flexbox, Grid and responsive design; use the desktop exam environment. This is the exam-based certification, not the legacy project-only course. Credential type: Assessed certificate. Verify fees, eligibility and deadlines with the official provider.</description>
+      <category>Software development</category>
+      <category>freeCodeCamp</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:84</guid>
+      <pubDate>Fri, 01 Jan 2027 12:01:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Free] New opportunity: Oracle Fusion AI Agent Studio Foundations Associate (Oracle)</title>
+      <link>https://mylearn.oracle.com/ou/learning-path/oracle-fusion-ai-agent-studio-foundations-associate/151552</link>
+      <description>Free official certification exam (1Z0-1145-2, release 26-2) covering agentic automation, tools and governance in Oracle Fusion Applications across ERP, HCM, SCM and CX. Complete the training path and pass the 60-minute certification exam; sign in with an Oracle account. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.</description>
+      <category>MIS &amp; IT management</category>
+      <category>Oracle</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:83</guid>
+      <pubDate>Fri, 01 Jan 2027 12:01:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Free] Opportunity updated: Get Tech Certified 2026 (UK Government Digital Service)</title>
+      <link>https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/</link>
+      <description>Campaign and new voucher applications closed December 31, 2026. UK civil servants and eligible public-sector employees only; contractors excluded. Previously enrolled learners and voucher holders may finish or redeem according to individual vendor terms. No common exam expiry date is published; check your vendor. Not every pathway awards a credential. Credential type: Existing vouchers only. Voucher discount: 100%. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider.</description>
+      <category>AI &amp; cloud</category>
+      <category>UK Government Digital Service</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:82</guid>
+      <pubDate>Fri, 01 Jan 2027 12:01:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Free] Opportunity updated: SAP Certified – Joule Studio Developer (SAP)</title>
+      <link>https://learning.sap.com/joule-studio-certification</link>
+      <description>Free voucher claims closed December 31, 2026. Previously issued free certification attempts may be used through January 31, 2027. Complete mandatory practice tasks and the exam within the 24-hour practice-system window. New attempts are now commercial. Credential type: Existing vouchers only. Voucher discount: 100%. Claim deadline: 2026-12-31. Exam deadline: 2027-01-31. Verify fees, eligibility and deadlines with the official provider.</description>
+      <category>AI &amp; cloud</category>
+      <category>SAP</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:81</guid>
+      <pubDate>Fri, 01 Jan 2027 12:01:12 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount available: Google UX Design Professional Certificate financial aid (Coursera / Google)</title>
       <link>https://www.coursera.org/professional-certificates/google-ux-design</link>
@@ -461,46 +497,6 @@
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:35</guid>
       <pubDate>Sat, 19 Dec 2026 07:05:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount updated: Kubestronaut certification coupons (CNCF)</title>
-      <link>https://www.cncf.io/training/kubestronaut/</link>
-      <description>Discounted professional credential — not free. 50% off. Remaining cost: 50% of eligible exam fee; prior certifications required. Eligibility: To earn Kubestronaut status, hold active CKA, CKAD, CKS, KCNA and KCSA certifications together. Starting February 15, 2027, CKNE is also required. Approved Kubestronauts get five coupons per year to use or share. How to claim / redeem: Use each coupon for one CNCF exam, excluding bundles. Check the issued expiry. Renew expired certifications by year-end to retain status and receive the next annual coupons in January. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Cloud &amp; systems</category>
-      <category>CNCF</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:34</guid>
-      <pubDate>Fri, 18 Dec 2026 11:19:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: PSM II, PSM III and PSPO II assessment discounts (Scrum.org)</title>
-      <link>https://www.scrum.org/support/can-i-get-discount-professional-level-assessment-purchases</link>
-      <description>Discounted professional credential — not free. 40% off. Remaining cost: 60% of the applicable assessment fee, plus prior class costs. Eligibility: Attend the official PSM class and pass PSM I for the PSM II discount, or attend the official PSPO class and pass PSPO I for PSPO II. Completing the official PSM Advanced (PSM II) class qualifies you for the PSM III discount. How to claim / redeem: Follow the instructions from your qualifying class. Confirm the reduced price for the next assessment before paying. This is not a general retake discount. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Project management &amp; agile</category>
-      <category>Scrum.org</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:33</guid>
-      <pubDate>Fri, 18 Dec 2026 11:18:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount available: Individual Exam referral discount (Red Hat)</title>
-      <link>https://www.redhat.com/en/services/training/specials</link>
-      <description>Discounted professional credential — not free. 15% off. Remaining cost: 85% of the local exam list price. A qualifying prior purchase is required to earn the code.. Eligibility: Buy and complete an eligible Red Hat Individual Exam, open enrollment course or individual Learning Subscription, or receive a shared code from a qualifying customer. Enterprise subscriptions do not qualify. Available globally where permitted. How to claim / redeem: Apply the code to a future eligible Individual Exam purchase within 90 days of issue. Up to three uses in total, including shared uses. Cannot be combined with other discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Cloud &amp; systems</category>
-      <category>Red Hat</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:32</guid>
-      <pubDate>Fri, 18 Dec 2026 11:18:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount updated: Tux Rewards certification coupon (Linux Foundation)</title>
-      <link>https://training.linuxfoundation.org/tux-rewards/</link>
-      <description>Discounted professional credential — not free. 50% off. Remaining cost: 50% of one eligible exam fee after earning 500 points from prior purchases. Eligibility: Earn one point per US dollar or euro spent, up to 500 points a day. Local payments convert to USD or EUR before points accrue. Excludes FinOps Certified Practitioner, THRIVE subscriptions and bundles containing THRIVE. Invoice and redemption-code purchases earn no points. How to claim / redeem: In your LF profile, open Education → Training &amp; Certifications → Rewards → My Coupons. Generate and use the code within one year of your last eligible purchase. Make a purchase each year to stay enrolled. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Cloud &amp; systems</category>
-      <category>Linux Foundation</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:31</guid>
-      <pubDate>Fri, 18 Dec 2026 11:17:12 GMT</pubDate>
     </item>
   </channel>
 </rss>

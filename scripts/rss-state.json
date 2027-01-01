@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 80,
+  "serial": 84,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -70,6 +70,21 @@
     "TechXtramile|Google Career Certificate Scholarship – January 2027": {
       "active": false,
       "fingerprint": "[\"Expired offer\",\"2026-11-23\",\"2026-12-21\",\"\",null,\"all 500 scholarship places for the 2027 2028 cohort were filled|applicants had to be 18 or older\",\"2026-12-21T23:59:00-05:00\"]",
+      "relevant": false
+    },
+    "ISC2|Certified in Cybersecurity (CC) – existing vouchers": {
+      "active": false,
+      "fingerprint": "[\"Expired offer\",\"\",\"\",\"2026-12-31\",null,\"\"]",
+      "relevant": false
+    },
+    "Microsoft|Data Days 2026 – DP-600 / DP-700 / DP-800": {
+      "active": false,
+      "fingerprint": "[\"Expired offer\",\"2026-11-02\",\"2026-12-10\",\"2026-12-31\",100,\"\"]",
+      "relevant": false
+    },
+    "CertiProf|AI Foundation Microcredential (AIFM™)": {
+      "active": false,
+      "fingerprint": "[\"Expired offer\",\"\",\"2026-12-31\",\"2026-12-31\",100,\"\"]",
       "relevant": false
     },
     "Tech Valley|Google Career Certificates Scholarship – Pakistan": {
@@ -202,11 +217,6 @@
       "fingerprint": "[\"Credential catalog\",\"\",\"\",\"\",null,\"select only credentials whose exercises do not require paid subscriptions\"]",
       "relevant": true
     },
-    "ISC2|Certified in Cybersecurity (CC) – existing vouchers": {
-      "active": true,
-      "fingerprint": "[\"Existing vouchers only\",\"\",\"\",\"2026-12-31\",null,\"closed to new applicants may 20 2026\"]",
-      "relevant": false
-    },
     "ACM|ACM Certified Reviewer": {
       "active": true,
       "fingerprint": "[\"Course-based certification\",\"\",\"\",\"\",null,\"\"]",
@@ -314,18 +324,13 @@
     },
     "SAP|SAP Certified – Joule Studio Developer": {
       "active": true,
-      "fingerprint": "[\"Occasional free exam\",\"2026-10-01\",\"2026-12-31\",\"2027-01-31\",100,\"\"]",
-      "relevant": false
-    },
-    "Microsoft|Data Days 2026 – DP-600 / DP-700 / DP-800": {
-      "active": true,
-      "fingerprint": "[\"Existing vouchers only\",\"2026-11-02\",\"2026-12-10\",\"2026-12-31\",100,\"existing eligible holders must sit their exam by their assigned date no later than december 31 2026\"]",
-      "relevant": false
+      "fingerprint": "[\"Existing vouchers only\",\"2026-10-01\",\"2026-12-31\",\"2027-01-31\",100,\"\"]",
+      "relevant": true
     },
     "UK Government Digital Service|Get Tech Certified 2026": {
       "active": true,
-      "fingerprint": "[\"Conditional voucher\",\"2026-10-01\",\"2026-12-31\",\"\",100,\"contractors excluded|register with a work email|uk civil servants and eligible public sector employees only\"]",
-      "relevant": false
+      "fingerprint": "[\"Existing vouchers only\",\"2026-10-01\",\"2026-12-31\",\"\",100,\"contractors excluded|uk civil servants and eligible public sector employees only\"]",
+      "relevant": true
     },
     "Boomi|Boomi Training & Certification": {
       "active": true,
@@ -352,11 +357,6 @@
       "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
       "relevant": true
     },
-    "CertiProf|AI Foundation Microcredential (AIFM™)": {
-      "active": true,
-      "fingerprint": "[\"Occasional free exam\",\"\",\"2026-12-31\",\"2026-12-31\",100,\"\"]",
-      "relevant": false
-    },
     "Cisco|12 Days of Learning – Cisco Associate exam voucher giveaway": {
       "active": true,
       "fingerprint": "[\"Conditional voucher\",\"2026-12-01\",\"2027-02-01\",\"2028-01-31\",100,\"free entry age 18 one entry per person 12 randomly selected winners only geographic government cisco affiliation and employer restrictions subject to official rules\",\"2027-02-02T08:00:00Z\"]",
@@ -375,6 +375,16 @@
     "Nammiskills|Certification Sponsorship Program": {
       "active": true,
       "fingerprint": "[\"Conditional voucher\",\"\",\"\",\"\",null,\"eligible learners may enter a sponsorship lottery after starting or completing their first learning path|lebanese citizens and refugees residing in lebanon aged 17 32 at registration|specific eligible professional credentials coverage and deadlines are not confirmed|submit the eligibility form and await confirmation\"]",
+      "relevant": true
+    },
+    "Oracle|Oracle Fusion AI Agent Studio Foundations Associate": {
+      "active": true,
+      "fingerprint": "[\"Free exam\",\"\",\"\",\"\",null,\"\"]",
+      "relevant": true
+    },
+    "freeCodeCamp|Responsive Web Design Certification": {
+      "active": true,
+      "fingerprint": "[\"Assessed certificate\",\"\",\"\",\"\",null,\"this is the exam based certification not the legacy project only course\"]",
       "relevant": true
     },
     "IBM SkillsBuild|Cybersecurity Fundamentals": {
@@ -409,6 +419,42 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:84",
+      "title": "[Free] New opportunity: Responsive Web Design Certification (freeCodeCamp)",
+      "link": "https://www.freecodecamp.org/news/freecodecamps-new-responsive-web-design-certification-is-now-live",
+      "description": "Complete five certification projects and pass the 50-question freeCodeCamp certification exam. Covers semantic HTML, accessibility, CSS Flexbox, Grid and responsive design; use the desktop exam environment. This is the exam-based certification, not the legacy project-only course. Credential type: Assessed certificate. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "Software development",
+      "provider": "freeCodeCamp",
+      "date": "2027-01-01T12:01:12.603Z"
+    },
+    {
+      "id": "urn:freedevcertifications:event:83",
+      "title": "[Free] New opportunity: Oracle Fusion AI Agent Studio Foundations Associate (Oracle)",
+      "link": "https://mylearn.oracle.com/ou/learning-path/oracle-fusion-ai-agent-studio-foundations-associate/151552",
+      "description": "Free official certification exam (1Z0-1145-2, release 26-2) covering agentic automation, tools and governance in Oracle Fusion Applications across ERP, HCM, SCM and CX. Complete the training path and pass the 60-minute certification exam; sign in with an Oracle account. Credential type: Free exam. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "MIS & IT management",
+      "provider": "Oracle",
+      "date": "2027-01-01T12:01:12.603Z"
+    },
+    {
+      "id": "urn:freedevcertifications:event:82",
+      "title": "[Free] Opportunity updated: Get Tech Certified 2026 (UK Government Digital Service)",
+      "link": "https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/",
+      "description": "Campaign and new voucher applications closed December 31, 2026. UK civil servants and eligible public-sector employees only; contractors excluded. Previously enrolled learners and voucher holders may finish or redeem according to individual vendor terms. No common exam expiry date is published; check your vendor. Not every pathway awards a credential. Credential type: Existing vouchers only. Voucher discount: 100%. Claim deadline: 2026-12-31. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "AI & cloud",
+      "provider": "UK Government Digital Service",
+      "date": "2027-01-01T12:01:12.603Z"
+    },
+    {
+      "id": "urn:freedevcertifications:event:81",
+      "title": "[Free] Opportunity updated: SAP Certified – Joule Studio Developer (SAP)",
+      "link": "https://learning.sap.com/joule-studio-certification",
+      "description": "Free voucher claims closed December 31, 2026. Previously issued free certification attempts may be used through January 31, 2027. Complete mandatory practice tasks and the exam within the 24-hour practice-system window. New attempts are now commercial. Credential type: Existing vouchers only. Voucher discount: 100%. Claim deadline: 2026-12-31. Exam deadline: 2027-01-31. Verify fees, eligibility and deadlines with the official provider.",
+      "category": "AI & cloud",
+      "provider": "SAP",
+      "date": "2027-01-01T12:01:12.603Z"
+    },
     {
       "id": "urn:freedevcertifications:event:80",
       "title": "[Discount] Discount available: Google UX Design Professional Certificate financial aid (Coursera / Google)",
@@ -862,46 +908,6 @@
       "category": "Data & databases",
       "provider": "SAS",
       "date": "2026-12-19T07:05:24.730Z",
-      "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:34",
-      "title": "[Discount] Discount updated: Kubestronaut certification coupons (CNCF)",
-      "link": "https://www.cncf.io/training/kubestronaut/",
-      "description": "Discounted professional credential — not free. 50% off. Remaining cost: 50% of eligible exam fee; prior certifications required. Eligibility: To earn Kubestronaut status, hold active CKA, CKAD, CKS, KCNA and KCSA certifications together. Starting February 15, 2027, CKNE is also required. Approved Kubestronauts get five coupons per year to use or share. How to claim / redeem: Use each coupon for one CNCF exam, excluding bundles. Check the issued expiry. Renew expired certifications by year-end to retain status and receive the next annual coupons in January. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Cloud & systems",
-      "provider": "CNCF",
-      "date": "2026-12-18T11:19:49.609Z",
-      "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:33",
-      "title": "[Discount] Discount available: PSM II, PSM III and PSPO II assessment discounts (Scrum.org)",
-      "link": "https://www.scrum.org/support/can-i-get-discount-professional-level-assessment-purchases",
-      "description": "Discounted professional credential — not free. 40% off. Remaining cost: 60% of the applicable assessment fee, plus prior class costs. Eligibility: Attend the official PSM class and pass PSM I for the PSM II discount, or attend the official PSPO class and pass PSPO I for PSPO II. Completing the official PSM Advanced (PSM II) class qualifies you for the PSM III discount. How to claim / redeem: Follow the instructions from your qualifying class. Confirm the reduced price for the next assessment before paying. This is not a general retake discount. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Project management & agile",
-      "provider": "Scrum.org",
-      "date": "2026-12-18T11:18:32.422Z",
-      "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:32",
-      "title": "[Discount] Discount available: Individual Exam referral discount (Red Hat)",
-      "link": "https://www.redhat.com/en/services/training/specials",
-      "description": "Discounted professional credential — not free. 15% off. Remaining cost: 85% of the local exam list price. A qualifying prior purchase is required to earn the code.. Eligibility: Buy and complete an eligible Red Hat Individual Exam, open enrollment course or individual Learning Subscription, or receive a shared code from a qualifying customer. Enterprise subscriptions do not qualify. Available globally where permitted. How to claim / redeem: Apply the code to a future eligible Individual Exam purchase within 90 days of issue. Up to three uses in total, including shared uses. Cannot be combined with other discounts. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Cloud & systems",
-      "provider": "Red Hat",
-      "date": "2026-12-18T11:18:32.422Z",
-      "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:31",
-      "title": "[Discount] Discount updated: Tux Rewards certification coupon (Linux Foundation)",
-      "link": "https://training.linuxfoundation.org/tux-rewards/",
-      "description": "Discounted professional credential — not free. 50% off. Remaining cost: 50% of one eligible exam fee after earning 500 points from prior purchases. Eligibility: Earn one point per US dollar or euro spent, up to 500 points a day. Local payments convert to USD or EUR before points accrue. Excludes FinOps Certified Practitioner, THRIVE subscriptions and bundles containing THRIVE. Invoice and redemption-code purchases earn no points. How to claim / redeem: In your LF profile, open Education → Training & Certifications → Rewards → My Coupons. Generate and use the code within one year of your last eligible purchase. Make a purchase each year to stay enrolled. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Cloud & systems",
-      "provider": "Linux Foundation",
-      "date": "2026-12-18T11:17:12.641Z",
       "opportunityType": "Discount"
     }
   ],

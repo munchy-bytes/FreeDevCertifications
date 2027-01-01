@@ -9,7 +9,10 @@ window.CATALOG = {
       "Google and ITU are offering 100,000 scholarships for Google professional certificates at no cost. Participating governments select learners. Check ITU’s country list and follow your national ministry for eligibility and local application dates. There is no global learner application. Training runs through June 15, 2027.",
       "https://academy.itu.int/advance-digital-skills-through-google-learning-opportunities",
       null,
-      { "countryEnrollment": true, "trainingEnds": "2027-06-15" }
+      {
+        "countryEnrollment": true,
+        "trainingEnds": "2027-06-15"
+      }
     ],
     [
       "Linux Foundation",
@@ -19,7 +22,9 @@ window.CATALOG = {
       "Selected recipients get open source training and certification exams at no cost. To prepare, identify a skill you want to build and how you would use it in an open source project. Check the official page for the exact opening date, eligibility and deadline.",
       "https://training.linuxfoundation.org/about/scholarships/",
       null,
-      { "opensMonth": "2027-04" }
+      {
+        "opensMonth": "2027-04"
+      }
     ]
   ],
   "active": [
@@ -236,18 +241,6 @@ window.CATALOG = {
       "https://academy.hubspot.com/certification-overview"
     ],
     [
-      "ISC2",
-      "Certified in Cybersecurity (CC) – existing vouchers",
-      "Cybersecurity",
-      "Existing vouchers only",
-      "Closed to new applicants May 20, 2026. Existing valid exam codes may be used through December 31, 2026. The exam is free with a valid code; certification requires a US$50 annual maintenance fee after passing (already-paid ISC2 candidate dues may cover the first year).",
-      "https://www.isc2.org/landing/1mcc",
-      null,
-      {
-        "examBy": "2026-12-31"
-      }
-    ],
-    [
       "ACM",
       "ACM Certified Reviewer",
       "Research & academic publishing",
@@ -419,8 +412,8 @@ window.CATALOG = {
       "SAP",
       "SAP Certified – Joule Studio Developer",
       "AI & cloud",
-      "Occasional free exam",
-      "One free exam attempt. Claim by December 31, 2026; complete the certification by January 31, 2027, as confirmed by the campaign page and current SAP FAQ. Complete mandatory practice tasks and the exam within the 24-hour practice-system window.",
+      "Existing vouchers only",
+      "Free voucher claims closed December 31, 2026. Previously issued free certification attempts may be used through January 31, 2027. Complete mandatory practice tasks and the exam within the 24-hour practice-system window. New attempts are now commercial.",
       "https://learning.sap.com/joule-studio-certification",
       null,
       {
@@ -432,27 +425,11 @@ window.CATALOG = {
       }
     ],
     [
-      "Microsoft",
-      "Data Days 2026 – DP-600 / DP-700 / DP-800",
-      "Data & databases",
-      "Existing vouchers only",
-      "100% voucher request deadline passed December 10, 2026. Existing eligible holders must sit their exam by their assigned date, no later than December 31, 2026. Offer required two sessions and an 85% practice assessment score.",
-      "https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271",
-      null,
-      {
-        "opens": "2026-11-02",
-        "claimBy": "2026-12-10",
-        "examBy": "2026-12-31",
-        "discount": 100,
-        "terms": "https://aka.ms/dd/cert100/terms"
-      }
-    ],
-    [
       "UK Government Digital Service",
       "Get Tech Certified 2026",
       "AI & cloud",
-      "Conditional voucher",
-      "UK civil servants and eligible public-sector employees only; contractors excluded. Register with a work email. Claim available free exam vouchers by December 31, 2026; exam redemption deadlines vary by provider. Not every pathway awards a credential.",
+      "Existing vouchers only",
+      "Campaign and new voucher applications closed December 31, 2026. UK civil servants and eligible public-sector employees only; contractors excluded. Previously enrolled learners and voucher holders may finish or redeem according to individual vendor terms. No common exam expiry date is published; check your vendor. Not every pathway awards a credential.",
       "https://governmentdigitalanddatahub.campaign.gov.uk/learn/get-tech-certified/",
       null,
       {
@@ -507,21 +484,6 @@ window.CATALOG = {
       "https://university.plesk.com/courses/"
     ],
     [
-      "CertiProf",
-      "AI Foundation Microcredential (AIFM™)",
-      "AI & cloud",
-      "Occasional free exam",
-      "Limited-time professional microcredential: free training, exam, certificate and digital badge for up to 200,000 candidates through December 31, 2026, subject to availability. 20 questions, 30 minutes, 80% passing score, unlimited retakes; English, Spanish and Brazilian Portuguese. Credential valid one year.",
-      "https://certiprof.com/pages/ai-foundation-microcredential",
-      null,
-      {
-        "claimBy": "2026-12-31",
-        "examBy": "2026-12-31",
-        "discount": 100,
-        "terms": "https://certiprof.com/pages/ai-foundation-microcredential"
-      }
-    ],
-    [
       "Cisco",
       "12 Days of Learning – Cisco Associate exam voucher giveaway",
       "Cybersecurity",
@@ -566,6 +528,26 @@ window.CATALOG = {
       {
         "terms": "https://www.nammiskills.org/faq?iseq1=false&lng=en"
       }
+    ],
+    [
+      "Oracle",
+      "Oracle Fusion AI Agent Studio Foundations Associate",
+      "MIS & IT management",
+      "Free exam",
+      "Free official certification exam (1Z0-1145-2, release 26-2) covering agentic automation, tools and governance in Oracle Fusion Applications across ERP, HCM, SCM and CX. Complete the training path and pass the 60-minute certification exam; sign in with an Oracle account.",
+      "https://mylearn.oracle.com/ou/learning-path/oracle-fusion-ai-agent-studio-foundations-associate/151552",
+      null,
+      {
+        "terms": "https://mylearn.oracle.com/story/163512/"
+      }
+    ],
+    [
+      "freeCodeCamp",
+      "Responsive Web Design Certification",
+      "Software development",
+      "Assessed certificate",
+      "Complete five certification projects and pass the 50-question freeCodeCamp certification exam. Covers semantic HTML, accessibility, CSS Flexbox, Grid and responsive design; use the desktop exam environment. This is the exam-based certification, not the legacy project-only course.",
+      "https://www.freecodecamp.org/news/freecodecamps-new-responsive-web-design-certification-is-now-live"
     ]
   ],
   "archive": [
@@ -700,9 +682,52 @@ window.CATALOG = {
         "terms": "https://techxtramile.org/gccsp-faq/",
         "claimClosesAt": "2026-12-21T23:59:00-05:00"
       }
+    ],
+    [
+      "ISC2",
+      "Certified in Cybersecurity (CC) – existing vouchers",
+      "Cybersecurity",
+      "Expired offer",
+      "New enrollments closed May 20, 2026; the last date to sit the exam using One Million Certified in Cybersecurity codes was December 31, 2026. The free exam offer has ended. Certification requires a US$50 annual maintenance fee after passing (already-paid ISC2 candidate dues may cover the first year).",
+      "https://www.isc2.org/landing/1mcc",
+      "2026",
+      {
+        "examBy": "2026-12-31"
+      }
+    ],
+    [
+      "Microsoft",
+      "Data Days 2026 – DP-600 / DP-700 / DP-800",
+      "Data & databases",
+      "Expired offer",
+      "The 100% voucher request window ended December 10, 2026 and the final exam deadline was December 31, 2026. Microsoft says extensions are not permitted. Offer required two sessions and an 85% practice assessment score.",
+      "https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271",
+      "2026",
+      {
+        "opens": "2026-11-02",
+        "claimBy": "2026-12-10",
+        "examBy": "2026-12-31",
+        "discount": 100,
+        "terms": "https://aka.ms/dd/cert100/terms"
+      }
+    ],
+    [
+      "CertiProf",
+      "AI Foundation Microcredential (AIFM™)",
+      "AI & cloud",
+      "Expired offer",
+      "Free training, exam, certificate and badge campaign for up to 200,000 candidates ended December 31, 2026. No extension confirmed. Historical exam: 20 questions, 30 minutes, 80% passing score, unlimited retakes; credential valid for one year.",
+      "https://certiprof.com/pages/ai-foundation-microcredential",
+      "2026",
+      {
+        "claimBy": "2026-12-31",
+        "examBy": "2026-12-31",
+        "discount": 100,
+        "terms": "https://certiprof.com/pages/ai-foundation-microcredential"
+      }
     ]
   ],
-  "updatedAt": "2026-12-31T14:26:41.985Z",
+  "updatedAt": "2027-01-01T12:01:08.125Z",
   "addedOn": {
     "SCRUMstudy|Scrum with AI Certified (SAC™)": "2026-12-31",
     "Tech Valley|Google Career Certificates Scholarship – Pakistan": "2026-12-31",
@@ -717,6 +742,8 @@ window.CATALOG = {
     "Cisco|12 Days of Learning – Cisco Associate exam voucher giveaway": "2026-12-14",
     "6sigmastudy|Six Sigma Yellow Belt (SSYB™)": "2026-12-14",
     "SAP|SAP Learning Hub, student edition": "2026-12-14",
-    "Nammiskills|Certification Sponsorship Program": "2026-12-15"
+    "Nammiskills|Certification Sponsorship Program": "2026-12-15",
+    "Oracle|Oracle Fusion AI Agent Studio Foundations Associate": "2027-01-01",
+    "freeCodeCamp|Responsive Web Design Certification": "2027-01-01"
   }
 };
