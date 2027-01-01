@@ -1,5 +1,5 @@
 window.DISCOUNT_CATALOG = {
-  "reviewed": "2026-12-31",
+  "reviewed": "2027-01-01",
   "offers": [
     {
       "id": "coursera-google-ux-design-aid",
