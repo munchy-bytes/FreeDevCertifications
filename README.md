@@ -8,7 +8,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 
 **Last reviewed: December 12, 2026**
 
-**Last updated: January 1, 2027, 12:01 UTC**
+**Last updated: January 1, 2027, 17:21 UTC**
 
 **[Browse the interactive certification directory](https://munchy-bytes.github.io/FreeDevCertifications/)** · **[Certification discounts](https://munchy-bytes.github.io/FreeDevCertifications/discounts.html)** · **[Archived entries](https://munchy-bytes.github.io/FreeDevCertifications/archive.html)** · **[Subscribe via RSS](https://munchy-bytes.github.io/FreeDevCertifications/feed.xml)** · **[Email updates via follow.it](https://follow.it/freedevcertifications-munchy-bytes?leanpub)**
 
@@ -18,7 +18,7 @@ Professional certification helps demonstrate knowledge and skills, build credibi
 > [!IMPORTANT]
 > Free training is not necessarily a free certification exam. Verify eligibility, geography, voucher availability, expiry, retake and maintenance fees before enrolling. Skills assessments are listed separately from traditional certification exams.
 
-Credential classifications distinguish exam-based certifications, voucher-dependent exams, lab-based microcredentials, assessed/course-based certificates, and multi-credential catalogs. A listing is not necessarily a single exam. Dates below are as reviewed December 12, 2026; the website automatically moves expired dated offers to its archive.
+Credential classifications distinguish exam-based certifications, voucher-dependent exams, microcredentials (including lab-based and university-partnered credentials), assessed/course-based certificates, and multi-credential catalogs. A listing is not necessarily a single exam. Dates below are as reviewed December 12, 2026; the website automatically moves expired dated offers to its archive.
 
 **Scope:** Scope includes computer science, IT, project/program management, agile and Scrum, management information systems (MIS), business analysis, IT service management, enterprise systems (ERP/CRM), IT governance, audit/risk, process improvement and digital transformation. Professional associations, standards bodies, universities and other credible issuers qualify as well as technology companies; unrelated general management credentials are outside the scope. Include professional certification exams, fully funded vouchers, provider-designated professional certificates and certifications, standalone professional skills assessments and professional microcredentials. Ordinary online-course completion or participation certificates and training-only badges are out of scope, even if the course has an assessment. See [the inclusion policy](Contributing.md#credential-inclusion-policy).
 
@@ -77,6 +77,8 @@ Credential classifications distinguish exam-based certifications, voucher-depend
 
 | Provider | Credential | Category | Details |
 | --- | --- | --- | --- |
+| NAMA Foundation | [Leadership in Education (MHPA 1123)](https://academy.namafoundation.org/pages/leadership-in-education) | Education & AI literacy | Free self-paced NAMA microcredential developed with the School of Education, Universiti Teknologi Malaysia (UTM). Ten video lessons cover leadership theories, instructional and distributed leadership, sustainability and crisis leadership; a 22-question final quiz follows. NAMA advertises the certificate at no cost. Passing threshold, certificate verification and enrollment deadline are not published. |
+| NAMA Foundation | [Managing Educational Institutions (MHPA 1133)](https://academy.namafoundation.org/pages/managing-educational-institutions) | Education & AI literacy | Free self-paced NAMA microcredential developed with the School of Education, Universiti Teknologi Malaysia (UTM). Thirteen video lessons cover school organization, staffing, finance, technology, strategy and risk management; a 24-question final quiz follows. NAMA advertises the certificate at no cost. Passing threshold, certificate verification and enrollment deadline are not published. |
 | AWS | [AWS Serverless Demonstrated](https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/) | AI & cloud | Serverless applications and troubleshooting. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
 | AWS | [AWS Agentic AI Demonstrated](https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/) | AI & cloud | Agentic AI workloads and Bedrock. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |
 | AWS | [AWS Application Networking Demonstrated](https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/) | AI & cloud | Application networking in AWS. Free timed hands-on AWS Skill Builder lab; distinct from standard AWS Certification exams. |

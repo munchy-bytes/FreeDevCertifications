@@ -29,6 +29,22 @@ window.CATALOG = {
   ],
   "active": [
     [
+      "NAMA Foundation",
+      "Leadership in Education (MHPA 1123)",
+      "Education & AI literacy",
+      "Microcredential",
+      "Free self-paced NAMA microcredential developed with the School of Education, Universiti Teknologi Malaysia (UTM). Ten video lessons cover leadership theories, instructional and distributed leadership, sustainability and crisis leadership; a 22-question final quiz follows. NAMA advertises the certificate at no cost. Passing threshold, certificate verification and enrollment deadline are not published.",
+      "https://academy.namafoundation.org/pages/leadership-in-education"
+    ],
+    [
+      "NAMA Foundation",
+      "Managing Educational Institutions (MHPA 1133)",
+      "Education & AI literacy",
+      "Microcredential",
+      "Free self-paced NAMA microcredential developed with the School of Education, Universiti Teknologi Malaysia (UTM). Thirteen video lessons cover school organization, staffing, finance, technology, strategy and risk management; a 24-question final quiz follows. NAMA advertises the certificate at no cost. Passing threshold, certificate verification and enrollment deadline are not published.",
+      "https://academy.namafoundation.org/pages/managing-educational-institutions"
+    ],
+    [
       "Tech Valley",
       "Google Career Certificates Scholarship – Pakistan",
       "MIS & IT management",
@@ -727,7 +743,7 @@ window.CATALOG = {
       }
     ]
   ],
-  "updatedAt": "2027-01-01T12:01:08.125Z",
+  "updatedAt": "2027-01-01T17:21:02.479Z",
   "addedOn": {
     "SCRUMstudy|Scrum with AI Certified (SAC™)": "2026-12-31",
     "Tech Valley|Google Career Certificates Scholarship – Pakistan": "2026-12-31",
@@ -744,6 +760,8 @@ window.CATALOG = {
     "SAP|SAP Learning Hub, student edition": "2026-12-14",
     "Nammiskills|Certification Sponsorship Program": "2026-12-15",
     "Oracle|Oracle Fusion AI Agent Studio Foundations Associate": "2027-01-01",
-    "freeCodeCamp|Responsive Web Design Certification": "2027-01-01"
+    "freeCodeCamp|Responsive Web Design Certification": "2027-01-01",
+    "NAMA Foundation|Leadership in Education (MHPA 1123)": "2027-01-01",
+    "NAMA Foundation|Managing Educational Institutions (MHPA 1133)": "2027-01-01"
   }
 };
