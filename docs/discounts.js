@@ -2,6 +2,26 @@ window.DISCOUNT_CATALOG = {
   "reviewed": "2026-12-31",
   "offers": [
     {
+      "id": "coursera-google-ux-design-aid",
+      "provider": "Coursera / Google",
+      "domain": "coursera.org",
+      "title": "Google UX Design Professional Certificate financial aid",
+      "category": "Software development",
+      "kind": "Financial aid",
+      "percent": null,
+      "savings": "Variable aid on eligible courses",
+      "cost": "Pay the remaining balance on approved courses and full price for uncovered courses. Aid varies by application and region. Standard US and Canadian subscription pricing is $49 per month after the trial",
+      "eligibility": "Learners who need help paying for eligible courses, including Foundations of User Experience (UX) Design. No prior design experience is required. Approval for one course does not cover the entire program or a subscription.",
+      "redeem": "Choose Financial aid available on the Coursera course page and apply separately for each eligible course. Check the award, access period and fees before enrolling. Complete the required assessments and build a three-project portfolio to earn the Google certificate.",
+      "url": "https://www.coursera.org/professional-certificates/google-ux-design",
+      "sources": [
+        "https://www.coursera.org/learn/foundations-user-experience-design",
+        "https://grow.google/certificates/en_ca/",
+        "https://www.coursera.org/explore/coursera-discounts-offers-and-promos"
+      ],
+      "verified": "2027-01-01"
+    },
+    {
       "id": "coursera-google-advanced-data-analytics-aid",
       "provider": "Coursera / Google",
       "domain": "coursera.org",
@@ -1017,6 +1037,7 @@ window.DISCOUNT_CATALOG = {
     }
   ],
   "addedOn": {
+    "coursera-google-ux-design-aid": "2027-01-01",
     "coursera-google-advanced-data-analytics-aid": "2026-12-31",
     "coursera-google-business-intelligence-aid": "2026-12-31",
     "pmi-capm-student-bundle": "2026-12-30",

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "serial": 79,
+  "serial": 80,
   "entries": {
     "ArangoDB|ArangoDB Certified Professional": {
       "active": false,
@@ -409,6 +409,16 @@
     }
   },
   "events": [
+    {
+      "id": "urn:freedevcertifications:event:80",
+      "title": "[Discount] Discount available: Google UX Design Professional Certificate financial aid (Coursera / Google)",
+      "link": "https://www.coursera.org/professional-certificates/google-ux-design",
+      "description": "Discounted professional credential — not free. Variable aid on eligible courses. Remaining cost: Pay the remaining balance on approved courses and full price for uncovered courses. Aid varies by application and region. Standard US and Canadian subscription pricing is $49 per month after the trial. Eligibility: Learners who need help paying for eligible courses, including Foundations of User Experience (UX) Design. No prior design experience is required. Approval for one course does not cover the entire program or a subscription. How to claim / redeem: Choose Financial aid available on the Coursera course page and apply separately for each eligible course. Check the award, access period and fees before enrolling. Complete the required assessments and build a three-project portfolio to earn the Google certificate. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
+      "category": "Software development",
+      "provider": "Coursera / Google",
+      "date": "2027-01-01T06:59:46.056Z",
+      "opportunityType": "Discount"
+    },
     {
       "id": "urn:freedevcertifications:event:79",
       "title": "[Discount] Discount updated: Year-end certification exam promotion (IIBA)",
@@ -893,19 +903,14 @@
       "provider": "Linux Foundation",
       "date": "2026-12-18T11:17:12.641Z",
       "opportunityType": "Discount"
-    },
-    {
-      "id": "urn:freedevcertifications:event:30",
-      "title": "[Discount] Discount updated: Associate-level certification voucher (Juniper Networks)",
-      "link": "https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12612",
-      "description": "Discounted professional credential — not free. 75% off. Remaining cost: 25% of standard exam fee. Eligibility: Score at least 70% on the voucher assessment for an eligible associate exam after preparation. How to claim / redeem: Use the emailed code or retrieve it from your learning profile. Enter it at Pearson VUE checkout within 30 days. Only online exams taken by the voucher expiry date qualify. No extensions. One voucher per certification exam. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.",
-      "category": "Networking",
-      "provider": "Juniper Networks",
-      "date": "2026-12-18T11:17:12.641Z",
-      "opportunityType": "Discount"
     }
   ],
   "discountEntries": {
+    "coursera-google-ux-design-aid": {
+      "active": true,
+      "relevant": true,
+      "fingerprint": "[\"Financial aid\",null,\"variable aid on eligible courses\",\"pay the remaining balance on approved courses and full price for uncovered courses aid varies by application and region standard us and canadian subscription pricing is 49 per month after the trial\",\"learners who need help paying for eligible courses including foundations of user experience ux design no prior design experience is required approval for one course does not cover the entire program or a subscription\",\"choose financial aid available on the coursera course page and apply separately for each eligible course check the award access period and fees before enrolling complete the required assessments and build a three project portfolio to earn the google certificate\",\"\",\"\",\"\",\"\"]"
+    },
     "coursera-google-advanced-data-analytics-aid": {
       "active": true,
       "relevant": true,

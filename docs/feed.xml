@@ -5,8 +5,18 @@
     <link>https://munchy-bytes.github.io/FreeDevCertifications/</link>
     <description>New and meaningfully updated free certifications, vouchers, assessed credentials and official exam discounts. Discounted offers require payment or qualifying benefits. AI-assisted catalog: verify terms with the provider.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:57:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:59:46 GMT</lastBuildDate>
     <atom:link href="https://munchy-bytes.github.io/FreeDevCertifications/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Discount] Discount available: Google UX Design Professional Certificate financial aid (Coursera / Google)</title>
+      <link>https://www.coursera.org/professional-certificates/google-ux-design</link>
+      <description>Discounted professional credential — not free. Variable aid on eligible courses. Remaining cost: Pay the remaining balance on approved courses and full price for uncovered courses. Aid varies by application and region. Standard US and Canadian subscription pricing is $49 per month after the trial. Eligibility: Learners who need help paying for eligible courses, including Foundations of User Experience (UX) Design. No prior design experience is required. Approval for one course does not cover the entire program or a subscription. How to claim / redeem: Choose Financial aid available on the Coursera course page and apply separately for each eligible course. Check the award, access period and fees before enrolling. Complete the required assessments and build a three-project portfolio to earn the Google certificate. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
+      <category>Software development</category>
+      <category>Coursera / Google</category>
+      <category>Discount</category>
+      <guid isPermaLink="false">urn:freedevcertifications:event:80</guid>
+      <pubDate>Fri, 01 Jan 2027 06:59:46 GMT</pubDate>
+    </item>
     <item>
       <title>[Discount] Discount updated: Year-end certification exam promotion (IIBA)</title>
       <link>https://www.iiba.org/business-analysis-certifications/iiba-certifications/year-end-promo/</link>
@@ -490,16 +500,6 @@
       <category>Linux Foundation</category>
       <category>Discount</category>
       <guid isPermaLink="false">urn:freedevcertifications:event:31</guid>
-      <pubDate>Fri, 18 Dec 2026 11:17:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Discount] Discount updated: Associate-level certification voucher (Juniper Networks)</title>
-      <link>https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12612</link>
-      <description>Discounted professional credential — not free. 75% off. Remaining cost: 25% of standard exam fee. Eligibility: Score at least 70% on the voucher assessment for an eligible associate exam after preparation. How to claim / redeem: Use the emailed code or retrieve it from your learning profile. Enter it at Pearson VUE checkout within 30 days. Only online exams taken by the voucher expiry date qualify. No extensions. One voucher per certification exam. Verify fees, eligibility and deadlines with the official provider. AI-assisted listing; not always human-reviewed.</description>
-      <category>Networking</category>
-      <category>Juniper Networks</category>
-      <category>Discount</category>
-      <guid isPermaLink="false">urn:freedevcertifications:event:30</guid>
       <pubDate>Fri, 18 Dec 2026 11:17:12 GMT</pubDate>
     </item>
   </channel>
